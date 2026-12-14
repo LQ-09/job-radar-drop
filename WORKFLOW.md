@@ -42,7 +42,7 @@
   4. Handshake（Ling 的 GT 账号，已登录、只读），同样过滤，写 new_<date>.md 的 "Handshake" 节。
   5. `quant-radar/drop/push_daily.ps1`：把最近 7 天的 `new_*.md`、`linkedin_*.md` 和 `LAST_RUN.txt` git push 到本仓库 `main`。
 - Windows 不能扫到的：Millennium / Citadel / Two Sigma / DE Shaw / Balyasny（由云端网页搜索补）；内地 Moka/飞书招聘页加密，未破解，内地量化只给链接。
-- Windows 端脚本完整副本：目标放在本仓库 `windows/`（待 Windows 会话导出；见第 9 节 TODO）。
+- Windows 端脚本完整副本和说明：见 [`windows/README.md`](windows/README.md)（计划任务定义在 `windows/tasks/`）。
 
 ### 3.2 云端每日任务（Claude 计划任务"每日岗位搜集"，`CRON_TZ=America/New_York 0 1 * * *`）
 工作目录是 Claude 项目共享文件夹 `/mnt/project-files/`，本仓库 `cloud/` 就是它的镜像：
@@ -129,4 +129,4 @@
 
 ## 10. TODO
 
-- [ ] Windows 端脚本（run_daily.bat、push_daily.ps1、quant-radar 修改、boards_hk.py、LinkedIn/Handshake 扫描脚本、计划任务 XML）复制到 `windows/` 并写 `windows/README.md`（不含任何密码/cookie）。
+- [x] Windows 端脚本（run_daily.bat、push_daily.ps1、quant-radar 修改、boards_hk.py、LinkedIn/Handshake 扫描脚本、计划任务 XML）复制到 `windows/` 并写 `windows/README.md`（不含任何密码/cookie）。
