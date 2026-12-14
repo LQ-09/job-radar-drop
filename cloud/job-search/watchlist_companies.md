@@ -1,0 +1,1601 @@
+# 目标公司 Watchlist（1574 家，2026-11-21）
+
+✅ = Simplify 已投过（括号为岗位数）。地区为该公司在目标地区的办公室。来源合并：轮换名单、人工名单、quant-radar 全部 641 家、ATS 名单、Simplify、jobs.csv。
+
+## 自营/做市/HFT（232）
+- 3Red Partners — 美国 ✅(2) [招聘页](https://job-boards.greenhouse.io/3redpartners)
+- Akuna (Asia) — 新加坡/香港
+- Akuna Capital — 中国内地/美国/英国 ✅(7) [招聘页](https://job-boards.greenhouse.io/akunacapital)
+- Akuna Capital (Boston) — 美国
+- Akuna London — 英国
+- All Options — 美国 ✅(3)
+- Allston Trading — 美国
+- AlphaGrep Securities — 新加坡 ✅(2) [招聘页](https://job-boards.greenhouse.io/alphagrepsecurities)
+- Aquatic Capital — 美国
+- Aquatic Capital Management — US/UK/美国 ✅(2) [招聘页](https://job-boards.greenhouse.io/aquaticcapitalmanagement)
+- Arb Trading Group — 美国
+- Ardea Partners — 美国/英国 [招聘页](https://jobs.ashbyhq.com/ardea-partners)
+- Atlas Trading — 香港
+- Beacon Platform — 美国/英国 [招聘页](https://job-boards.greenhouse.io/beaconplatform)
+- Belvedere (NY) — 美国
+- Belvedere Trading — 美国 ✅(3) [招聘页](https://jobs.lever.co/belvederetrading)
+- BlackEdge Capital — 美国 ✅(3) [招聘页](https://job-boards.greenhouse.io/blackedgecapital)
+- Blue Capital Group — 美国 [招聘页](https://jobs.lever.co/blue)
+- Bluecrest Capital Management — 新加坡/美国/英国
+- Bluefin Companies — 美国
+- BP Trading — 新加坡/美国/英国
+- Breakwater Trading — 美国
+- Caladan — 新加坡/美国 ✅(1) [招聘页](https://job-boards.greenhouse.io/caladan)
+- Cheiron Trading — 新加坡/美国
+- Chicago Trading Company — 美国/英国 ✅(5) [招聘页](https://job-boards.greenhouse.io/chicagotrading)
+- Chicago Trading Company London — 英国
+- Citadel Securities — HK/SG/中国内地/新加坡/美国/英国/香港 ✅(6) [招聘页](https://www.citadelsecurities.com/careers/open-opportunities/)
+- Citadel Securities (Shanghai) — 中国内地
+- Citadel Securities Hong Kong — 香港
+- Citadel Securities London — 英国
+- Citadel Securities Singapore — 新加坡
+- CMT Group — 美国 [招聘页](https://job-boards.greenhouse.io/cmt)
+- Consolidated Trading — 美国
+- Convexity — 美国
+- Cubist Systematic — 美国
+- Cutler Group — 美国
+- Da Vinci Trading — 美国
+- Da Vinci Trading HK — 香港
+- Da Vinci Trading London — 英国
+- Deeter Analytics — 美国 ✅(1) [招聘页](https://jobs.ashbyhq.com/deeter-analytics)
+- Dime Line Trading — 美国
+- Domeyard — 美国
+- Dorman Trading — 美国
+- DRW — 新加坡/美国/英国 ✅(20) [招聘页](https://job-boards.greenhouse.io/drweng)
+- DRW London — 英国
+- DRW Shanghai — 中国内地
+- DRW Singapore — 新加坡
+- DV Trading — 新加坡/美国/英国/香港 ✅(12) [招聘页](https://job-boards.greenhouse.io/dvtrading)
+- DV Trading HK — 香港
+- DV Trading Singapore — 新加坡
+- Eagle Seven — 美国 ✅(1)
+- Edgehog Trading — 美国 ✅(2)
+- Elequant — 美国
+- Elequant Asia — 新加坡
+- Endeavour Trading — 美国
+- Engelhart Commodities — 新加坡/美国/英国
+- Eqvilent — 新加坡/英国 ✅(1) [招聘页](https://job-boards.greenhouse.io/eqvilentjobs)
+- Final Analytics — 美国
+- Five Rings — 美国 [招聘页](https://job-boards.greenhouse.io/fiveringsllc)
+- Five Rings London — 英国
+- Flow Traders — 新加坡/美国/英国/香港 ✅(5) [招聘页](https://job-boards.greenhouse.io/flowtraders)
+- Flow Traders Hong Kong — 香港
+- Flow Traders London — 英国
+- Flow Traders Singapore — 新加坡
+- G-Research — 中国内地/美国/英国 ✅(2) [招聘页](https://www.gresearch.com/careers/)
+- Garda Capital — 美国
+- Gelber Group — 美国 ✅(1) [招聘页](https://job-boards.greenhouse.io/gelbergroup)
+- Geneva Trading — 美国 ✅(2) [招聘页](https://job-boards.greenhouse.io/genevatrading)
+- Glencore — 新加坡/美国/英国 ✅(2)
+- Grasshopper — 新加坡/英国
+- Grasshopper Asia — 新加坡 [招聘页](https://job-boards.greenhouse.io/grasshopperasia)
+- Grasshopper Trading — 新加坡
+- Graviton Research Capital — 新加坡 ✅(1)
+- Great Point Capital — 美国
+- Group One Trading — 美国 ✅(3)
+- GTS — 美国 ✅(2) [招聘页](https://job-boards.greenhouse.io/gtsx)
+- Gunvor — 中国内地/新加坡/英国
+- Hap Capital — 美国
+- Hard Rock Trading — 美国
+- Headlands Technologies — US/UK/新加坡/美国/英国 ✅(1) [招聘页](https://job-boards.greenhouse.io/headlandstechnologiesllc)
+- Hehmeyer — 美国/英国
+- Hertshten Group — 英国
+- HRT Singapore — 新加坡
+- Hudson River Trading — 新加坡/美国/英国 ✅(3) [招聘页](https://www.hudsonrivertrading.com/careers/)
+- Hudson River Trading HK — 香港
+- Hudson River Trading London — 英国
+- Hudson River Trading Shanghai — 中国内地
+- Hutchin Hill — 美国
+- IMC (Chicago) — 美国
+- IMC Asia Pacific — 新加坡/香港
+- IMC Hong Kong — 香港
+- IMC London — 英国
+- IMC Shanghai — 中国内地
+- IMC Singapore — 新加坡
+- IMC Trading — 美国 ✅(14) [招聘页](https://careers.imc.com/us/en/search-results)
+- Infinity Trading — 香港
+- Integral Technology — 美国
+- Integral Technology Asia — 新加坡
+- Jane Capital Partners — 美国 [招聘页](https://jobs.ashbyhq.com/jane)
+- Jane Street — 中国内地/新加坡/美国/英国/香港 ✅(7) [招聘页](https://www.janestreet.com/join-jane-street/open-roles/)
+- Jane Street (via HK) — 新加坡
+- Jane Street Capital Asia — 香港
+- Jane Street Hong Kong — 香港
+- Jane Street London — 英国
+- Javelin Global Commodities — 美国/英国 ✅(1)
+- Jump Crypto — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/jumpcrypto)
+- Jump Trading — HK/CN/SG/HK/CN/US/UK/新加坡/美国/英国/香港 ✅(20) [招聘页](https://job-boards.greenhouse.io/jumptrading)
+- Jump Trading London — 英国
+- Jump Trading Shanghai — 中国内地
+- Jump Trading Singapore — 新加坡
+- Kaiju Capital — 新加坡/英国
+- Kershner Trading Group — 美国
+- Ketchum Trading — 美国
+- Kronos Research — 新加坡
+- Lansdowne Liquidity — 英国
+- Liquid Capital — 英国/香港 [招聘页](https://jobs.ashbyhq.com/liquid)
+- Mako Hong Kong — 香港
+- Mako Trading — 新加坡/美国/英国
+- Marex Solutions — 英国
+- Marquette Partners — 美国
+- Matrix Executions — 美国
+- Maven Securities — US/UK/中国内地/新加坡/美国/英国/香港 ✅(6) [招聘页](https://job-boards.greenhouse.io/mavensecurities)
+- Maven Securities HK — 香港
+- Maven Securities Singapore — 新加坡
+- Maverick Derivatives — 新加坡/美国 ✅(1) [招聘页](https://job-boards.greenhouse.io/maverickderivatives)
+- Mercuria — 中国内地/新加坡/美国/英国
+- Metabit Technology — 中国内地/新加坡/美国 ✅(1) [招聘页](https://job-boards.greenhouse.io/metabittechnologyllc)
+- Mint Tower — 英国
+- Mint Tower HK — 香港
+- Nico Trading — 美国
+- Nine Mile Financial — 美国
+- Old Mission Capital — 美国/英国 [招聘页](https://jobs.ashbyhq.com/old-mission-capital)
+- Old Mission London — 英国
+- Optimal Trading — 美国
+- Optiver — 新加坡/美国/英国/香港 ✅(6) [招聘页](https://optiver.com/working-at-optiver/career-opportunities/)
+- Optiver (Austin) — 美国
+- Optiver Amsterdam-London — 英国
+- Optiver Asia Pacific — 新加坡/香港
+- Optiver Hong Kong — 香港
+- Optiver London — 英国
+- Optiver Shanghai — 中国内地
+- Optiver Singapore — 新加坡
+- Optiver US — 中国内地/新加坡/美国 [招聘页](https://job-boards.greenhouse.io/optiverus)
+- OSTC — 英国
+- PDT Capital — 美国
+- Peak6 — 美国 ✅(2) [招聘页](https://job-boards.greenhouse.io/peak6)
+- Pico Quantitative Trading — 美国 [招聘页](https://job-boards.greenhouse.io/picoquantitativetrading)
+- Presto Labs — 新加坡 [招聘页](https://jobs.lever.co/prestolabs)
+- Prime Trading — 美国
+- QRT Shanghai — 中国内地
+- QRT Singapore — 新加坡
+- Quadrature Capital — 英国 ✅(1) [招聘页](https://job-boards.greenhouse.io/quadraturecapital)
+- Quantbox Research — 新加坡 [招聘页](https://job-boards.greenhouse.io/quantboxresearchpte)
+- Quantitative Systematic Strategies — 英国
+- Quantlab — 美国
+- Quantlab Financial — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/quantlab)
+- Qube Research & Technologies — 新加坡/美国/英国/香港 ✅(5) [招聘页](https://job-boards.greenhouse.io/quberesearchandtechnologies)
+- Radix Trading — 美国/英国 ✅(3) [招聘页](https://jobs.lever.co/radix)
+- Rock Trading — 美国
+- Rockford Trading — 美国
+- Ronin Capital — 美国
+- Scientech Research — 中国内地/美国 ✅(2) [招聘页](https://jobs.ashbyhq.com/scientech-research)
+- Sentosa Capital — 新加坡
+- SESCO — 美国 ✅(1) [招聘页](https://job-boards.greenhouse.io/sesco)
+- Seven Eight Capital — 美国
+- Seven Points Capital — 美国
+- SIG Bala Cynwyd — 美国
+- SIG Hong Kong — 香港
+- SIG London — 英国
+- SIG Shanghai — 中国内地
+- Simplex Trading — 美国 ✅(1) [招聘页](https://job-boards.greenhouse.io/simplextrading)
+- Sinara — 英国
+- SMB Capital — 美国
+- Spot Trading — 美国
+- Squarepoint Capital — UK/SG/UK/SG/HK/US/UK/US/UK/SG/US/UK/SG/HK/新加坡/美国/英国/香港 ✅(5) [招聘页](https://job-boards.greenhouse.io/squarepointcapital)
+- Squarepoint Singapore — 新加坡
+- Sumo Capital — 美国
+- Sun Trading — 美国
+- Sun Trading Europe — 英国
+- Susquehanna (SIG) — 美国
+- Susquehanna International Group — 新加坡/美国/英国/香港 ✅(21) [招聘页](https://careers.sig.com/search-jobs)
+- Susquehanna Private Equity — 美国
+- Sussex Partners — 英国
+- T3 Trading Group — 美国
+- Talos Trading — US/UK/美国 [招聘页](https://jobs.ashbyhq.com/talos-trading)
+- Tanius Technology — 美国 ✅(2) [招聘页](https://job-boards.greenhouse.io/tanius)
+- Taurus Trading — 新加坡
+- Teza Technologies — 美国 ✅(1) [招聘页](https://jobs.ashbyhq.com/teza-technologies)
+- TGS Management — 美国
+- Tibra Capital — 美国/英国
+- Tibra London — 英国
+- Tibra Singapore — 新加坡
+- Tibra Trading Europe — 英国
+- Tios Capital — 英国 ✅(1)
+- Tower Research Capital — SG/HK/CN/新加坡/美国/英国/香港 ✅(7) [招聘页](https://job-boards.greenhouse.io/towerresearchcapital)
+- Tower Research HK — 香港
+- Tower Research London — 英国
+- Tower Research Shanghai — 中国内地
+- Tower Research Singapore — 新加坡
+- Tradebot Systems — 美国
+- Tradelink Securities — 美国
+- Tradition — 新加坡/美国/英国
+- Traditum Group — 美国
+- Trafigura — 中国内地/新加坡/美国/英国
+- TransMarket Group — 新加坡/美国/英国 ✅(3) [招聘页](https://job-boards.greenhouse.io/transmarketgroup)
+- TransMarket London — 英国
+- Tricon Energy — 新加坡/美国 ✅(1)
+- Tsagas Capital — 美国
+- Two Roads Trading — 美国
+- Tyler Capital — 美国/英国
+- Valkyrie Trading — 美国 ✅(1) [招聘页](https://jobs.lever.co/valkyrietrading)
+- Vatic Labs — 美国/英国 [招聘页](https://job-boards.greenhouse.io/vaticlabs)
+- Vatic London — 英国
+- Vatic Singapore — 新加坡
+- Virtu Financial — 新加坡/美国 ✅(8) [招聘页](https://job-boards.greenhouse.io/virtu)
+- Virtu HK — 香港
+- Virtu Shanghai — 中国内地
+- Virtu Singapore — 新加坡
+- Vitol — 新加坡/美国/英国
+- Vivcourt — 美国
+- Vivcourt London — 英国
+- Vivienne Court — 香港
+- Volant London — 英国
+- Volant Trading — 美国 ✅(1)
+- WH Trading — 美国
+- Wintermute — UK/SG/US/UK/新加坡/美国/英国 ✅(1) [招聘页](https://job-boards.greenhouse.io/wintermute)
+- Wolverine Trading — 美国 ✅(2)
+- WorldQuant Singapore — 新加坡
+- XR Trading — 美国
+- XTX Markets — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/xtxmarketstechnologies)
+- XTX Singapore — 新加坡
+- Y-Intercept — 香港 ✅(1) [招聘页](https://job-boards.greenhouse.io/yintercepthongkonglimited)
+
+## 对冲基金/量化基金（450）
+- Abax Global Capital — 香港
+- Abraham Trading Company — 美国
+- Acadian Asset Management — 新加坡/美国/英国 ✅(1)
+- ActusRayPartners — 美国
+- Aflac — 多地区/美国 ✅(1)
+- Albatross Labs — 多地区/美国 ✅(1)
+- Aleto — 多地区/美国 ✅(2)
+- Allianz Global Investors — 美国/英国/香港
+- Alpha Sciences — 英国
+- Alphadyne — 美国
+- Alphadyne Asset Management — 新加坡/美国/英国/香港
+- Alphalex — 新加坡
+- AlphaSimplex — 美国
+- Alyeska Investment Group — 美国
+- American Century Investments — 美国/英国/香港 ✅(1)
+- Amundi — 新加坡/英国
+- Anatole Investment Management — 香港
+- Anchorage Capital Group — 美国/英国 [招聘页](https://jobs.lever.co/anchorage)
+- Angelo Gordon — 美国/英国/香港
+- Ansatz Capital — 美国 ✅(2) [招聘页](https://jobs.lever.co/ansatzcapital)
+- Anthelion Capital — 美国 ✅(2)
+- APG Asset Management — 美国/香港
+- Apollo Global Management — 新加坡/美国/英国/香港
+- APS Asset Management — 新加坡
+- AQR Capital — 美国
+- AQR Capital Management — 美国/英国 ✅(9) [招聘页](https://job-boards.greenhouse.io/aqr)
+- Arena Investors — 美国/英国
+- Ares Management — 新加坡/美国/英国/香港
+- Arrowpoint — 新加坡
+- Arrowstreet Capital — 美国 ✅(2) [招聘页](https://job-boards.greenhouse.io/arrowstreetcapital)
+- Artisan Partners — 美国/英国 [招聘页](https://job-boards.greenhouse.io/artisanpartners)
+- Asia Research & Capital Management — 香港
+- Aspect Capital — 美国/英国 ✅(2)
+- Aspect Capital (US) — 美国
+- Aspect Diversified — 英国
+- Aspex Management — 香港
+- Astaris Capital — 英国
+- Asymptote Capital — 多地区/美国 ✅(1)
+- Athos Capital — 香港
+- Autonomy Capital — 美国/英国
+- Avalok Capital — 香港
+- Avenue Capital Group — 新加坡/美国/英国
+- AXA Investment Managers — 英国
+- Axonic Capital — 美国
+- AXQ Capital — 中国内地/美国 ✅(2) [招聘页](https://job-boards.greenhouse.io/axq)
+- Baiont Quant — 中国内地
+- Balyasny — 美国
+- Balyasny (BAM) — 美国
+- Balyasny Asset Management — 新加坡/美国/英国/香港 ✅(11) [招聘页](https://job-boards.greenhouse.io/balyasny)
+- Balyasny Europe — 英国
+- Balyasny Hong Kong — 香港
+- Balyasny London — 英国
+- Balyasny Singapore — 新加坡
+- Bastion Trading — 多地区/美国 ✅(1)
+- Beach Point Capital — 美国/英国
+- BestEx Research — 多地区/美国 ✅(1)
+- BitCode — 多地区/美国 ✅(1)
+- Black Wing Asset Management — 中国内地
+- BlackRock — 新加坡/美国/英国/香港 ✅(1)
+- BlackShip Capital — 多地区/美国 ✅(1)
+- Blackstone Alternative (Quant) — 英国
+- Blue Owl Capital — 美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/blueowlcapital)
+- Blue Pool Capital — 香港
+- BlueCrest (US) — 美国
+- BlueCrest Capital — 英国
+- Bosera Asset Management — 中国内地/香港
+- Boussard & Gavaudan — 英国
+- Bracebridge Capital — 美国 ✅(1) [招聘页](https://job-boards.greenhouse.io/bracebridgecapital)
+- Brevan Howard — 新加坡/美国/英国 ✅(10) [招聘页](https://job-boards.greenhouse.io/brevanhoward)
+- Brevan Howard (NY) — 美国
+- Brevan Howard HK — 香港
+- Brevan Howard Singapore — 新加坡
+- Bridgewater Associates — 新加坡/美国 ✅(3) [招聘页](https://job-boards.greenhouse.io/bridgewater)
+- Bright Point Capital — 多地区/新加坡 ✅(1)
+- Brookfield Asset Management — 美国/英国
+- Brummer & Partners — 新加坡/英国
+- BTIG — 多地区/美国 ✅(1)
+- Campbell & Company — 美国
+- Candlestick Capital — 美国
+- Cantab (GAM Systematic) — 英国
+- Canyon Partners — 美国/英国
+- Capital Group — 多地区/新加坡/美国/英国/香港 ✅(1)
+- Capstone London — 英国
+- Capula (NY) — 美国
+- Capula HK — 香港
+- Capula Investment Management — 新加坡/美国/英国 ✅(2)
+- Capula Singapore — 新加坡
+- CastleKnight Management — 美国
+- Causeway Capital Management — 多地区/美国 ✅(1)
+- Caxton Associates — 新加坡/美国/英国
+- Caxton London — 英国
+- CDPQ — 新加坡/美国
+- Centerbridge Partners — 美国/英国
+- CGS International — 多地区/美国 ✅(1)
+- Chengqi Capital — 中国内地
+- Chesapeake Capital — 美国
+- Cheyne Capital — 英国
+- China Asset Management — 中国内地/香港
+- China Renaissance — 多地区/香港 ✅(1)
+- CI Financial — 美国
+- Cinctive Capital — 美国
+- Citadel — HK/SG/中国内地/新加坡/美国/英国/香港 ✅(10) [招聘页](https://www.citadel.com/careers/open-opportunities/)
+- Citadel GQS — 美国
+- Citadel Hong Kong — 香港
+- Citadel London — 英国
+- Citadel Singapore — 新加坡
+- CloudAlpha Capital — 香港
+- Coatue Management — 美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/coatue)
+- Coatue Quant — 美国
+- Coordinates Capital — 多地区/香港 ✅(1)
+- Corvex Management — 美国
+- CPP Investments — 美国/英国/香港
+- CQS — 美国/英国/香港
+- Crabel Capital — 美国
+- Crabel Capital Management — 美国/英国 [招聘页](https://job-boards.greenhouse.io/crabel)
+- Crabel London — 英国
+- Cubist Systematic Strategies — 美国/英国/香港
+- D. E. Shaw — 美国
+- D. E. Shaw & Co. — 美国/英国/香港 [招聘页](https://www.deshaw.com/careers)
+- Dare — 多地区/美国 ✅(1)
+- Davidson Kempner — 美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/1456754456yhgbhfg)
+- DebtBook — 多地区/美国 ✅(1)
+- Diameter Capital Partners — 美国/英国
+- Dime Lime Trading — 多地区/美国 ✅(1)
+- Dodge & Cox — 美国/英国 ✅(2)
+- Double Haven Capital — 香港
+- Dualitas Capital Management — 多地区/美国 ✅(1)
+- Dunn Capital Management — 美国
+- DWS Group — 美国/英国
+- Dymon Asia — 新加坡 ✅(1)
+- Dymon Asia (US) — 美国
+- Dymon Asia Capital — 新加坡/香港
+- Dymon Asia HK — 香港
+- Dymon London — 英国
+- Dynamic Technology Lab — 多地区/美国 ✅(1)
+- E Fund Management — 中国内地/香港
+- Eclipse Capital Management — 美国 [招聘页](https://job-boards.greenhouse.io/eclipse)
+- Egerton Capital — 英国
+- Eisler Capital — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/eislercapital)
+- Eisler Capital (NY) — 美国
+- Eisler Singapore — 新加坡
+- Element Capital — 美国
+- Element Capital Management — 美国
+- Element London — 英国
+- Ellington Management — 美国
+- Elliott Investment Management — 美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/elliottmanagement)
+- Engineer Gate — 多地区/美国 ✅(1)
+- ExodusPoint — 美国 ✅(2)
+- ExodusPoint Capital — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/exoduspoint)
+- ExodusPoint HK — 香港
+- ExodusPoint London — 英国
+- ExodusPoint Singapore — 新加坡
+- Farallon Capital Management — 新加坡/美国/香港
+- Fasanara Capital — 英国
+- FengHe Fund Management — 新加坡/香港
+- Fenix One — 多地区/新加坡 ✅(1)
+- Fidelity Investments — 美国 ✅(1)
+- Fiera Capital — 美国/英国
+- Fir Tree Partners — 美国
+- First Quadrant — 美国
+- Fisher Investments — 美国/英国
+- Florin Court — 英国
+- Florin Court Capital — 英国
+- Forest Greek Capital — 多地区/美国 ✅(1)
+- Fort LP — 美国
+- Fortress Investment Group — 美国/英国
+- Freestone Grove Partners — 美国
+- GAM Systematic — 英国
+- Garda Capital Partners — 美国 ✅(3)
+- Garda London — 英国
+- Garda Singapore — 新加坡
+- GCM Grosvenor — 多地区/美国 ✅(1)
+- Gemsstock — 英国
+- Glen Point Capital — 英国
+- Glenmede — 多地区/美国 ✅(1)
+- Glenview Capital Management — 美国
+- GMO — 新加坡/美国/英国 [招聘页](https://jobs.lever.co/gmo)
+- Golden Pine Capital — 香港
+- GoldenTree Asset Management — 新加坡/美国/英国
+- Graham Capital — 美国
+- Graham Capital Management — US/UK/美国 ✅(5) [招聘页](https://job-boards.greenhouse.io/grahamcapitalmanagement)
+- Graham London — 英国
+- Graticule Asset Management — 新加坡/香港
+- Graviton — UK/SG/US/UK/SG/新加坡 ✅(2)
+- Green Harmony — 多地区/香港 ✅(1)
+- Greenlight Capital — 美国 [招聘页](https://jobs.lever.co/greenlight)
+- Greenwoods Asset Management — 中国内地/新加坡/香港
+- GSA Capital — US/UK/美国/英国 ✅(2) [招聘页](https://job-boards.greenhouse.io/gsacapital)
+- Harvest Fund Management — 中国内地/香港
+- Headlands (HF) — 美国
+- Hein Park Capital — 美国
+- Hel Ved Capital — 香港
+- High-Flyer Quant — 中国内地
+- Hillhouse Investment — 中国内地/新加坡/美国/香港
+- Hilltop Holding — 多地区/美国 ✅(1)
+- Holocene Advisors — 美国
+- Hood River Capital — 美国
+- Hosking Partners — 新加坡
+- Hudson Bay Capital — 美国/英国
+- Hudson Bay HK — 香港
+- Hudson Bay London — 英国
+- Hudson Bay Singapore — 新加坡
+- Hull Street Energy — 多地区/美国 ✅(1)
+- ICBC International — 多地区/香港 ✅(1)
+- Ilex Capital Partners — 英国
+- Indus Capital Partners — 美国/香港
+- InfiniteQuant — 美国 ✅(1)
+- Interactive Brokers Group — 多地区/新加坡/美国/英国/香港 ✅(1)
+- Invesco — 新加坡/美国/英国/香港 ✅(3)
+- ISAM — 美国/英国 ✅(1) [招聘页](https://job-boards.greenhouse.io/isam)
+- Jain Global — 新加坡/美国/英国/香港 ✅(6) [招聘页](https://job-boards.greenhouse.io/jainglobal)
+- Jain Global Hong Kong — 香港
+- Jain Global London — 英国
+- Jain Global Singapore — 新加坡
+- Janchor Partners — 香港
+- JCAP / Jebsen Capital — 多地区/香港 ✅(1)
+- Jiaqi Investment — 中国内地
+- Jump Capital London — 英国
+- Kadensa Capital — 香港
+- Karst Peak Capital — 香港
+- Kepos Asia — 新加坡
+- Kepos Capital — 美国
+- Kernel Trading Technologies — 多地区/美国 ✅(1)
+- Keywise Capital — 香港
+- King Street Capital — 新加坡/美国/英国
+- Kirkoswald — 英国
+- Kirkoswald Asset Management — 美国/英国
+- Kite Lake Capital — 英国
+- Knighthead Capital — 美国/英国
+- Kuande Investment — 中国内地
+- Lansdowne Partners — 英国
+- Laurion Capital — 美国
+- Laurion Capital Management — 美国/英国/香港
+- Legal & General Investment Management — 美国/英国
+- LegendArb — 多地区/美国 ✅(2)
+- Lighthouse Investment Partners — 美国/英国 [招聘页](https://job-boards.greenhouse.io/lighthouse)
+- LIM Advisors — 香港
+- Lingjun Investment — 中国内地
+- Lion Global Investors — 新加坡
+- LMR HK — 香港
+- LMR Partners — 美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/lmr)
+- LMR Partners (NY) — 美国
+- LMR Singapore — 新加坡
+- Lone Pine Capital — 美国
+- Loomis Sayles — 新加坡/美国/英国
+- Los Angeles Capital Management — 美国
+- Lynx (US) — 美国
+- Lynx Asset Management — 英国
+- Magnetar Capital — 美国/英国 [招聘页](https://job-boards.greenhouse.io/magnetar)
+- Man Group — 中国内地/新加坡/美国/英国/香港 ✅(10) [招聘页](https://job-boards.greenhouse.io/mangroup)
+- Man Group (NY) — 美国
+- Man Group / Man AHL — 英国
+- Man Group HK — 香港
+- Man Group Singapore — 新加坡
+- Marathon Asset Management — 美国/英国
+- Marathon Trading — 美国
+- Marble Bar Asset Management — 英国
+- Mariner Investment Group — 美国
+- Marshall Wace — US/UK/新加坡/美国/英国/香港 ✅(2) [招聘页](https://job-boards.greenhouse.io/marshallwace)
+- Marshall Wace (NY) — 美国
+- Marshall Wace HK — 香港
+- Marshall Wace Singapore — 新加坡
+- Martingale Asset Management — 美国
+- Maverick Capital — 美国
+- Mecuria Energy — 多地区/美国 ✅(1)
+- Melqart Asset Management — 英国
+- Mesirow — 美国
+- MFS Investment Management — 新加坡/美国/英国
+- Millburn Ridgefield — 美国
+- Millennium — 新加坡/美国 ✅(9)
+- Millennium Hong Kong — 香港
+- Millennium London — 英国
+- Millennium Management — 新加坡/美国/英国/香港
+- Millennium Singapore — 新加坡
+- Minghong Investment — 中国内地
+- Mingshi Investment Management — 中国内地/英国/香港
+- MiQ — 多地区/美国 ✅(1)
+- Mirae Asset Global Investments — 美国/英国
+- Modular Asset Management — 新加坡
+- Monarch Alternative Capital — 美国/英国
+- Moore Capital Management — 美国/英国
+- Mubadala — 美国/英国
+- Mulvaney Capital Management — 英国
+- MY Capital — 多地区/香港 ✅(1)
+- Myriad Asset Management — 香港
+- Napier Park Global Capital — 美国/英国
+- Naya Capital Management — 英国
+- Nikko Asset Management — 新加坡/英国
+- Nine Masts Capital — 香港
+- NISA Investment Advisors — 多地区/美国 ✅(1)
+- Nomura Asset Management — 新加坡/英国
+- Norges Bank Investment Management — 新加坡/美国/英国
+- Numerai — 美国
+- Oaktree Capital Management — 新加坡/美国/英国/香港
+- Oasis Management — 香港 [招聘页](https://job-boards.greenhouse.io/oasis)
+- OMERS — 美国/英国
+- Ontario Teachers' Pension Plan — 新加坡/英国
+- Oryctérope Transalpin — 多地区/美国 ✅(1)
+- Ovata Capital Management — 香港
+- Oxford Asset Management — 英国
+- Palmer Square Capital Management — 美国 [招聘页](https://jobs.lever.co/heyrowan)
+- Pan Capital — 多地区/香港 ✅(3)
+- Panview Capital — 香港
+- Panyao Capital — 中国内地
+- Parametric Portfolio Associates — 美国
+- PDT Partners — 美国 [招聘页](https://job-boards.greenhouse.io/pdtpartners)
+- Pershing Square Capital — 美国
+- Pertento Partners — 英国
+- PGIM — 新加坡/美国/英国
+- Pharo — 英国
+- Pine River — 美国
+- Pine River Capital Management — 美国/英国/香港
+- Pinpoint Asset Management — 中国内地/香港
+- Point72 — UK/HK/新加坡/美国/英国/香港 ✅(18) [招聘页](https://job-boards.greenhouse.io/point72)
+- Point72 / Cubist — 美国
+- Point72 Academy — 美国
+- Point72 Hong Kong — 香港
+- Point72 London — 英国
+- Point72 Singapore — 新加坡
+- Polymer Capital — 美国/香港 ✅(1)
+- Polymer Capital Management — 新加坡/香港
+- Principal Financial Group — 美国/英国/香港
+- PSP Investments — 英国
+- QRT Hong Kong — 香港
+- Quadeye — 多地区/美国 ✅(5)
+- Quantedge (US) — 美国
+- Quantedge Capital — 新加坡/美国
+- Quantitative Investment Management — 美国
+- QuantMatter — 多地区/美国 ✅(1)
+- Qube RT (NY) — 美国
+- Radix (HF) — 美国
+- Ramiel Capital — 美国 ✅(1) [招聘页](https://jobs.ashbyhq.com/ramielcapital)
+- Readystate — 美国 [招聘页](https://job-boards.greenhouse.io/readystate)
+- Redwood Capital Management — 美国
+- Renaissance Technologies — 美国
+- Robeco — 香港
+- Rokos (NY) — 美国
+- Rokos Capital — 英国
+- Rokos Capital Management — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/rokoscapital)
+- Ruitian Capital — 中国内地
+- Russell Investments — 中国内地/美国/英国
+- Saba Capital — 美国
+- Saba Capital Management — 美国/英国
+- Sachem Head Capital — 美国
+- Sandbar Asset Management — 英国 [招聘页](https://jobs.ashbyhq.com/sandbar)
+- Scalpe Trade — 多地区/美国 ✅(2)
+- Schonfeld — 美国/英国 ✅(10)
+- Schonfeld HK — 香港
+- Schonfeld London — 英国
+- Schonfeld Singapore — 新加坡
+- Schonfeld Strategic Advisors — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/schonfeld)
+- Sculptor Capital Management — 美国/英国/香港
+- Second Foundation — 多地区/美国 ✅(1)
+- Segantii (SG) — 新加坡
+- Segantii Capital — 香港
+- Segantii Capital Management — 香港
+- Select Equity Group — 美国
+- Senator Investment Group — 美国
+- SG Cap Trading — 多地区/美国 ✅(2)
+- Shanghai Pinjiu Investment — 中国内地
+- Silver Point Capital — 美国
+- SilverArc Capital — 多地区/香港 ✅(1)
+- Sirius Energy SA — 多地区/美国 ✅(1)
+- Sixth Street — 美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/sixthstreet)
+- Sona Asset Management — 英国 [招聘页](https://jobs.ashbyhq.com/sona)
+- Spark Investment Management — 多地区/美国 ✅(1)
+- Spartak Trading — 多地区/美国 ✅(1)
+- Springs Capital — 中国内地/香港
+- Squarepoint (NY) — 美国
+- Squarepoint HK — 香港
+- Sryantra Capital — 多地区/美国 ✅(3)
+- SSE — 多地区/美国 ✅(1)
+- Starboard Value — 美国
+- State Street — 美国/英国
+- Stevens Capital Management — 美国 ✅(2)
+- STX — 多地区/美国 ✅(3)
+- Sunrise Futures — 多地区/美国 ✅(1)
+- SurgoCap Partners — 美国
+- Swiss Re — 多地区/美国 ✅(1)
+- Symmetry Investments — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/symmetry)
+- Synthesis — 多地区/美国/英国 ✅(1)
+- Systematica Investments — 新加坡/美国/英国
+- Tairen Capital — 中国内地/香港
+- Taula Capital — 英国
+- TCI Fund Management — 英国
+- Teza Capital — 美国
+- Teza HK — 香港
+- The Carlyle Group — 新加坡/美国/英国/香港
+- The Voleon Group — 美国 ✅(2) [招聘页](https://jobs.ashbyhq.com/voleon)
+- Third Point — 美国
+- Tianyan Capital — 中国内地 ✅(2)
+- Tiger Global Management — 美国 [招聘页](https://jobs.ashbyhq.com/tiger)
+- Time Seventeen — 多地区/美国 ✅(3)
+- Torchcast AI — 多地区/美国 ✅(1)
+- Torq Capital Management — 香港 [招聘页](https://job-boards.greenhouse.io/torq)
+- TPG — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/tpgcareers)
+- Trasteel Trading Holding SA — 多地区/香港 ✅(2)
+- Trexquant — 美国 ✅(1)
+- Trexquant Investment — 美国
+- Trian Partners — 美国
+- Triata Capital — 香港
+- Trillium — 多地区/美国 ✅(1)
+- Trium Alternatives — 英国
+- Trium Capital — 英国
+- Trivest Advisors — 香港
+- TSY Capital — 多地区/美国 ✅(1)
+- Tudor HK — 香港
+- Tudor Investment — 美国
+- Tudor Investment Corporation — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/tudorgroup)
+- Tudor London — 英国
+- Two Sigma — 中国内地/美国/英国/香港 ✅(3) [招聘页](https://job-boards.greenhouse.io/twosigma)
+- Two Sigma (Asia) — 新加坡
+- Two Sigma London — 英国
+- Two Sigma Securities — 美国
+- Tybourne Capital — 香港
+- Tyrus Capital — 英国
+- Ubiquant Investment — 中国内地
+- Unigestion — 英国
+- ValueAct Capital — 美国/英国
+- Vanguard — 美国/英国
+- Vantage Point Asset Management — 新加坡
+- Verition Fund Management — 新加坡/美国/英国 ✅(3) [招聘页](https://job-boards.greenhouse.io/verition)
+- Verition HK — 香港
+- Verition London — 英国
+- Verition Singapore — 新加坡
+- Viking Global Investors — 美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/vikingglobalinvestors)
+- Voloridge Investment Management — 美国 [招聘页](https://job-boards.greenhouse.io/voloridgeinvestmentmanagement)
+- Voya Investment Management — 美国
+- Walleye Capital — 新加坡/美国/英国 ✅(7) [招聘页](https://job-boards.greenhouse.io/walleyecapital)
+- Walleye HK — 香港
+- Walleye London — 英国
+- Walleye Singapore — 新加坡
+- Ward Ferry Management — 香港
+- Waterfall Asset Management — 多地区/美国 ✅(1)
+- Weiss Multi-Strategy — 美国
+- Weiss Multi-Strategy Advisers — 美国
+- Wellington Management — 新加坡/美国/英国/香港
+- Welton Investment Partners — 美国
+- Whitebox Advisors — 美国
+- Winton — 美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/winton)
+- WizardQuant — 中国内地/多地区/美国 ✅(2)
+- Woodline Partners — 美国
+- WorldQuant — 中国内地/新加坡/美国/英国/香港 ✅(4) [招聘页](https://job-boards.greenhouse.io/worldquant)
+- Xantium — US/UK/多地区/美国 ✅(1)
+- XY Capital — 多地区/美国 ✅(1)
+- Yanfu Investments — 中国内地
+- Yinnuo Investment — 中国内地
+- Yubo Trading — 多地区/美国 ✅(1)
+- Zeal Asset Management — 香港
+- Zero Plus Derivatives — 多地区/美国 ✅(1)
+
+## 投行 Markets/Strats（207）
+- ABN AMRO — 英国
+- AIB — 英国
+- ANZ Singapore — 新加坡
+- Aviva Investors — 英国 ✅(1)
+- Banco Sabadell — 英国
+- Bank of America — 新加坡/美国/英国/香港 ✅(8)
+- Bank of America Hong Kong — 香港
+- Bank of America London — 英国
+- Bank of America Singapore — 新加坡
+- Bank of China — 中国内地/英国/香港
+- Bank of Ireland — 英国
+- Barclays — 新加坡/美国/英国/香港 ✅(7)
+- Barclays Hong Kong — 香港
+- Barclays Singapore — 新加坡
+- Barclays US — 美国
+- BBVA — 美国/英国
+- BGC Group — 新加坡/美国/英国
+- BMO Capital Markets — 美国/英国
+- BNP Paribas Hong Kong — 香港
+- BNP Paribas London — 英国
+- BNP Paribas Singapore — 新加坡
+- BNP Paribas US — 美国
+- BNY — 美国/英国
+- BNY Markets — 美国
+- BOCI — 香港
+- Brookfield — 美国 ✅(1)
+- BTG Pactual — 美国/英国 [招聘页](https://job-boards.greenhouse.io/btgpactual)
+- Cantor Fitzgerald — 美国/英国/香港
+- Capital One Markets — 美国
+- Cboe — 美国
+- China Construction Bank — 中国内地/香港
+- China Galaxy Securities — 中国内地
+- China Securities (CSC) — 中国内地/香港
+- CIBC — 美国/英国
+- CICC — 中国内地/美国/英国/香港 ✅(1)
+- CICC International — 香港
+- CIMB — 新加坡
+- Citi — 新加坡/美国/英国/香港 ✅(7)
+- Citi Hong Kong — 香港
+- Citi London — 英国
+- Citi Singapore — 新加坡
+- CITIC Securities — 中国内地/香港
+- CITIC Securities International — 香港
+- Citizens — 美国
+- Citizens Financial Group — 美国
+- CMB International — 香港
+- CME Group — 新加坡/美国/英国
+- Commerzbank — 英国
+- Credit Agricole CIB — 新加坡/美国/英国/香港
+- Credit Agricole Hong Kong — 香港
+- Credit Agricole London — 英国
+- Credit Agricole Singapore — 新加坡
+- Daiwa Securities — 美国/英国/香港
+- Danske Bank — 英国
+- DBS Bank — 中国内地/新加坡/香港
+- Deutsche Bank — 新加坡/美国/英国 ✅(6)
+- Deutsche Bank Hong Kong — 香港
+- Deutsche Bank London — 英国
+- Deutsche Bank Singapore — 新加坡
+- Deutsche Bank US — 美国
+- DNB — 英国 [招聘页](https://jobs.lever.co/dnb)
+- Emirates NBD — 英国
+- Euronext — 英国
+- Everbright Securities — 中国内地/香港
+- Evercore — 美国/英国/香港
+- Fifth Third Bank — 美国
+- First Abu Dhabi Bank — 新加坡/英国
+- Founder Securities — 中国内地
+- GF Securities — 中国内地/香港
+- GIC — 新加坡/美国/英国
+- Goldman Sachs — 中国内地/新加坡/美国/英国/香港 ✅(15)
+- Goldman Sachs Hong Kong — 香港
+- Goldman Sachs London — 英国
+- Goldman Sachs Singapore — 新加坡
+- Guggenheim Partners — 美国/英国
+- Guosen Securities — 中国内地
+- Guotai Junan — 中国内地/香港
+- Guotai Junan International — 香港
+- Haitong International — 香港
+- Handelsbanken — 英国
+- HKEX — 香港
+- HKMA — 香港
+- Houlihan Lokey — 美国/英国/香港
+- HSBC — 新加坡/美国/英国/香港 ✅(1)
+- HSBC Hong Kong — 香港
+- HSBC Singapore — 新加坡
+- HSBC US — 美国
+- Huatai International — 新加坡/香港 ✅(2)
+- Huatai Securities — 中国内地/美国/香港
+- ICBC — 中国内地/英国/香港
+- ICE — 美国
+- ICE Futures Europe — 英国
+- ING — 多地区/新加坡/美国/英国 ✅(2)
+- Intesa Sanpaolo — 英国
+- Itau BBA — 美国/英国
+- Jefferies — 新加坡/美国/英国/香港 ✅(2)
+- Jefferies London — 英国
+- JPMorgan — 新加坡/美国
+- JPMorgan Chase — 新加坡/美国/英国/香港 ✅(33)
+- JPMorgan Hong Kong — 香港
+- JPMorgan London — 英国
+- JPMorgan Singapore — 新加坡
+- Julius Baer — 新加坡/香港
+- KeyBanc — 美国
+- KeyBank — 美国
+- Lazard — 美国/英国 ✅(1)
+- Legal & General — 英国
+- Lloyds Banking Group — 英国
+- Lombard Odier — 新加坡/英国/香港
+- LSEG — 美国/英国
+- M&T Bank — 美国
+- Macquarie Group — 新加坡/美国/英国/香港 ✅(3)
+- Macquarie Hong Kong — 香港
+- Macquarie London — 英国
+- Macquarie Singapore — 新加坡
+- Macquarie US — 美国
+- MarketAxess — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/marketaxess)
+- Maybank — 新加坡
+- Mediobanca — 英国
+- Mirae Asset Securities — 美国/香港
+- Mizuho — 新加坡/美国/英国/香港
+- Mizuho Americas — 美国
+- Mizuho Hong Kong — 香港
+- Mizuho London — 英国
+- Mizuho Singapore — 新加坡
+- Moelis & Company — 美国/英国/香港
+- Monex Group — 美国
+- Morgan Stanley — HK/SG/中国内地/新加坡/美国/英国/香港 ✅(10)
+- Morgan Stanley Hong Kong — 香港
+- Morgan Stanley London — 英国
+- Morgan Stanley Singapore — 新加坡
+- MUFG — 新加坡/美国/英国/香港 ✅(4)
+- MUFG Americas — 美国
+- MUFG Hong Kong — 香港
+- MUFG London — 英国
+- MUFG Singapore — 新加坡
+- Nasdaq — 美国/英国
+- Natixis — 美国/英国 ✅(1)
+- Natixis CIB — 美国
+- Natixis Hong Kong — 香港
+- Natixis London — 英国
+- Natixis Singapore — 新加坡
+- NatWest Group — 英国
+- NatWest Markets — 英国
+- Nomura — 新加坡/美国/英国/香港
+- Nomura Hong Kong — 香港
+- Nomura London — 英国
+- Nomura Singapore — 新加坡
+- Nomura US — 美国
+- Northern Trust — 美国/英国
+- Nuveen — 美国/英国
+- OCBC — 中国内地/新加坡/香港 ✅(1)
+- OCC — 美国
+- Oppenheimer & Co. — 美国/英国
+- Orient Securities — 中国内地
+- Perella Weinberg Partners — 美国/英国
+- Pictet — 新加坡/英国/香港
+- Piper Sandler — 美国/英国
+- PJT Partners — 美国/英国/香港
+- PNC Financial Services — 美国
+- Qatar National Bank — 英国
+- Rabobank — 美国
+- Raymond James — 美国/英国
+- RBC Capital Markets — 美国/英国 ✅(2)
+- RBC London — 英国
+- Regions Financial — 美国
+- Robert W. Baird — 美国/英国
+- Rothesay — 英国 ✅(2)
+- Rothschild & Co — 美国/英国
+- Santander — 美国/英国
+- Santander CIB — 美国
+- Santander London — 英国
+- Scotiabank — 美国/英国
+- SEB — 英国
+- SGX — 新加坡
+- Shenwan Hongyuan — 中国内地/香港
+- SMBC London — 英国
+- SMBC Nikko — 美国/英国/香港
+- SMBC Singapore — 新加坡
+- Societe Generale — 美国/英国/香港 ✅(3)
+- Societe Generale Hong Kong — 香港
+- Societe Generale London — 英国
+- Societe Generale Singapore — 新加坡
+- Societe Generale US — 美国
+- Standard Chartered — 新加坡/英国/香港
+- Standard Chartered Hong Kong — 香港
+- Standard Chartered London — 英国
+- State Street Markets — 美国
+- Stifel — 美国 ✅(1)
+- Stifel Financial — 美国/英国
+- TD Securities — 新加坡/美国/英国
+- Temasek — 中国内地/新加坡/美国/英国
+- TP ICAP — 新加坡/美国/英国
+- Tradeweb — 美国/英国/香港 ✅(1) [招聘页](https://job-boards.greenhouse.io/tradeweb)
+- Tradeweb London — 英国
+- Truist Securities — 美国
+- UBS Hong Kong — 香港
+- UBS London — 英国
+- UBS Singapore — 新加坡
+- UBS US — 美国
+- UOB — 新加坡
+- US Bancorp — 美国
+- Vontobel — 美国/英国
+- Wells Fargo — 美国/英国 ✅(2)
+- William Blair — 美国/英国 [招聘页](https://job-boards.greenhouse.io/williamblair)
+- XP Inc. — 美国 [招聘页](https://job-boards.greenhouse.io/xpinc)
+- Zhongtai Securities — 中国内地
+
+## 大宗商品/能源交易（144）
+- ADM — 美国
+- ADM London — 英国
+- ADNOC Global Trading (SG) — 新加坡
+- Aramco Trading Singapore — 新加坡
+- Arctic Lake — 英国
+- Argus Media — 英国
+- Axpo UK — 英国
+- Balyasny Commodities — 美国
+- BP Singapore — 新加坡
+- BP Trading & Shipping — 英国
+- BP Trading (Houston) — 美国
+- Bunge — 美国
+- Bunge Singapore — 新加坡
+- Calpine — 美国
+- Cargill China — 中国内地
+- Cargill London — 英国
+- Cargill Singapore — 新加坡
+- Cargill Trading — 新加坡/美国/英国
+- Castleton Commodities — 新加坡/美国/英国
+- Castleton London — 英国
+- Castleton Singapore — 新加坡
+- Centalion — US/SG/新加坡 ✅(1)
+- Centrica Energy — 英国
+- ChemChina Petroleum — 新加坡
+- Chevron Singapore — 新加坡
+- Chevron Supply & Trading — 美国
+- China Resources — 香港
+- Citadel Commodities — 美国
+- CNOOC Trading — 新加坡
+- ConocoPhillips Commercial — 美国
+- Conrad Energy — 英国
+- Constellation — 美国
+- Direct Energy — 美国
+- DRW Energy — 美国
+- ED&F Man — 英国
+- EDF Trading — 英国
+- EDF Trading NA — 美国
+- Energy Transfer — 美国
+- Engie Global Markets — 英国
+- Enterprise Products — 美国
+- Equinor (US) — 美国
+- Equinor London — 英国
+- Equinor Singapore — 新加坡
+- ExxonMobil Global Trading — 美国
+- ExxonMobil London — 英国
+- ExxonMobil Singapore — 新加坡
+- Freepoint Commodities — 新加坡/美国/英国
+- Freepoint London — 英国
+- Freepoint Singapore — 新加坡
+- Glencore (US) — 美国 ✅(1)
+- Glencore London — 英国
+- Glencore Shanghai — 中国内地
+- Glencore Singapore — 新加坡
+- Gunvor (Houston) — 美国
+- Gunvor London — 英国
+- Gunvor Singapore — 新加坡
+- Hartree — 美国
+- Hartree London — 英国
+- Hartree Partners — 新加坡/美国/英国
+- Hartree Singapore — 新加坡
+- Ineos Trading — 英国
+- Itochu Singapore — 新加坡
+- Jump Commodities — 美国
+- Koch Supply & Trading — 新加坡/美国/英国
+- Louis Dreyfus China — 中国内地
+- Louis Dreyfus Company — 中国内地/新加坡/美国/英国 ✅(1)
+- Louis Dreyfus London — 英国
+- Louis Dreyfus Singapore — 新加坡
+- Macquarie Commodities — 美国
+- Macquarie Commodities London — 英国
+- Macquarie HK Commodities — 香港
+- Macquarie Singapore Commodities — 新加坡
+- Marathon Petroleum — 美国
+- Marex — 新加坡/美国/英国/香港 ✅(1)
+- Marubeni America — 美国
+- Marubeni Singapore — 新加坡
+- Mercuria (Houston) — 美国
+- Mercuria London — 英国
+- Mercuria Singapore — 新加坡
+- Millennium Commodities — 美国
+- Mitsubishi Singapore — 新加坡
+- Mitsui & Co USA — 美国
+- Mitsui HK — 香港
+- Mitsui Singapore — 新加坡
+- NextEra Energy Marketing — 美国
+- Noble Group — 新加坡
+- Noble Group HK — 香港
+- Octopus Energy Trading — 英国
+- Olam / Olam Agri — 新加坡
+- Onyx Singapore — 新加坡
+- Orsted — 英国
+- Pavilion Energy — 新加坡
+- PetroChina International Singapore — 新加坡
+- Petroineos — 英国
+- Petronas Trading — 新加坡
+- Phillips 66 Commercial — 美国
+- RWE Supply & Trading — 英国
+- Sembcorp — 新加坡
+- Sempra — 美国
+- Shell Singapore — 新加坡
+- Shell Trading — 新加坡/美国/英国
+- Shell Trading (Houston) — 美国
+- Sinochem HK — 香港
+- Sinopec (Unipec) Singapore — 新加坡
+- Socar Trading — 英国
+- SSE Energy Markets — 英国
+- Statkraft UK — 英国
+- StoneX — 新加坡/美国/英国 ✅(1)
+- Sucden Financial — 英国
+- Sumitomo Singapore — 新加坡
+- Tenaska — 美国
+- TotalEnergies Singapore — 新加坡
+- TotalEnergies Trading — 新加坡/美国/英国
+- Trafigura (Houston) — 美国
+- Trafigura London — 英国
+- Trafigura Shanghai — 中国内地
+- Trafigura Singapore — 新加坡
+- Twin Eagle — 美国
+- Unipec Asia — 香港
+- Uniper — 英国
+- Uniper (US) — 美国
+- Valero — 美国
+- Vistra — 美国
+- Vitol (Houston) — 美国
+- Vitol Americas — 美国
+- Vitol London — 英国
+- Vitol Shanghai — 中国内地
+- Vitol Singapore — 新加坡
+- Wilmar — 新加坡
+- 中信期货 — 中国内地
+- 中化 Sinochem — 中国内地
+- 中海油 CNOOC — 中国内地
+- 中石油国际 PetroChina International — 中国内地
+- 中粮 COFCO — 中国内地
+- 南华期货 — 中国内地
+- 厦门国贸 — 中国内地
+- 厦门象屿 — 中国内地
+- 国泰君安期货 — 中国内地
+- 宏源期货 — 中国内地
+- 建发股份 — 中国内地
+- 永安期货 — 中国内地
+- 物产中大 — 中国内地
+- 联合石化 Unipec — 中国内地
+- 银河期货 — 中国内地
+
+## 资管量化（104）
+- abrdn — 新加坡/英国/香港
+- AIA Investment Management — 香港
+- AllianceBernstein — 新加坡/美国/英国 ✅(1)
+- Allianz GI HK — 香港
+- Allianz GI Singapore — 新加坡
+- American Century — 美国
+- Amova AM — 新加坡
+- Apollo — 美国
+- Ares — 美国
+- Athene — 美国
+- Axioma (SimCorp) — 美国
+- Baillie Gifford — 美国/英国
+- BlackRock (Systematic) — 美国
+- BlackRock HK — 香港
+- BlackRock London — 英国
+- BlackRock Singapore — 新加坡
+- Blackstone — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/blackstone)
+- Bloomberg Quant — 美国
+- Carlyle — 美国
+- China AMC HK — 香港
+- Columbia Threadneedle — 美国/英国
+- Columbia Threadneedle London — 英国
+- Dimensional Fund Advisors — 新加坡/美国/英国 ✅(2) [招聘页](https://jobs.ashbyhq.com/dimensional)
+- E Fund HK — 香港
+- Eastspring Investments — 新加坡/香港
+- FactSet — 美国/英国
+- Federated Hermes — 美国/英国
+- Federated Hermes London — 英国
+- Fidelity HK — 香港
+- Fidelity International — 中国内地/英国
+- Fidelity Quant — 美国
+- Fidelity Singapore — 新加坡
+- Franklin Templeton — 新加坡/美国/英国
+- Fullerton Fund Management — 新加坡
+- Goldman Sachs Asset Management QIS — 美国
+- Hang Seng Investment Management — 香港
+- HKMA Exchange Fund — 香港
+- Insight Investment — 英国
+- Invesco HK — 香港
+- Invesco London — 英国
+- Invesco Quant — 美国
+- Janus Henderson — 新加坡/美国/英国
+- JPMorgan Asset Management — 美国
+- Jupiter — 英国
+- Just Group — 英国
+- KKR — 新加坡/美国/英国/香港
+- Lazard Asset Management — 美国
+- Legal & General IM — 英国
+- LGIM — 英国
+- Lion Global — 新加坡
+- Liontrust — 英国
+- M&G — 英国
+- Manulife IM HK — 香港
+- MetLife IM — 美国
+- Morgan Stanley IM — 美国
+- MSCI — 美国/英国
+- MSCI London — 英国
+- Neuberger Berman — 美国/英国/香港 ✅(3)
+- Nikko AM Asia — 新加坡
+- Ninety One — 英国
+- Northern Trust AM — 美国
+- Numerix — 美国/英国 [招聘页](https://job-boards.greenhouse.io/numerix)
+- Pension Insurance Corp — 英国
+- PGIM Quant — 美国
+- Phoenix Group — 英国
+- PIMCO — 新加坡/美国/英国/香港
+- PIMCO London — 英国
+- PIMCO Singapore — 新加坡
+- Principal — 美国
+- Prudential — 美国
+- Prudential HK — 香港
+- Research Affiliates — 美国
+- Royal London AM — 英国
+- Ruffer — 英国
+- S&P Global — 美国/英国
+- Schroders — 新加坡/英国/香港
+- Schroders HK — 香港
+- Schroders Singapore — 新加坡
+- State Street Global Advisors — 美国
+- T. Rowe Price — 新加坡/美国/英国/香港
+- TIAA — 美国
+- UBS AM Singapore — 新加坡
+- Value Partners — 中国内地/新加坡/香港
+- Vanguard Quant — 美国
+- Voya — 美国
+- Wellington — 美国
+- 中国人寿资管 — 中国内地
+- 中欧基金 — 中国内地
+- 华泰柏瑞 — 中国内地
+- 南方 — 中国内地
+- 博时 — 中国内地
+- 嘉实 — 中国内地
+- 国泰基金 — 中国内地
+- 富国 — 中国内地
+- 工银瑞信 — 中国内地
+- 平安资管 — 中国内地
+- 广发基金 — 中国内地
+- 建信基金 — 中国内地
+- 招商基金 — 中国内地
+- 易方达 — 中国内地
+- 景顺长城 — 中国内地
+- 汇添富 — 中国内地
+- 泰康资管 — 中国内地
+- 社保基金 — 中国内地
+
+## 加密交易（92）
+- Altonomy — 新加坡/美国
+- Amber Group — 新加坡/美国/香港 ✅(2) [招聘页](https://jobs.lever.co/ambergroup)
+- Amber Group (US) — 美国
+- Amber Group HK — 香港
+- Amber Premium — 新加坡/香港
+- Anchorage — 美国
+- Anchorage Digital — 新加坡/美国 [招聘页](https://job-boards.greenhouse.io/anchoragedigital)
+- Arbelos Markets — 美国
+- Auros — 新加坡/英国 [招聘页](https://job-boards.greenhouse.io/aurosglobal)
+- B2C2 — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/b2c2)
+- B2C2 Singapore — 新加坡
+- Babel Finance — 香港
+- Binance — 新加坡 [招聘页](https://jobs.lever.co/binance)
+- Bitfinex — 英国
+- Bitget — 新加坡/香港
+- BitGo — 新加坡/美国 [招聘页](https://job-boards.greenhouse.io/bitgo)
+- Bitstamp — 新加坡/英国
+- Bitwise Asset Management — 美国 [招聘页](https://job-boards.greenhouse.io/bitwise)
+- Blockchain.com — 新加坡/美国/英国 ✅(1) [招聘页](https://job-boards.greenhouse.io/blockchain)
+- Blockchain.com (US) — 美国
+- Bybit — 新加坡/香港 [招聘页](https://job-boards.greenhouse.io/bybit)
+- Chainalysis — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/chainalysis)
+- Chainlink Labs — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/chainlinklabs)
+- Circle — 新加坡/美国/英国 [招聘页](https://jobs.ashbyhq.com/circle)
+- Coinbase — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/coinbase)
+- Coinbase London — 英国
+- Coinbase Singapore — 新加坡
+- Consensys — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/consensys)
+- Copper — 英国
+- Copper.co — 英国 [招聘页](https://job-boards.greenhouse.io/copperco)
+- Crypto.com — 新加坡/美国/英国 [招聘页](https://jobs.lever.co/crypto)
+- Crypto.com (US) — 美国
+- Cumberland — 新加坡/美国/英国
+- Cumberland (DRW) — 美国
+- Cumberland Singapore — 新加坡
+- Dragonfly — 美国
+- DWF Labs — 新加坡/香港
+- Efficient Frontier — 新加坡
+- FalconX — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/falconx)
+- Fireblocks — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/fireblocks)
+- Flow Traders crypto — 美国
+- Flow Traders HK crypto — 香港
+- Flowdesk — 新加坡/美国/英国 ✅(1) [招聘页](https://job-boards.greenhouse.io/flowdesk)
+- Flowdesk Singapore — 新加坡
+- Galaxy Digital — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/galaxydigitalservices)
+- Galaxy Singapore — 新加坡
+- Gate.io — 香港 [招聘页](https://jobs.lever.co/gate)
+- Gemini — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/gemini)
+- Genesis Asia — 香港
+- Grayscale Investments — 美国 [招聘页](https://job-boards.greenhouse.io/grayscale)
+- GSR — 英国
+- GSR (US) — 美国
+- GSR HK — 香港
+- GSR Markets — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/gsrmarkets)
+- GSR Singapore — 新加坡
+- Hashed — 新加坡/美国
+- HashKey — 香港
+- Hex Trust — 新加坡/香港
+- Hidden Road — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/hiddenroad)
+- Jane Street crypto — 美国
+- Jump Crypto Singapore — 新加坡
+- Kalshi — 美国 [招聘页](https://jobs.ashbyhq.com/kalshi)
+- Keyrock — 新加坡/英国 [招聘页](https://jobs.ashbyhq.com/keyrock)
+- Keyrock Singapore — 新加坡
+- Kraken — 美国/英国 [招聘页](https://jobs.ashbyhq.com/kraken.com)
+- Kraken London — 英国
+- KuCoin — 新加坡/香港
+- LMAX Digital — 英国
+- Matrixport — 新加坡/香港
+- MEXC — 新加坡
+- Multicoin Capital — 美国
+- Nonco — 美国
+- OKX — 新加坡/美国/香港 [招聘页](https://job-boards.greenhouse.io/okx)
+- OSL — 香港
+- Pantera Capital — 美国 [招聘页](https://job-boards.greenhouse.io/panteracapitalcareers)
+- Paradigm — 美国
+- Paxos — 新加坡/美国 [招聘页](https://jobs.ashbyhq.com/paxos)
+- Polychain Capital — 美国
+- Polymarket — 美国 [招聘页](https://jobs.ashbyhq.com/polymarket)
+- Portofino Technologies — 新加坡/英国 [招聘页](https://job-boards.greenhouse.io/portofino)
+- QCP Capital — 新加坡
+- Ripple — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/ripple)
+- Selini Capital — UK/SG/新加坡 ✅(1) [招聘页](https://job-boards.greenhouse.io/selinicapital)
+- Talos — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/talos)
+- Two Prime — 美国
+- Uniswap Labs — 美国 [招聘页](https://jobs.ashbyhq.com/uniswap)
+- Virtu crypto — 美国
+- Wintermute (US) — 美国
+- Wintermute HK — 香港
+- Wintermute Singapore — 新加坡
+- XBTO — 英国
+- Zodia Markets — 英国
+
+## 内地量化私募（82）
+- AQR China — 中国内地
+- BNP Paribas — 中国内地/新加坡/美国/英国/香港 ✅(12) [招聘页](https://group.bnpparibas/en/careers/job-offers)
+- Citadel China — 中国内地
+- Graviton China — 中国内地
+- Jump Trading China — 中国内地
+- Man Group China — 中国内地
+- Millennium Shanghai — 中国内地
+- Moore Capital — 中国内地
+- Point72 China — 中国内地
+- QRT Beijing — 中国内地
+- Radix — 中国内地
+- SIG — 中国内地/美国/香港
+- Squarepoint Shanghai — 中国内地
+- Two Sigma China — 中国内地
+- UBS — 中国内地/新加坡/美国/英国/香港 ✅(7)
+- WorldQuant China — 中国内地
+- 上海邦戴数字科技有限公司 — 中国内地 ✅(6)
+- 世纪前沿 — 中国内地 ✅(2)
+- 世纪前沿 Century Frontier — 中国内地
+- 中信 — 中国内地
+- 中金 — 中国内地
+- 乐水 — 中国内地 ✅(1)
+- 九坤 — 中国内地 ✅(1)
+- 九坤投资 Ubiquant — 中国内地
+- 乾象 — 中国内地 ✅(1)
+- 佳期 — 中国内地
+- 佳期投资 Jiaqi — 中国内地
+- 倍漾 — 中国内地 ✅(1)
+- 千衍私募 Qianyan — 中国内地
+- 千衍私募基金管理（上海）有限公司 — 中国内地 ✅(1)
+- 半鞅私募 Banyang — 中国内地
+- 华泰 — 中国内地
+- 华钧广汇 — 中国内地 ✅(2)
+- 卓识 — 中国内地 ✅(1)
+- 启林 — 中国内地
+- 启林投资 Qilin — 中国内地
+- 因诺 — 中国内地
+- 因诺资产 Inno — 中国内地
+- 图灵私募基金管理（海南）有限公司 — 中国内地 ✅(1)
+- 天演 — 中国内地
+- 天演资本 Tianyan — 中国内地
+- 姚泾河 — 中国内地 ✅(1)
+- 宽德 — 中国内地
+- 宽德投资 Kuande — 中国内地
+- 幻方 — 中国内地 ✅(1)
+- 幻方量化 High-Flyer — 中国内地
+- 微观博易 — 中国内地 ✅(1)
+- 思勰投资 Sixie — 中国内地
+- 成均 — 中国内地 ✅(1)
+- 无涯 — 中国内地 ✅(2)
+- 明汯 — 中国内地
+- 明汯投资 Minghong — 中国内地
+- 洛书 — 中国内地 ✅(2)
+- 海宽私募 Haikuan — 中国内地
+- 演量 — 中国内地 ✅(2)
+- 灵均 — 中国内地
+- 灵均投资 Lingjun — 中国内地
+- 玄信 — 中国内地 ✅(1)
+- 白鹭资管 — 中国内地
+- 磐通 — 中国内地 ✅(1)
+- 稳博投资 Wenbo — 中国内地
+- 绛霄信息科技 — 中国内地
+- 聚宽 — 中国内地 ✅(1)
+- 茂源资本 Maoyuan — 中国内地
+- 蒙玺投资 Mengxi — 中国内地
+- 衍复 — 中国内地 ✅(1)
+- 衍复投资 Yanfu — 中国内地
+- 诚奇 — 中国内地 ✅(2)
+- 诚奇资产 Chengqi — 中国内地
+- 赫富投资 Hefu — 中国内地
+- 进化论资产 — 中国内地
+- 量派投资 — 中国内地
+- 金锝资产 Jinde — 中国内地
+- 铭珈资本 — 中国内地 ✅(1)
+- 锐天 — 中国内地 ✅(1)
+- 锐天投资 Ruitian — 中国内地
+- 顽岩资产 — 中国内地 ✅(1)
+- 鸣石 — 中国内地
+- 鸣石投资 Mingshi — 中国内地
+- 鸣石私募基金 — 中国内地
+- 黑翼 — 中国内地
+- 黑翼资产 Black Wing — 中国内地
+
+## 内地券商/银行（27）
+- 上海期货交易所 — 中国内地
+- 东方证券 — 中国内地
+- 中信建投 CSC — 中国内地
+- 中信证券 CITIC Securities — 中国内地
+- 中金公司 CICC — 中国内地
+- 中金所 — 中国内地
+- 光大证券 — 中国内地
+- 兴业证券 — 中国内地
+- 华夏基金 — 中国内地
+- 华泰证券 Huatai — 中国内地
+- 南方基金 — 中国内地
+- 博时基金 — 中国内地
+- 嘉实基金 — 中国内地
+- 国信证券 — 中国内地
+- 国泰君安 Guotai Junan — 中国内地
+- 大连商品交易所 — 中国内地
+- 富国基金 — 中国内地
+- 平安证券 — 中国内地
+- 广发证券 GF — 中国内地
+- 招商证券 CMS — 中国内地
+- 易方达基金 — 中国内地
+- 汇添富基金 — 中国内地
+- 海通证券 Haitong — 中国内地
+- 申万宏源 — 中国内地
+- 财通资管 — 中国内地
+- 郑州商品交易所 — 中国内地
+- 银河证券 — 中国内地
+
+## 交易所（37）
+- Adaptive Financial Consulting — 美国/英国 [招聘页](https://job-boards.greenhouse.io/adaptivefinancialconsulting)
+- ADM Investor Services — 美国/英国
+- Aquis Exchange — 英国
+- Bloomberg — 新加坡/美国/英国/香港 [招聘页](https://careers.bloomberg.com/job/search)
+- Broadridge — 美国/英国
+- Cboe Global Markets — 美国/英国
+- Clear Street — 美国/英国 [招聘页](https://job-boards.greenhouse.io/clearstreet)
+- Databento — 美国 [招聘页](https://job-boards.greenhouse.io/databento)
+- dxFeed — 美国
+- ED&F Man Capital — 美国/英国
+- Eurex — 英国
+- Exegy — 美国/英国 [招聘页](https://jobs.ashbyhq.com/exegy)
+- Hong Kong Exchanges and Clearing — 中国内地/英国/香港
+- IEX — 美国 [招聘页](https://job-boards.greenhouse.io/iex)
+- Instinet — 美国/英国/香港
+- Intercontinental Exchange — 新加坡/美国/英国
+- ION Group — 美国/英国 [招聘页](https://jobs.lever.co/ion)
+- KX — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/kx)
+- LCH — 美国/英国
+- Liquidnet — 新加坡/美国/英国/香港
+- London Stock Exchange Group — 新加坡/美国/英国
+- MEMX — 美国 [招聘页](https://job-boards.greenhouse.io/memx)
+- MIAX — 美国
+- Moody's — 美国/英国
+- Murex — 新加坡/美国/英国
+- NYSE — 美国
+- OneChronos — 美国 [招聘页](https://jobs.ashbyhq.com/onechronos)
+- OneTick — 美国/英国
+- Options Clearing Corporation — 美国
+- Quantitative Brokers — 美国/英国 [招聘页](https://job-boards.greenhouse.io/quantitativebrokers)
+- R.J. O'Brien — 美国/英国
+- Sigma Broking — 英国
+- Singapore Exchange — 新加坡
+- Trading Technologies — 新加坡/美国/英国 [招聘页](https://job-boards.greenhouse.io/tradingtechnologies)
+- TS Imagine — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/tsimagine)
+- Turquoise — 英国
+- Virtu ITG — 新加坡/美国/英国/香港 [招聘页](https://job-boards.greenhouse.io/virtu)
+
+## 金融科技（9）
+- Alpaca — 美国 [招聘页](https://job-boards.greenhouse.io/alpaca)
+- CMC Markets — 新加坡/英国
+- IG Group — 新加坡/英国 [招聘页](https://job-boards.greenhouse.io/iggroup)
+- MerQube — 美国 ✅(1) [招聘页](https://job-boards.greenhouse.io/merqube)
+- Plus500 — 英国
+- QuantConnect — 美国
+- Robinhood — 美国/英国 [招聘页](https://job-boards.greenhouse.io/robinhood)
+- Saxo Bank — 新加坡/英国
+- Solactive — 英国 ✅(1)
+
+## Simplify已投-其他（43）
+- ActusRayPartners Limited — 多地区 ✅(1)
+- AM Dirac ✅(1)
+- Apollo Global ✅(1)
+- AQUMON — 多地区 ✅(1)
+- Avalok Capital Limited — 多地区 ✅(1)
+- BlockTech ✅(1)
+- Blueshift Asset Management ✅(1)
+- Bluesky Capital ✅(1)
+- Cargill ✅(1)
+- Castleton Commodities International — 美国/英国 ✅(1)
+- Chimera Securities ✅(1)
+- ConocoPhillips — 美国 ✅(4)
+- Da Vinci — 美国 ✅(3)
+- Equinor — 英国 ✅(3)
+- ExxonMobil — 英国 ✅(5)
+- Five Rings Capital — 美国/英国 ✅(6)
+- Gunvor / Centalion ✅(1)
+- HashKey Capital ✅(1)
+- Kunpeng Research Limited ✅(1)
+- Mellinnium ✅(1)
+- Minghong ✅(1)
+- Native ✅(2)
+- Old Mission — 美国/英国 ✅(8)
+- Phillip Securities ✅(2)
+- Polymer Capital Hong Kong ✅(2)
+- Primrose Capital Management — 多地区 ✅(1)
+- QRT ✅(3)
+- Readystate Asset Management ✅(1)
+- SilverTide ✅(1)
+- SMBC ✅(1)
+- Stevens Capital ✅(1)
+- The D.E. Shaw Group ✅(11)
+- Voloridge — 美国 ✅(3)
+- Weiss Asset Management ✅(1)
+- Y-Intercept (Hong Kong) Limited ✅(1)
+- 佳期投资 ✅(2)
+- 天演资本 ✅(2)
+- 思勰投资 ✅(2)
+- 明汯投资 ✅(1)
+- 灵均投资 ✅(1)
+- 赫富投资 ✅(1)
+- 进化论资产 (JHL Fund) ✅(1)
+- 鸣石私募基金 (Mingshi) ✅(1)
+
+## 其他(待分类)（147）
+- 360 Trading Networks
+- Acorns
+- Adams Street Partners
+- Adyen
+- Affirm
+- Airwallex
+- Akuna Capital University — 美国
+- AlphaSense
+- Amazon — 美国
+- American Bankers Association — 美国
+- Amsterdam Trading Group
+- Apex Fintech Solutions
+- Arcesium
+- Arini
+- Axis Capital
+- Betterment
+- Bitpanda
+- Block
+- Bloomberg Industry Group
+- BMLL Technologies — 英国
+- Boerboel — 美国
+- Boerboel Trading
+- BP — 美国
+- Brex
+- Capstone Investment Advisors — 英国 ✅(5)
+- Capula — 英国
+- Centrica — 英国
+- Checkout.com
+- Chime
+- Clearwater Analytics — 美国
+- Clearway Energy — 美国
+- Commonwealth Bank of Australia
+- Constellation Energy — 美国
+- Corpay
+- CRED
+- dLocal
+- Ebury
+- Eclipse Trading — 美国/香港 ✅(2)
+- Ellipsis Labs
+- Elwood Technologies
+- Energy Transfer Partners — 美国
+- Engelhart
+- Engineers Gate — 新加坡/香港 ✅(3)
+- Episteme Capital
+- Ernst & Young — 美国
+- Fanatics — 美国/英国
+- Fasanara — 英国
+- Finastra
+- First Citizens BancShares — 美国
+- Freddie Mac — 美国
+- Freetrade
+- Grab Financial
+- Groww
+- Hargreaves Lansdown
+- IMC — 美国
+- interactive investor
+- Jupiter Intelligence — 美国
+- Kaiko
+- KBC
+- Kpler — 英国
+- Leversys — 英国
+- Long-Term Stock Exchange
+- M1 Finance
+- Mako Group — 新加坡 ✅(1)
+- Mercury
+- Modern Treasury
+- Mollie
+- Monzo
+- Morningstar — 美国
+- N26
+- Navy Federal — 美国
+- Neudata
+- Nium
+- NK Securities Research
+- Northland Securities — 美国
+- Northwestern Mutual — 美国
+- Nubank
+- Nuvei
+- NXP Semiconductors — 美国
+- OakNorth
+- Onyx Capital Group — 英国 ✅(1)
+- OptionMetrics — 美国 ✅(1)
+- Options Technology
+- Osaic — 美国
+- Palantir Technologies — 美国
+- Payoneer
+- PayPal
+- Paytm
+- Plaid
+- Polar Asset Management
+- Pretium — 美国
+- Prima — 英国
+- Public.com
+- QCP / Primrose — 新加坡
+- QRT (Qube Research & Technologies) — HK/SG/CN
+- Quandl — 美国
+- Quant Capital — 英国
+- Quantbot Technologies — 美国/英国/香港 ✅(3)
+- Quantbox — 新加坡/香港 ✅(2)
+- Quantic — 美国
+- Quantica Capital
+- Raisin
+- Ramp
+- Razorpay
+- Revolut
+- Samsung Asset Management
+- Samsung Securities
+- Sardine
+- Scalable Capital
+- SCM — 美国
+- Seven Research — 美国 ✅(3)
+- Similarweb
+- SoFi
+- Soros Fund Management — 美国
+- SouthState Bank — 美国
+- Starling Bank
+- Stash
+- State of Maryland — 美国
+- State of Wisconsin Investment Board — 美国
+- StepStone Group — 美国
+- StoneCo
+- Stripe
+- SumUp
+- Tastytrade
+- Temenos
+- Thunes
+- Tide
+- Titan
+- TMX Group
+- Toast
+- TotalEnergies — 美国
+- Trade Republic
+- Trading 212
+- Valkyrie — 美国
+- Virtu — 美国
+- Vivcourt Trading
+- Vivienne Court Trading
+- Voya Financial — 美国
+- Wealthfront
+- Webb Traders
+- Wincent — 香港
+- Wise
+- YipitData
+- Zeta Markets
+- Zions Bank — 美国
+- Zopa
+- 佳期投资 JQ Investments — 中国内地

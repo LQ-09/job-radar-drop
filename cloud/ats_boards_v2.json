@@ -1,0 +1,4 @@
+{"_note":"第二批：companies.json 里原来只靠网页搜索、实测可直连的 18 家（2026-11-19）。第一批 17 家见 ats_boards.json。",
+ "greenhouse":{"Boerboel Trading":"boerboeltrading","Capstone Investment Advisors":"capstoneinvestmentadvisors","Clearwater Analytics":"clearwater","Eclipse Trading":"eclipsetrading","Elwood Technologies":"elwoodtechnologies","Engelhart":"engelhart","Engineers Gate":"engineersgate","Episteme Capital":"episteme","Mako Group":"mako","Quantbot Technologies":"quantbot-technologies","Seven Research":"sevenresearch"},
+ "lever":{"Kpler":"kpler","OptionMetrics":"optionmetrics"},
+ "ashby":{"Arini":"arini","Ellipsis Labs":"ellipsislabs","Onyx Capital Group":"onyx","Wincent":"wincent"}}
