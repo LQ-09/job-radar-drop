@@ -1,0 +1,20 @@
+# 国内量化: official careers entry points, shown as links on the site.
+# These boards (Moka / Feishu / WeChat) are not scraped - check them by hand.
+# verified: true = URL checked to load; otherwise it's a search fallback.
+links:
+- {name: 九坤投资 Ubiquant, url: "https://app.mokahr.com/apply/ubiquantrecruit/37030", verified: true}
+- {name: 明汯投资 Minghong, url: "https://join.mhfunds.com", verified: true}
+- {name: 衍复投资 Yanfu, url: "https://yanfu.jobs.feishu.cn/index", verified: true}
+- {name: 幻方量化 High-Flyer, url: "https://www.high-flyer.cn/", verified: true, note: 官网 / 公众号「幻方量化」}
+- {name: 灵均投资 Lingjun, url: "https://www.baidu.com/s?wd=灵均投资+校园招聘", note: 公众号「灵均投资」}
+- {name: 锐天投资 Ruitian, url: "https://www.baidu.com/s?wd=锐天投资+校园招聘", note: 多为邮件投递}
+- {name: 宽德投资 Kuande, url: "https://www.baidu.com/s?wd=宽德投资+校园招聘", note: 公众号「宽德投资」}
+- {name: 黑翼资产 Black Wing, url: "https://www.baidu.com/s?wd=黑翼资产+招聘"}
+- {name: 鸣石基金 Mingshi, url: "https://www.baidu.com/s?wd=鸣石基金+校园招聘", note: 公众号「鸣石基金」}
+- {name: 佳期投资 Jiaqi, url: "https://www.baidu.com/s?wd=佳期投资+招聘"}
+- {name: 诚奇资产 Chengqi, url: "https://www.baidu.com/s?wd=诚奇资产+招聘"}
+- {name: 因诺资产 Yinnuo, url: "https://www.baidu.com/s?wd=因诺资产+招聘"}
+- {name: 天演资本 Tianyan, url: "https://www.baidu.com/s?wd=天演资本+招聘"}
+- {name: 中金公司 CICC, url: "https://www.baidu.com/s?wd=中金公司+校园招聘+量化"}
+- {name: 中信证券 CITIC, url: "https://www.baidu.com/s?wd=中信证券+校园招聘+量化"}
+- {name: 华泰证券 Huatai, url: "https://www.baidu.com/s?wd=华泰证券+校园招聘+量化"}

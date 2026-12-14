@@ -1,0 +1,11 @@
+{
+ "candidates_before": 10635,
+ "candidates_now": 10661,
+ "harvested": 26,
+ "promoted_this_run": 1,
+ "by_status": {
+  "no-board": 718,
+  "new": 9941,
+  "promoted": 2
+ }
+}

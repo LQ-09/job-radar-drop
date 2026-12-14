@@ -1,0 +1,17 @@
+{
+ "firms_total": 643,
+ "firms_resolved": 230,
+ "firms_swept": 230,
+ "raw_postings": 28672,
+ "relevant": 6037,
+ "live": 6041,
+ "target_live": 1442,
+ "detected_this_run": 1,
+ "new_this_run": 1,
+ "baselined_this_run": 0,
+ "backfilled_this_run": 0,
+ "closed_this_run": 0,
+ "baseline_run": false,
+ "firms_first_read": [],
+ "duration_s": 186.9
+}

@@ -1,0 +1,5727 @@
+{
+ "360 Trading Networks": {
+  "checked_at": "2026-10-12T05:28:06.041512+00:00",
+  "method": "hint",
+  "sources": [
+   "personio:360t"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "3Red Partners": {
+  "checked_at": "2026-12-12T05:05:13.790229+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:3redpartners"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "ABN AMRO": {
+  "checked_at": "2026-12-09T05:12:05.225015+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "ADM Investor Services": {
+  "checked_at": "2026-12-11T05:06:29.167542+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "AIB": {
+  "checked_at": "2026-12-09T05:10:59.716649+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "APG Asset Management": {
+  "checked_at": "2026-12-08T05:10:43.565563+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "AQR Capital Management": {
+  "checked_at": "2026-12-12T05:05:20.118982+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:aqr"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "AXA Investment Managers": {
+  "checked_at": "2026-12-08T05:10:58.131235+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "AXQ Capital": {
+  "checked_at": "2026-11-24T05:05:03.004285+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:axq"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Abax Global Capital": {
+  "checked_at": "2026-12-11T05:06:36.853816+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 15
+ },
+ "Abraham Trading Company": {
+  "checked_at": "2026-12-09T05:06:10.090916+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Acadian Asset Management": {
+  "checked_at": "2026-12-08T05:09:33.860912+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Acorns": {
+  "checked_at": "2026-10-13T01:56:27.717895+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:acorns"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Adams Street Partners": {
+  "checked_at": "2026-11-19T12:30:02.778673+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:adamsstreetpartners"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Adaptive Financial Consulting": {
+  "checked_at": "2026-12-13T15:40:57.681672+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:adaptivefinancialconsulting"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Adyen": {
+  "checked_at": "2026-10-13T01:56:15.258179+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:adyen"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Affirm": {
+  "checked_at": "2026-10-13T01:56:12.853908+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:affirm"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Airwallex": {
+  "checked_at": "2026-10-13T01:56:16.897312+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:airwallex"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Akuna Capital": {
+  "checked_at": "2026-12-12T05:05:05.785964+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:akunacapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "All Options": {
+  "checked_at": "2026-11-24T05:05:07.075162+00:00",
+  "method": "hint",
+  "sources": [
+   "bamboohr:alloptions"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "AllianceBernstein": {
+  "checked_at": "2026-12-09T05:13:23.135116+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Allianz Global Investors": {
+  "checked_at": "2026-12-09T05:09:54.214756+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Allston Trading": {
+  "checked_at": "2026-12-08T05:05:53.048859+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Alpaca": {
+  "checked_at": "2026-12-13T15:41:03.928998+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:alpaca"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "AlphaGrep Securities": {
+  "checked_at": "2026-12-12T05:05:11.497128+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:alphagrepsecurities"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "AlphaSense": {
+  "checked_at": "2026-10-13T01:56:03.650785+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:alphasense"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Alphadyne Asset Management": {
+  "checked_at": "2026-12-08T05:08:52.257532+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Altonomy": {
+  "checked_at": "2026-12-11T05:06:09.315961+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Alyeska Investment Group": {
+  "checked_at": "2026-12-08T05:09:20.984677+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Amber Group": {
+  "checked_at": "2026-12-13T15:41:07.555987+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:ambergroup"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Amber Premium": {
+  "checked_at": "2026-12-11T05:06:52.629444+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "American Century Investments": {
+  "checked_at": "2026-12-13T15:39:44.823928+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:americancentury/AmericanCenturyInvestments/wd5"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Amsterdam Trading Group": {
+  "checked_at": "2026-10-12T05:27:59.693784+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:atg"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Amundi": {
+  "checked_at": "2026-12-08T05:09:34.681413+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Anatole Investment Management": {
+  "checked_at": "2026-12-09T05:08:57.224141+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Anchorage Capital Group": {
+  "checked_at": "2026-12-13T15:39:37.678395+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:anchorage"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Anchorage Digital": {
+  "checked_at": "2026-12-11T05:06:38.094351+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Angelo Gordon": {
+  "checked_at": "2026-12-08T05:10:03.677174+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Ansatz Capital": {
+  "checked_at": "2026-11-24T05:05:07.075162+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:ansatzcapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Apollo Global Management": {
+  "checked_at": "2026-12-13T15:40:46.282526+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:athene/Apollo_Careers/wd5"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Aquatic Capital Management": {
+  "checked_at": "2026-12-12T05:05:19.484148+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:aquaticcapitalmanagement"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Aquis Exchange": {
+  "checked_at": "2026-12-11T05:06:43.475990+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Arb Trading Group": {
+  "checked_at": "2026-12-08T05:06:46.852106+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Arbelos Markets": {
+  "checked_at": "2026-12-11T05:07:59.573404+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Arcesium": {
+  "checked_at": "2026-10-13T01:55:55.988607+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:arcesiumllc"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Ardea Partners": {
+  "checked_at": "2026-12-12T05:05:16.467864+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:ardea-partners"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Arena Investors": {
+  "checked_at": "2026-12-09T05:06:30.987992+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Ares Management": {
+  "checked_at": "2026-12-13T15:40:52.063132+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:aresmgmt/External/wd1"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Arrowstreet Capital": {
+  "checked_at": "2026-12-08T05:09:13.790110+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Artisan Partners": {
+  "checked_at": "2026-12-13T15:39:44.365551+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:artisanpartners"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Asia Research & Capital Management": {
+  "checked_at": "2026-12-09T05:09:00.472006+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Aspect Capital": {
+  "checked_at": "2026-12-08T05:08:32.008275+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Aspect Diversified": {
+  "checked_at": "2026-12-09T05:06:06.253065+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Aspex Management": {
+  "checked_at": "2026-12-08T05:09:41.604530+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Astaris Capital": {
+  "checked_at": "2026-12-09T05:08:11.870155+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Athos Capital": {
+  "checked_at": "2026-12-11T05:12:19.960394+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Auros": {
+  "checked_at": "2026-12-13T15:41:06.899062+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:aurosglobal"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Autonomy Capital": {
+  "checked_at": "2026-12-08T05:09:33.939062+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Avenue Capital Group": {
+  "checked_at": "2026-12-09T05:06:51.114773+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Axis Capital": {
+  "checked_at": "2026-10-13T01:55:51.501671+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:axiscapital/axiscareers/wd1"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Axonic Capital": {
+  "checked_at": "2026-12-09T05:06:50.559254+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "B2C2": {
+  "checked_at": "2026-12-13T15:41:08.250168+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:b2c2"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "BBVA": {
+  "checked_at": "2026-12-07T05:05:03.725108+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:bbva/BBVA/wd3#internship"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "BGC Group": {
+  "checked_at": "2026-12-09T05:11:14.149977+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "BMO Capital Markets": {
+  "checked_at": "2026-11-24T05:05:46.637832+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:bmo/External/wd3",
+   "workday:bmo/External/wd3#internship",
+   "workday:bmo/External/wd3#2027",
+   "workday:bmo/External/wd3#summer analyst",
+   "workday:bmo/External/wd3#graduate program",
+   "workday:bmo/Campus/wd3"
+  ],
+  "status": "ok",
+  "tried": 6
+ },
+ "BNP Paribas": {
+  "checked_at": "2026-12-09T05:09:45.785884+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 23
+ },
+ "BNY": {
+  "checked_at": "2026-12-07T05:05:17.944855+00:00",
+  "method": "hint",
+  "sources": [
+   "oracle:eofe.fa.us2.oraclecloud.com/BNY-Careers"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "BP Trading": {
+  "checked_at": "2026-11-22T12:30:18.432273+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:bpinternational/bpCareers/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "BTG Pactual": {
+  "checked_at": "2026-12-13T15:39:51.048319+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:btgpactual"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Baillie Gifford": {
+  "checked_at": "2026-12-08T05:10:37.696047+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Baiont Quant": {
+  "checked_at": "2026-12-09T05:11:21.341150+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Balyasny Asset Management": {
+  "checked_at": "2026-12-08T05:07:49.802646+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Balyasny Europe": {
+  "checked_at": "2026-12-09T05:07:29.844144+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Banco Sabadell": {
+  "checked_at": "2026-12-09T05:12:02.753514+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Bank of America": {
+  "checked_at": "2026-11-24T05:05:35.117530+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:ghr/lateral-us/wd1",
+   "workday:ghr/lateral-us/wd1#internship",
+   "workday:ghr/lateral-us/wd1#2027",
+   "workday:ghr/lateral-us/wd1#graduate program",
+   "workday:ghr/lateral-us/wd1#summer analyst"
+  ],
+  "status": "ok",
+  "tried": 5
+ },
+ "Bank of China": {
+  "checked_at": "2026-12-09T05:11:07.095642+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Bank of Ireland": {
+  "checked_at": "2026-12-09T05:11:26.364453+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Barclays": {
+  "checked_at": "2026-11-24T05:05:33.158726+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:barclays/External_Career_Site_Barclays/wd3",
+   "workday:barclays/External_Career_Site_Barclays/wd3#internship",
+   "workday:barclays/External_Career_Site_Barclays/wd3#2027",
+   "workday:barclays/External_Career_Site_Barclays/wd3#summer analyst",
+   "workday:barclays/External_Career_Site_Barclays/wd3#graduate program"
+  ],
+  "status": "ok",
+  "tried": 5
+ },
+ "Beach Point Capital": {
+  "checked_at": "2026-12-09T05:09:12.176801+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Beacon Platform": {
+  "checked_at": "2026-12-08T05:07:07.565182+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Belvedere Trading": {
+  "checked_at": "2026-12-12T05:05:06.962215+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:belvederetrading"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Betterment": {
+  "checked_at": "2026-10-13T01:56:16.441488+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:betterment"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Binance": {
+  "checked_at": "2026-12-13T15:41:15.638375+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:binance"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "BitGo": {
+  "checked_at": "2026-12-13T15:41:12.731544+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:bitgo"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Bitfinex": {
+  "checked_at": "2026-11-27T05:05:03.643320+00:00",
+  "method": "hint",
+  "sources": [
+   "recruitee:bitfinex"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Bitget": {
+  "checked_at": "2026-12-11T05:05:48.223036+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Bitpanda": {
+  "checked_at": "2026-10-13T01:56:24.054988+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:bitpanda"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Bitstamp": {
+  "checked_at": "2026-12-11T05:05:52.525531+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Bitwise Asset Management": {
+  "checked_at": "2026-12-11T05:07:08.465936+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Black Wing Asset Management": {
+  "checked_at": "2026-12-11T05:08:54.935846+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "BlackEdge Capital": {
+  "checked_at": "2026-12-12T05:05:15.041654+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:blackedgecapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "BlackRock": {
+  "checked_at": "2026-12-08T05:12:13.643421+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Blackstone": {
+  "checked_at": "2026-12-13T15:39:45.010890+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:blackstone/Blackstone_Careers/wd1"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Block": {
+  "checked_at": "2026-10-13T01:56:18.134498+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:block"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Blockchain.com": {
+  "checked_at": "2026-12-13T15:41:15.517897+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:blockchain"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Bloomberg": {
+  "checked_at": "2026-12-11T05:05:35.349886+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 17
+ },
+ "Bloomberg Industry Group": {
+  "checked_at": "2026-10-13T01:56:04.061115+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:bloomberg/Bloombergindustrygroup_External_Career_Site/wd1"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Blue Capital Group": {
+  "checked_at": "2026-12-12T05:05:14.634559+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:blue"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Blue Owl Capital": {
+  "checked_at": "2026-12-13T15:39:43.579820+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:blueowl/blueowl/wd1"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Blue Pool Capital": {
+  "checked_at": "2026-12-09T05:09:40.443085+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Bluecrest Capital Management": {
+  "checked_at": "2026-12-12T05:05:16.960919+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:bluecrest"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Bluefin Companies": {
+  "checked_at": "2026-12-08T05:06:33.320072+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Bosera Asset Management": {
+  "checked_at": "2026-12-09T05:14:39.757853+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Boussard & Gavaudan": {
+  "checked_at": "2026-12-09T05:07:35.646638+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Bracebridge Capital": {
+  "checked_at": "2026-12-13T15:39:34.748593+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:bracebridgecapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Breakwater Trading": {
+  "checked_at": "2026-12-11T05:09:15.777456+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Brevan Howard": {
+  "checked_at": "2026-12-08T05:07:59.234356+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Brex": {
+  "checked_at": "2026-10-13T01:56:12.011276+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:brex"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Bridgewater Associates": {
+  "checked_at": "2026-12-08T05:07:58.394189+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Broadridge": {
+  "checked_at": "2026-12-13T15:42:01.958854+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:broadridge",
+   "workday:broadridge/Careers/wd5"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Brookfield Asset Management": {
+  "checked_at": "2026-12-08T05:12:47.522678+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Brummer & Partners": {
+  "checked_at": "2026-12-09T05:06:24.426812+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Bybit": {
+  "checked_at": "2026-12-13T15:41:11.555299+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:bybit"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "CDPQ": {
+  "checked_at": "2026-12-08T05:10:21.043405+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "CI Financial": {
+  "checked_at": "2026-12-09T05:09:23.781698+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "CIBC": {
+  "checked_at": "2026-12-13T15:41:09.041550+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:cibc"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "CICC": {
+  "checked_at": "2026-12-09T05:10:16.952121+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "CIMB": {
+  "checked_at": "2026-12-09T05:10:26.032092+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "CITIC Securities": {
+  "checked_at": "2026-12-09T05:11:42.398821+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "CMB International": {
+  "checked_at": "2026-12-11T05:08:02.983108+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "CMC Markets": {
+  "checked_at": "2026-12-11T05:06:47.994617+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "CME Group": {
+  "checked_at": "2026-12-11T05:09:03.739966+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "CMT Group": {
+  "checked_at": "2026-12-12T05:05:14.564776+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:cmt"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "CPP Investments": {
+  "checked_at": "2026-12-08T05:13:02.350574+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "CQS": {
+  "checked_at": "2026-12-13T15:39:33.850485+00:00",
+  "method": "hint",
+  "sources": [
+   "workable:cqs"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "CRED": {
+  "checked_at": "2026-10-13T01:56:28.912146+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:cred"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Caladan": {
+  "checked_at": "2026-11-24T05:05:03.221151+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:caladan"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Campbell & Company": {
+  "checked_at": "2026-12-08T05:11:35.666641+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Candlestick Capital": {
+  "checked_at": "2026-12-08T05:09:38.752206+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Cantor Fitzgerald": {
+  "checked_at": "2026-12-09T05:11:09.694618+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Canyon Partners": {
+  "checked_at": "2026-12-09T05:06:47.257404+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Capital Group": {
+  "checked_at": "2026-12-08T05:12:36.901524+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Capula Investment Management": {
+  "checked_at": "2026-12-08T05:08:33.517567+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Cargill Trading": {
+  "checked_at": "2026-12-11T05:08:36.903889+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "CastleKnight Management": {
+  "checked_at": "2026-12-09T05:07:20.212203+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Castleton Commodities": {
+  "checked_at": "2026-12-11T05:07:55.820758+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Caxton Associates": {
+  "checked_at": "2026-11-19T12:30:02.719370+00:00",
+  "method": "hint",
+  "sources": [
+   "workable:caxton"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Cboe Global Markets": {
+  "checked_at": "2026-12-11T05:10:12.271748+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Centerbridge Partners": {
+  "checked_at": "2026-12-09T05:06:49.441844+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Chainalysis": {
+  "checked_at": "2026-12-11T05:05:44.504165+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Chainlink Labs": {
+  "checked_at": "2026-12-11T05:07:21.399172+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Checkout.com": {
+  "checked_at": "2026-10-18T18:36:44.059608+00:00",
+  "method": "careers-page",
+  "sources": [
+   "ashby:checkout.com"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Cheiron Trading": {
+  "checked_at": "2026-12-08T05:10:10.352701+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Chengqi Capital": {
+  "checked_at": "2026-12-11T05:07:43.761546+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Chesapeake Capital": {
+  "checked_at": "2026-12-09T05:08:02.834812+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Cheyne Capital": {
+  "checked_at": "2026-12-08T05:08:41.870968+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Chicago Trading Company": {
+  "checked_at": "2026-12-12T05:05:13.069289+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:chicagotrading"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Chime": {
+  "checked_at": "2026-10-13T01:56:13.252882+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:chime"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "China Asset Management": {
+  "checked_at": "2026-12-09T05:10:21.942241+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "China Construction Bank": {
+  "checked_at": "2026-12-09T05:11:43.876494+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "China Galaxy Securities": {
+  "checked_at": "2026-12-11T05:07:24.637242+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "China Securities (CSC)": {
+  "checked_at": "2026-12-11T05:07:05.429232+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Cinctive Capital": {
+  "checked_at": "2026-12-08T05:09:56.250598+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Circle": {
+  "checked_at": "2026-12-13T15:41:14.505526+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:circle"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Citadel": {
+  "checked_at": "2026-12-08T05:07:00.976543+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 17
+ },
+ "Citadel Securities": {
+  "checked_at": "2026-12-08T05:05:59.771705+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 23
+ },
+ "Citi": {
+  "checked_at": "2026-11-24T05:06:29.722770+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:citi/2/wd5",
+   "workday:citi/2/wd5#internship",
+   "workday:citi/2/wd5#2027",
+   "workday:citi/2/wd5#summer analyst",
+   "workday:citi/2/wd5#graduate program"
+  ],
+  "status": "ok",
+  "tried": 5
+ },
+ "Citizens Financial Group": {
+  "checked_at": "2026-12-11T05:08:54.821667+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Clear Street": {
+  "checked_at": "2026-12-13T15:40:47.252061+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:clearstreet"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "CloudAlpha Capital": {
+  "checked_at": "2026-12-09T05:08:55.984833+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Coatue Management": {
+  "checked_at": "2026-12-08T05:10:12.365270+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Coinbase": {
+  "checked_at": "2026-12-13T15:41:10.038791+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:coinbase"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Columbia Threadneedle": {
+  "checked_at": "2026-12-09T05:09:22.281827+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Commerzbank": {
+  "checked_at": "2026-12-09T05:09:45.944609+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Commonwealth Bank of Australia": {
+  "checked_at": "2026-10-13T01:55:58.884496+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:cba/CommBank_Careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Consensys": {
+  "checked_at": "2026-12-13T15:41:17.742028+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:consensys"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Consolidated Trading": {
+  "checked_at": "2026-12-08T05:06:36.653011+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Convexity": {
+  "checked_at": "2026-12-08T05:06:17.670721+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Copper.co": {
+  "checked_at": "2026-12-13T15:41:14.792471+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:copperco"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Corpay": {
+  "checked_at": "2026-10-13T01:56:24.849242+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:corpay/Ext_001/wd103"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Corvex Management": {
+  "checked_at": "2026-12-09T05:08:38.845878+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Crabel Capital Management": {
+  "checked_at": "2026-12-13T15:39:40.189283+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:crabel"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Credit Agricole CIB": {
+  "checked_at": "2026-12-07T05:05:05.620720+00:00",
+  "method": "hint",
+  "sources": [
+   "talentsoft:jobs.ca-cib.com"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Crypto.com": {
+  "checked_at": "2026-12-13T15:41:16.816554+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:crypto"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Cubist Systematic Strategies": {
+  "checked_at": "2026-12-08T05:11:17.362781+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Cumberland": {
+  "checked_at": "2026-12-11T05:06:10.928347+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Cutler Group": {
+  "checked_at": "2026-12-08T05:06:01.005215+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "D. E. Shaw & Co.": {
+  "checked_at": "2026-11-22T12:30:07.232166+00:00",
+  "method": "hint",
+  "sources": [
+   "html:https://www.deshaw.com/careers"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "DBS Bank": {
+  "checked_at": "2026-12-13T15:41:28.082339+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:dbs/DBS_Careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "DNB": {
+  "checked_at": "2026-12-13T15:39:47.468680+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:dnb"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "DRW": {
+  "checked_at": "2026-12-12T05:05:04.137086+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:drweng"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "DV Trading": {
+  "checked_at": "2026-12-12T05:05:13.411808+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:dvtrading"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "DWF Labs": {
+  "checked_at": "2026-12-11T05:06:43.118782+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "DWS Group": {
+  "checked_at": "2026-12-09T05:10:05.091976+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Da Vinci Trading": {
+  "checked_at": "2026-10-12T05:28:02.886842+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:davinciderivatives"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Daiwa Securities": {
+  "checked_at": "2026-12-09T05:11:08.210124+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Danske Bank": {
+  "checked_at": "2026-12-09T05:10:20.966036+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Databento": {
+  "checked_at": "2026-12-13T15:40:54.579768+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:databento"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Davidson Kempner": {
+  "checked_at": "2026-12-13T15:39:33.484326+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:1456754456yhgbhfg"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Deeter Analytics": {
+  "checked_at": "2026-11-24T05:05:06.836279+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:deeter-analytics"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Deutsche Bank": {
+  "checked_at": "2026-11-24T05:05:56.003137+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:db/DBWebsite/wd3",
+   "workday:db/DBWebsite/wd3#internship",
+   "workday:db/DBWebsite/wd3#2027",
+   "workday:db/DBWebsite/wd3#summer analyst",
+   "workday:db/DBWebsite/wd3#graduate program"
+  ],
+  "status": "ok",
+  "tried": 5
+ },
+ "Diameter Capital Partners": {
+  "checked_at": "2026-12-08T05:11:39.543197+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Dimensional Fund Advisors": {
+  "checked_at": "2026-12-13T15:40:44.980720+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:dimensional"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Dodge & Cox": {
+  "checked_at": "2026-12-13T15:39:45.600044+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:dodgeandcox/Dodgecox/wd5"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Domeyard": {
+  "checked_at": "2026-12-08T05:05:40.087988+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Dorman Trading": {
+  "checked_at": "2026-12-11T05:07:31.478543+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 15
+ },
+ "Double Haven Capital": {
+  "checked_at": "2026-12-09T05:09:11.039343+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Dragonfly": {
+  "checked_at": "2026-12-11T05:06:59.621890+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Dunn Capital Management": {
+  "checked_at": "2026-12-09T05:06:21.257964+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Dymon Asia Capital": {
+  "checked_at": "2026-12-08T05:09:57.795235+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "E Fund Management": {
+  "checked_at": "2026-12-09T05:09:24.991883+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "ED&F Man Capital": {
+  "checked_at": "2026-12-11T05:06:30.292559+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Eagle Seven": {
+  "checked_at": "2026-12-12T05:05:08.606499+00:00",
+  "method": "hint",
+  "sources": [
+   "workable:eagle-seven"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Eastspring Investments": {
+  "checked_at": "2026-12-13T15:39:50.847760+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:prudential/prudential_eastspring/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Ebury": {
+  "checked_at": "2026-10-13T01:56:20.181556+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:ebury"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Eclipse Capital Management": {
+  "checked_at": "2026-12-13T15:39:41.969364+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:eclipse"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Efficient Frontier": {
+  "checked_at": "2026-12-11T05:06:32.367698+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Egerton Capital": {
+  "checked_at": "2026-12-09T05:08:51.305327+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Eisler Capital": {
+  "checked_at": "2026-12-08T05:08:05.992122+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Element Capital Management": {
+  "checked_at": "2026-12-08T05:09:21.450965+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Ellington Management Group": {
+  "checked_at": "2026-12-09T05:06:05.901095+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Elliott Investment Management": {
+  "checked_at": "2026-12-08T05:08:38.960694+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Emirates NBD": {
+  "checked_at": "2026-12-09T05:11:24.601226+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Endeavour Trading": {
+  "checked_at": "2026-12-08T05:07:00.450496+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Engelhart Commodities": {
+  "checked_at": "2026-12-11T05:09:19.717887+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Eqvilent": {
+  "checked_at": "2026-11-24T05:05:05.449835+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:eqvilentjobs"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Eurex": {
+  "checked_at": "2026-12-11T05:05:32.463162+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Everbright Securities": {
+  "checked_at": "2026-12-11T05:08:13.414853+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Evercore": {
+  "checked_at": "2026-12-07T05:05:07.141616+00:00",
+  "method": "hint",
+  "sources": [
+   "talnet:https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-6/candidate/jobboard/vacancy/2/adv/"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Exegy": {
+  "checked_at": "2026-12-13T15:40:56.669212+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:exegy"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "ExodusPoint Capital": {
+  "checked_at": "2026-12-12T05:05:16.732484+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:exoduspoint"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "FactSet": {
+  "checked_at": "2026-12-11T05:08:36.137215+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "FalconX": {
+  "checked_at": "2026-12-13T15:41:14.742301+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:falconx"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Farallon Capital Management": {
+  "checked_at": "2026-12-08T05:10:49.976057+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Federated Hermes": {
+  "checked_at": "2026-12-09T05:08:52.422693+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "FengHe Fund Management": {
+  "checked_at": "2026-12-08T05:10:57.311906+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Fidelity International": {
+  "checked_at": "2026-12-08T05:10:58.128778+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Fidelity Investments": {
+  "checked_at": "2026-12-08T05:12:51.014780+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Fiera Capital": {
+  "checked_at": "2026-12-09T05:11:45.490216+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Fifth Third Bank": {
+  "checked_at": "2026-12-09T05:12:15.570609+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Finastra": {
+  "checked_at": "2026-10-13T01:56:03.576372+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:finastra/FINC/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Fir Tree Partners": {
+  "checked_at": "2026-12-09T05:07:23.441253+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Fireblocks": {
+  "checked_at": "2026-12-13T15:41:12.350521+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:fireblocks"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "First Abu Dhabi Bank": {
+  "checked_at": "2026-12-09T05:11:58.963558+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "First Quadrant": {
+  "checked_at": "2026-12-09T05:07:19.741420+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Fisher Investments": {
+  "checked_at": "2026-12-09T05:13:11.599353+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Five Rings": {
+  "checked_at": "2026-12-12T05:05:15.574299+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:fiveringsllc"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Florin Court Capital": {
+  "checked_at": "2026-12-08T05:08:19.962288+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Flow Traders": {
+  "checked_at": "2026-12-12T05:05:04.991639+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:flowtraders"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Flowdesk": {
+  "checked_at": "2026-12-13T15:41:17.546716+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:flowdesk",
+   "greenhouse:flowdesk"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Fort LP": {
+  "checked_at": "2026-12-09T05:06:11.141725+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Fortress Investment Group": {
+  "checked_at": "2026-12-13T15:39:35.609972+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:fortress/Careers/wd503"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Founder Securities": {
+  "checked_at": "2026-12-11T05:07:44.910704+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 15
+ },
+ "Franklin Templeton": {
+  "checked_at": "2026-12-09T05:12:59.961342+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Freepoint Commodities": {
+  "checked_at": "2026-11-30T05:05:09.429721+00:00",
+  "method": "careers-page",
+  "sources": [
+   "workday:freepoint/Freepoint_Commodities/wd12"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Freestone Grove Partners": {
+  "checked_at": "2026-12-08T05:09:00.020118+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Freetrade": {
+  "checked_at": "2026-10-13T01:56:24.877803+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:freetrade"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Fullerton Fund Management": {
+  "checked_at": "2026-12-09T05:10:27.495070+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "G-Research": {
+  "checked_at": "2026-12-08T05:07:57.818448+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 17
+ },
+ "GAM Systematic": {
+  "checked_at": "2026-12-13T15:40:11.885418+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 23
+ },
+ "GF Securities": {
+  "checked_at": "2026-12-11T05:06:56.941807+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "GIC": {
+  "checked_at": "2026-12-08T05:12:22.351125+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "GMO": {
+  "checked_at": "2026-12-13T15:39:41.221939+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:gmo"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "GSA Capital": {
+  "checked_at": "2026-12-13T15:39:32.652457+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:gsacapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "GSR Markets": {
+  "checked_at": "2026-12-13T15:41:06.650886+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:gsrmarkets"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "GTS": {
+  "checked_at": "2026-12-08T05:05:52.206900+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Galaxy Digital": {
+  "checked_at": "2026-12-13T15:41:09.985221+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:galaxydigitalservices"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Garda Capital Partners": {
+  "checked_at": "2026-12-08T05:07:58.893199+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Gate.io": {
+  "checked_at": "2026-12-13T15:41:16.535769+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:gate"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Gelber Group": {
+  "checked_at": "2026-12-12T05:05:10.625065+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:gelbergroup"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Gemini": {
+  "checked_at": "2026-12-13T15:41:10.283624+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:gemini"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Geneva Trading": {
+  "checked_at": "2026-12-12T05:05:07.780118+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:genevatrading"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Glen Point Capital": {
+  "checked_at": "2026-12-09T05:08:49.939902+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Glencore": {
+  "checked_at": "2026-12-11T05:07:42.783311+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Glenview Capital Management": {
+  "checked_at": "2026-12-09T05:08:02.036207+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Golden Pine Capital": {
+  "checked_at": "2026-12-09T05:08:55.611427+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "GoldenTree Asset Management": {
+  "checked_at": "2026-12-09T05:06:43.954882+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Goldman Sachs": {
+  "checked_at": "2026-12-07T05:05:03.265305+00:00",
+  "method": "hint",
+  "sources": [
+   "gs:CAMPUS"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Grab Financial": {
+  "checked_at": "2026-10-13T01:56:31.264436+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:grab"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Graham Capital Management": {
+  "checked_at": "2026-12-13T15:39:40.556916+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:grahamcapitalmanagement"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Grasshopper Asia": {
+  "checked_at": "2026-12-12T05:05:11.024221+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:grasshopperasia"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Grasshopper Trading": {
+  "checked_at": "2026-12-08T05:06:48.610503+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Graticule Asset Management": {
+  "checked_at": "2026-12-11T05:08:35.689125+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Graviton Research Capital": {
+  "checked_at": "2026-10-12T05:28:01.192210+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:gravitonresearchcapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Grayscale Investments": {
+  "checked_at": "2026-12-13T15:41:16.129572+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:grayscale"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Great Point Capital": {
+  "checked_at": "2026-12-08T05:06:31.055089+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Greenlight Capital": {
+  "checked_at": "2026-12-13T15:39:44.116429+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:greenlight"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Greenwoods Asset Management": {
+  "checked_at": "2026-12-09T05:07:58.125614+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Group One Trading": {
+  "checked_at": "2026-12-08T05:06:38.120173+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Groww": {
+  "checked_at": "2026-10-13T01:55:50.050360+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:groww"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Guggenheim Partners": {
+  "checked_at": "2026-12-13T15:39:53.941460+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:guggenheiminvestment/External/wd5"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Gunvor": {
+  "checked_at": "2026-11-22T12:30:04.390473+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:gunvor/Gunvor_Careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Guosen Securities": {
+  "checked_at": "2026-12-11T05:08:16.802318+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Guotai Junan": {
+  "checked_at": "2026-12-11T05:11:52.714950+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "HSBC": {
+  "checked_at": "2026-11-22T12:33:20.186847+00:00",
+  "method": "hint",
+  "sources": [
+   "eightfold:hsbc.eightfold.ai/hsbc.com"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Haitong International": {
+  "checked_at": "2026-11-22T12:30:03.740190+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:htisec/hti_careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Handelsbanken": {
+  "checked_at": "2026-12-09T05:10:29.667421+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Hap Capital": {
+  "checked_at": "2026-12-08T05:06:54.625713+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Hargreaves Lansdown": {
+  "checked_at": "2026-10-13T01:56:25.728579+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:hargreaveslansdown/HargreavesLansdown/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Hartree Partners": {
+  "checked_at": "2026-12-11T05:08:08.476588+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Harvest Fund Management": {
+  "checked_at": "2026-12-09T05:11:05.751309+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Hashed": {
+  "checked_at": "2026-12-11T05:06:34.958729+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 1
+ },
+ "Headlands Technologies": {
+  "checked_at": "2026-12-12T05:05:15.118483+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:headlandstechnologiesllc"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Hehmeyer": {
+  "checked_at": "2026-12-08T05:05:40.230420+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Hein Park Capital": {
+  "checked_at": "2026-12-09T05:06:38.129072+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Hex Trust": {
+  "checked_at": "2026-11-22T12:30:04.149601+00:00",
+  "method": "hint",
+  "sources": [
+   "workable:hextrust"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Hidden Road": {
+  "checked_at": "2026-12-11T05:05:40.162855+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "High-Flyer Quant": {
+  "checked_at": "2026-12-09T05:09:06.623156+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Hillhouse Investment": {
+  "checked_at": "2026-12-08T05:11:11.982361+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Holocene Advisors": {
+  "checked_at": "2026-12-08T05:08:18.327025+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Hong Kong Exchanges and Clearing": {
+  "checked_at": "2026-12-11T05:10:06.252553+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Houlihan Lokey": {
+  "checked_at": "2026-12-09T05:11:27.554180+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Huatai Securities": {
+  "checked_at": "2026-12-09T05:12:22.869240+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Hudson Bay Capital": {
+  "checked_at": "2026-12-08T05:08:51.235844+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Hudson River Trading": {
+  "checked_at": "2026-12-12T05:05:07.291938+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:hrttalentcommunity"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "ICBC": {
+  "checked_at": "2026-12-09T05:10:29.165526+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "ICBC International": {
+  "checked_at": "2026-12-11T05:08:58.519388+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "IEX": {
+  "checked_at": "2026-12-13T15:40:46.538480+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:iex"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "IG Group": {
+  "checked_at": "2026-12-13T15:41:03.222056+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:ig/EXT_IG/wd103"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "IMC Asia Pacific": {
+  "checked_at": "2026-12-08T05:08:22.668707+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "IMC Trading": {
+  "checked_at": "2026-12-12T05:05:04.706246+00:00",
+  "method": "hint",
+  "sources": [
+   "html:https://careers.imc.com/us/en/search-results"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "ING": {
+  "checked_at": "2026-12-07T05:05:05.033493+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:ing/ICSGBLCOR/wd3#internship",
+   "workday:ing/ICSGBLCOR/wd3#graduate"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "ION Group": {
+  "checked_at": "2026-12-13T15:40:54.430694+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:ion"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "ISAM": {
+  "checked_at": "2026-12-13T15:39:41.655104+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:isam"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Ilex Capital Partners": {
+  "checked_at": "2026-12-08T05:09:23.736224+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Indus Capital Partners": {
+  "checked_at": "2026-12-08T05:11:23.819484+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Instinet": {
+  "checked_at": "2026-12-11T05:05:30.291310+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Interactive Brokers": {
+  "checked_at": "2026-12-11T05:10:21.650942+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Intercontinental Exchange": {
+  "checked_at": "2026-12-11T05:09:00.399264+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Intesa Sanpaolo": {
+  "checked_at": "2026-12-09T05:11:43.683628+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Invesco": {
+  "checked_at": "2026-12-08T05:12:20.180111+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Itau BBA": {
+  "checked_at": "2026-12-09T05:13:31.023026+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "JPMorgan Chase": {
+  "checked_at": "2026-11-22T12:30:32.473035+00:00",
+  "method": "hint",
+  "sources": [
+   "oracle:jpmc.fa.oraclecloud.com/CX_1001"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Jain Global": {
+  "checked_at": "2026-12-13T15:39:39.436018+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:jainglobal/LinkedInCareerSite/wd5"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Janchor Partners": {
+  "checked_at": "2026-12-09T05:10:09.753068+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Jane Capital Partners": {
+  "checked_at": "2026-12-12T05:05:13.197304+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:jane"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Jane Street": {
+  "checked_at": "2026-12-12T05:05:07.084030+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:janestreet"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Jane Street Capital Asia": {
+  "checked_at": "2026-12-08T05:07:44.590976+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Janus Henderson": {
+  "checked_at": "2026-12-08T05:12:58.403744+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Javelin Global Commodities": {
+  "checked_at": "2026-11-24T05:05:10.661771+00:00",
+  "method": "hint",
+  "sources": [
+   "workable:javelin-global-commodities"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Jefferies": {
+  "checked_at": "2026-12-07T05:05:30.787903+00:00",
+  "method": "hint",
+  "sources": [
+   "oracle:hdid.fa.us2.oraclecloud.com/CX_1",
+   "talnet:https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Jiaqi Investment": {
+  "checked_at": "2026-12-11T05:07:34.180701+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Julius Baer": {
+  "checked_at": "2026-12-13T15:40:42.546881+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:juliusbaer"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Jump Crypto": {
+  "checked_at": "2026-12-13T15:41:05.522474+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:jumpcrypto"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Jump Trading": {
+  "checked_at": "2026-12-12T05:05:03.580527+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:jumptrading"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "KBC": {
+  "checked_at": "2026-10-12T17:40:05.468398+00:00",
+  "method": "hint",
+  "sources": [
+   "personio:kbc"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "KKR": {
+  "checked_at": "2026-12-08T05:12:25.878674+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "KX": {
+  "checked_at": "2026-12-11T05:06:57.967255+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Kadensa Capital": {
+  "checked_at": "2026-12-08T05:11:13.733000+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Kalshi": {
+  "checked_at": "2026-12-13T15:41:04.484533+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:kalshi"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Karst Peak Capital": {
+  "checked_at": "2026-12-09T05:09:25.545986+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Kershner Trading Group": {
+  "checked_at": "2026-12-08T05:06:34.675475+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Ketchum Trading": {
+  "checked_at": "2026-12-08T05:14:51.703725+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "KeyBank": {
+  "checked_at": "2026-12-13T15:42:06.409423+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:keybank"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Keyrock": {
+  "checked_at": "2026-12-13T15:41:08.428362+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:keyrock"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Keywise Capital": {
+  "checked_at": "2026-12-09T05:08:19.199287+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "King Street Capital": {
+  "checked_at": "2026-12-08T05:08:35.531679+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Kirkoswald Asset Management": {
+  "checked_at": "2026-12-08T05:10:00.170434+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Kite Lake Capital": {
+  "checked_at": "2026-12-09T05:06:43.376085+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Knighthead Capital": {
+  "checked_at": "2026-12-09T05:10:02.184267+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Koch Supply & Trading": {
+  "checked_at": "2026-12-11T05:09:09.677648+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Kraken": {
+  "checked_at": "2026-12-13T15:41:12.172309+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:kraken.com"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Kronos Research": {
+  "checked_at": "2026-12-08T05:07:09.995526+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "KuCoin": {
+  "checked_at": "2026-12-11T05:05:46.743178+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Kuande Investment": {
+  "checked_at": "2026-12-11T05:08:18.803823+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "LCH": {
+  "checked_at": "2026-12-11T05:05:37.323294+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "LIM Advisors": {
+  "checked_at": "2026-12-09T05:09:20.487716+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "LMR Partners": {
+  "checked_at": "2026-12-13T15:39:34.409397+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:lmr"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Lansdowne Partners": {
+  "checked_at": "2026-12-08T05:08:54.945404+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Laurion Capital Management": {
+  "checked_at": "2026-12-08T05:11:58.105537+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Lazard": {
+  "checked_at": "2026-12-07T05:05:03.494836+00:00",
+  "method": "hint",
+  "sources": [
+   "oracle:icbpjb.fa.ocs.oraclecloud.com/CX_2"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Legal & General Investment Management": {
+  "checked_at": "2026-12-13T15:39:38.910351+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:legalandgeneral"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Lighthouse Investment Partners": {
+  "checked_at": "2026-12-13T15:39:43.164137+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:lighthouse"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Lingjun Investment": {
+  "checked_at": "2026-12-09T05:11:11.176325+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Lion Global Investors": {
+  "checked_at": "2026-12-09T05:09:48.292528+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Liquid Capital": {
+  "checked_at": "2026-12-12T05:05:10.859606+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:liquid"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Liquidnet": {
+  "checked_at": "2026-12-11T05:05:26.423545+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Lloyds Banking Group": {
+  "checked_at": "2026-12-13T15:41:06.426150+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:lbg/lbg_Careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Lombard Odier": {
+  "checked_at": "2026-12-13T15:39:49.880164+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:lombardodier/Lombard_Odier_Careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "London Stock Exchange Group": {
+  "checked_at": "2026-12-13T15:42:46.047763+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:lseg",
+   "workday:lseg/Careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Lone Pine Capital": {
+  "checked_at": "2026-12-08T05:10:18.557124+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Long-Term Stock Exchange": {
+  "checked_at": "2026-09-26T22:38:32.370726+00:00",
+  "method": "careers-page",
+  "sources": [
+   "greenhouse:ltse"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Loomis Sayles": {
+  "checked_at": "2026-12-09T05:09:23.060463+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Los Angeles Capital Management": {
+  "checked_at": "2026-12-08T05:11:16.980162+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Louis Dreyfus Company": {
+  "checked_at": "2026-11-22T12:30:07.967472+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:louisdreyfuscompany"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Lynx Asset Management": {
+  "checked_at": "2026-12-09T05:06:16.967614+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "M&T Bank": {
+  "checked_at": "2026-12-13T15:41:10.912699+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:mtb/MTB/wd5"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "M1 Finance": {
+  "checked_at": "2026-10-13T01:56:26.917988+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:m1finance"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "MEMX": {
+  "checked_at": "2026-12-13T15:40:46.933972+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:memx"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "MEXC": {
+  "checked_at": "2026-12-11T05:05:45.917755+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "MFS Investment Management": {
+  "checked_at": "2026-12-13T15:39:42.764535+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:mfs/MFS-Careers/wd1"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "MIAX": {
+  "checked_at": "2026-12-11T05:06:23.639294+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "MSCI": {
+  "checked_at": "2026-12-11T05:10:20.296156+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "MUFG": {
+  "checked_at": "2026-11-24T05:05:43.162364+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:mufgub/MUFG-Careers/wd3",
+   "workday:mufgub/MUFG-Careers/wd3#internship",
+   "workday:mufgub/MUFG-Careers/wd3#2027",
+   "workday:mufgub/MUFG-Careers/wd3#summer analyst",
+   "workday:mufgub/MUFG-Careers/wd3#graduate program"
+  ],
+  "status": "ok",
+  "tried": 5
+ },
+ "Macquarie Group": {
+  "checked_at": "2026-12-07T05:06:05.593359+00:00",
+  "method": "hint",
+  "sources": [
+   "avature:https://recruitment.macquarie.com/en_US/careers"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Magnetar Capital": {
+  "checked_at": "2026-12-13T15:39:34.316308+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:magnetar"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Mako Trading": {
+  "checked_at": "2026-12-08T05:05:59.849567+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Man Group": {
+  "checked_at": "2026-12-12T05:06:20.018797+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:mangroup"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Marathon Asset Management": {
+  "checked_at": "2026-12-08T05:10:08.879443+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Marathon Trading": {
+  "checked_at": "2026-12-09T05:08:43.300100+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Marble Bar Asset Management": {
+  "checked_at": "2026-12-09T05:07:57.029910+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Marex": {
+  "checked_at": "2026-12-11T05:08:42.873844+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Marex Solutions": {
+  "checked_at": "2026-12-08T05:07:11.078804+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Mariner Investment Group": {
+  "checked_at": "2026-12-09T05:06:57.880920+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "MarketAxess": {
+  "checked_at": "2026-12-11T05:05:29.009535+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Marquette Partners": {
+  "checked_at": "2026-12-08T05:06:17.367158+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Marshall Wace": {
+  "checked_at": "2026-12-11T05:05:36.743026+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Martingale Asset Management": {
+  "checked_at": "2026-12-08T05:11:27.805034+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Matrix Executions": {
+  "checked_at": "2026-12-08T05:06:24.758822+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Matrixport": {
+  "checked_at": "2026-12-11T05:06:14.828730+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Maven Securities": {
+  "checked_at": "2026-12-11T05:09:27.776401+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Maverick Capital": {
+  "checked_at": "2026-12-08T05:10:35.351480+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Maverick Derivatives": {
+  "checked_at": "2026-11-24T05:05:04.001836+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:maverickderivatives"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Maybank": {
+  "checked_at": "2026-12-09T05:10:25.296782+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Mediobanca": {
+  "checked_at": "2026-12-09T05:10:17.722697+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Melqart Asset Management": {
+  "checked_at": "2026-12-11T05:07:19.683042+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "MerQube": {
+  "checked_at": "2026-11-24T05:05:04.342315+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:merqube"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Mercuria": {
+  "checked_at": "2026-12-11T05:08:35.312192+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Mercury": {
+  "checked_at": "2026-10-13T01:56:12.540701+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:mercury"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Metabit Technology": {
+  "checked_at": "2026-11-24T05:05:03.826765+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:metabittechnologyllc"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Millburn Ridgefield": {
+  "checked_at": "2026-12-08T05:07:17.635667+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Millennium Management": {
+  "checked_at": "2026-11-22T12:30:24.341597+00:00",
+  "method": "hint",
+  "sources": [
+   "eightfold:mlp.com"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Minghong Investment": {
+  "checked_at": "2026-12-09T05:09:13.660854+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Mingshi Investment Management": {
+  "checked_at": "2026-12-09T05:11:46.386439+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Mirae Asset Global Investments": {
+  "checked_at": "2026-12-09T05:13:26.590516+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Mirae Asset Securities": {
+  "checked_at": "2026-12-09T05:12:06.488603+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Mizuho": {
+  "checked_at": "2026-12-07T05:05:06.966627+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:mizuho/mizuhoamericas/wd1"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Modern Treasury": {
+  "checked_at": "2026-10-13T01:56:13.774065+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:moderntreasury"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Modular Asset Management": {
+  "checked_at": "2026-12-08T05:09:15.632168+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Moelis & Company": {
+  "checked_at": "2026-12-13T15:39:56.986257+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:moelis/Experienced-Hires/wd1"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Mollie": {
+  "checked_at": "2026-10-13T01:56:21.455579+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:mollie"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Monarch Alternative Capital": {
+  "checked_at": "2026-12-09T05:07:13.283171+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Monex Group": {
+  "checked_at": "2026-12-09T05:12:05.657236+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Monzo": {
+  "checked_at": "2026-10-13T01:56:14.042761+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:monzo"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Moody's": {
+  "checked_at": "2026-12-11T05:10:25.125176+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Moore Capital Management": {
+  "checked_at": "2026-12-11T05:09:41.064691+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Morgan Stanley": {
+  "checked_at": "2026-11-24T05:05:34.817608+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:ms/External/wd5",
+   "workday:ms/External/wd5#internship",
+   "workday:ms/External/wd5#2027",
+   "workday:ms/External/wd5#summer analyst",
+   "workday:ms/External/wd5#graduate program"
+  ],
+  "status": "ok",
+  "tried": 5
+ },
+ "Mubadala": {
+  "checked_at": "2026-12-08T05:10:24.686380+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Multicoin Capital": {
+  "checked_at": "2026-12-11T05:07:28.332144+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Mulvaney Capital Management": {
+  "checked_at": "2026-12-09T05:06:12.158802+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Murex": {
+  "checked_at": "2026-12-11T05:05:28.289147+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Myriad Asset Management": {
+  "checked_at": "2026-12-08T05:10:13.324419+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "N26": {
+  "checked_at": "2026-10-13T01:56:14.406100+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:n26"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "NK Securities Research": {
+  "checked_at": "2026-10-12T05:28:02.549614+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:nksecuritiesresearch"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "NYSE": {
+  "checked_at": "2026-12-09T05:10:36.057646+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Napier Park Global Capital": {
+  "checked_at": "2026-12-09T05:07:13.327080+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Nasdaq": {
+  "checked_at": "2026-12-13T15:41:48.870405+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:nasdaq/Global_External_Site/wd1"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "NatWest Group": {
+  "checked_at": "2026-12-09T05:13:31.397041+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Natixis": {
+  "checked_at": "2026-12-09T05:09:53.294914+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Naya Capital Management": {
+  "checked_at": "2026-12-09T05:06:07.023649+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Neuberger Berman": {
+  "checked_at": "2026-12-08T05:12:59.864766+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Neudata": {
+  "checked_at": "2026-10-13T01:56:04.510443+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:neudata"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Nico Trading": {
+  "checked_at": "2026-12-08T05:06:25.469275+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Nikko Asset Management": {
+  "checked_at": "2026-12-09T05:10:20.618903+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Nine Masts Capital": {
+  "checked_at": "2026-12-09T05:09:20.258989+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Nium": {
+  "checked_at": "2026-10-13T01:56:28.557804+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:nium"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Nomura": {
+  "checked_at": "2026-12-07T05:05:14.359124+00:00",
+  "method": "hint",
+  "sources": [
+   "successfactors:careers.nomura.com",
+   "talnet:https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/1/adv/"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Nomura Asset Management": {
+  "checked_at": "2026-12-09T05:10:50.537260+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Nonco": {
+  "checked_at": "2026-12-11T05:05:47.147885+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Norges Bank Investment Management": {
+  "checked_at": "2026-12-08T05:11:09.025501+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Northern Trust": {
+  "checked_at": "2026-12-13T15:41:21.642023+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:ntrs/northerntrust/wd1"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Northland Securities": {
+  "checked_at": "2026-11-21T12:30:02.800261+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:firstnational/northlandcareers/wd12"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Nubank": {
+  "checked_at": "2026-10-13T01:56:17.305211+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:nubank"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Numerai": {
+  "checked_at": "2026-12-08T05:10:01.266235+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Numerix": {
+  "checked_at": "2026-12-13T15:40:52.355698+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:numerix"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Nuveen": {
+  "checked_at": "2026-12-08T05:09:12.161987+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Nuvei": {
+  "checked_at": "2026-10-13T01:56:18.732589+00:00",
+  "method": "hint",
+  "sources": [
+   "workable:nuvei"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "OCBC": {
+  "checked_at": "2026-12-09T05:10:02.161921+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "OKX": {
+  "checked_at": "2026-12-13T15:41:15.041274+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:okx"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "OMERS": {
+  "checked_at": "2026-12-08T05:09:34.270387+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "OSTC": {
+  "checked_at": "2026-12-08T05:05:54.183075+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "OakNorth": {
+  "checked_at": "2026-10-13T01:56:22.812613+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:oaknorth"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Oaktree Capital Management": {
+  "checked_at": "2026-12-08T05:13:45.650164+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Oasis Management": {
+  "checked_at": "2026-12-13T15:39:35.828054+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:oasis"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Old Mission Capital": {
+  "checked_at": "2026-12-12T05:05:13.694095+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:old-mission-capital"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "OneChronos": {
+  "checked_at": "2026-12-13T15:40:56.071692+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:onechronos"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "OneTick": {
+  "checked_at": "2026-12-11T05:06:04.171902+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Ontario Teachers' Pension Plan": {
+  "checked_at": "2026-12-13T15:39:43.007280+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:otppb/OntarioTeachers_Careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Oppenheimer & Co.": {
+  "checked_at": "2026-12-09T05:11:08.609519+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Optimal Trading": {
+  "checked_at": "2026-12-08T05:14:55.672589+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Options Clearing Corporation": {
+  "checked_at": "2026-12-13T15:41:50.212670+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:theocc",
+   "workday:theocc/Careers/wd5"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Options Technology": {
+  "checked_at": "2026-10-13T01:55:56.795837+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:options-it"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Optiver": {
+  "checked_at": "2026-12-12T05:05:08.269706+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:optiverus",
+   "html:https://optiver.com/working-at-optiver/career-opportunities/"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Optiver Asia Pacific": {
+  "checked_at": "2026-12-08T05:07:40.013768+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Optiver US": {
+  "checked_at": "2026-12-12T05:05:14.808902+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:optiverus"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Orient Securities": {
+  "checked_at": "2026-12-11T05:08:24.986737+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Ovata Capital Management": {
+  "checked_at": "2026-12-08T05:11:01.632118+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "PDT Capital": {
+  "checked_at": "2026-12-08T05:07:01.829784+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "PDT Partners": {
+  "checked_at": "2026-12-12T05:05:18.890624+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:pdtpartners"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "PEAK6": {
+  "checked_at": "2026-12-08T05:05:41.821625+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "PGIM": {
+  "checked_at": "2026-12-09T05:13:32.504206+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 10
+ },
+ "PIMCO": {
+  "checked_at": "2026-12-08T05:12:31.835581+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "PJT Partners": {
+  "checked_at": "2026-12-13T15:39:59.877285+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:pjtpartners/Careers/wd1"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "PNC Financial Services": {
+  "checked_at": "2026-12-13T15:41:48.560565+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:pnc"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "PSP Investments": {
+  "checked_at": "2026-12-08T05:11:18.214264+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Palmer Square Capital Management": {
+  "checked_at": "2026-12-13T15:39:43.727387+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:heyrowan"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Pantera Capital": {
+  "checked_at": "2026-12-13T15:41:18.431930+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:panteracapitalcareers"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Panview Capital": {
+  "checked_at": "2026-12-09T05:08:10.297090+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Panyao Capital": {
+  "checked_at": "2026-12-09T05:10:10.353105+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Parametric Portfolio Associates": {
+  "checked_at": "2026-12-08T05:11:05.483226+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Paxos": {
+  "checked_at": "2026-12-13T15:41:14.412126+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:paxos"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "PayPal": {
+  "checked_at": "2026-10-13T01:56:44.916357+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:paypal"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Payoneer": {
+  "checked_at": "2026-10-13T01:56:18.936552+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:payoneer"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Paytm": {
+  "checked_at": "2026-10-13T01:56:28.870340+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:paytm"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Perella Weinberg Partners": {
+  "checked_at": "2026-12-09T05:11:23.836105+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Pershing Square Capital": {
+  "checked_at": "2026-12-09T05:08:09.689756+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Pertento Partners": {
+  "checked_at": "2026-12-09T05:07:18.317579+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Pico Quantitative Trading": {
+  "checked_at": "2026-12-12T05:05:15.904578+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:picoquantitativetrading"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Pictet": {
+  "checked_at": "2026-12-09T05:09:51.519362+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Pine River Capital Management": {
+  "checked_at": "2026-12-09T05:06:07.193581+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Pinpoint Asset Management": {
+  "checked_at": "2026-12-08T05:10:44.333569+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Piper Sandler": {
+  "checked_at": "2026-12-09T05:10:54.212294+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Plaid": {
+  "checked_at": "2026-10-13T01:56:11.757284+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:plaid"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Plus500": {
+  "checked_at": "2026-12-11T05:05:48.376472+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Point72": {
+  "checked_at": "2026-12-12T05:05:16.502024+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:point72"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Polar Asset Management": {
+  "checked_at": "2026-10-12T17:39:42.942058+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:polar"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Polychain Capital": {
+  "checked_at": "2026-12-11T05:07:34.723530+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Polymarket": {
+  "checked_at": "2026-12-13T15:41:05.241671+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:polymarket"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Polymer Capital Management": {
+  "checked_at": "2026-12-08T05:09:34.211872+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Portofino Technologies": {
+  "checked_at": "2026-12-11T05:07:26.286098+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Presto Labs": {
+  "checked_at": "2026-12-12T05:05:25.333287+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:prestolabs"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Prime Trading": {
+  "checked_at": "2026-12-08T05:06:20.071652+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Principal Financial Group": {
+  "checked_at": "2026-12-09T05:13:10.013645+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Public.com": {
+  "checked_at": "2026-10-13T01:56:25.631163+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:public"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "QCP Capital": {
+  "checked_at": "2026-11-24T05:05:05.153344+00:00",
+  "method": "hint",
+  "sources": [
+   "workable:qcp-group"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Qatar National Bank": {
+  "checked_at": "2026-12-11T05:06:09.968356+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Quadrature Capital": {
+  "checked_at": "2026-12-13T15:39:33.563582+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:quadraturecapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Quandl": {
+  "checked_at": "2026-10-13T01:56:14.331695+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:nasdaq/Global_External_Site/wd1"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "QuantConnect": {
+  "checked_at": "2026-12-11T05:05:26.421897+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Quantbox Research": {
+  "checked_at": "2026-11-24T05:05:05.871446+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:quantboxresearchpte"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Quantedge Capital": {
+  "checked_at": "2026-12-08T05:10:08.674030+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Quantica Capital": {
+  "checked_at": "2026-10-12T17:39:42.770063+00:00",
+  "method": "hint",
+  "sources": [
+   "personio:quantica"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Quantitative Brokers": {
+  "checked_at": "2026-12-11T05:05:42.220103+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Quantitative Investment Management": {
+  "checked_at": "2026-12-08T05:11:34.120797+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Quantitative Systematic Strategies": {
+  "checked_at": "2026-12-08T05:07:45.422830+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Quantlab Financial": {
+  "checked_at": "2026-12-08T05:05:57.509054+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Qube Research & Technologies": {
+  "checked_at": "2026-11-22T12:30:03.495681+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:quberesearchandtechnologies"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "R.J. O'Brien": {
+  "checked_at": "2026-12-11T05:06:22.552618+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "RBC Capital Markets": {
+  "checked_at": "2026-12-07T05:05:08.990164+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:rbc/RBCGLOBAL1/wd3#internship",
+   "workday:rbc/RBCGLOBAL1/wd3#2027"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Rabobank": {
+  "checked_at": "2026-12-09T05:09:15.204627+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Radix Trading": {
+  "checked_at": "2026-12-11T05:09:14.339790+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 17
+ },
+ "Raisin": {
+  "checked_at": "2026-10-13T01:56:25.203835+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:raisin"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Ramiel Capital": {
+  "checked_at": "2026-11-24T05:05:07.204094+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:ramielcapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Ramp": {
+  "checked_at": "2026-10-13T01:56:11.905198+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:ramp"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Raymond James": {
+  "checked_at": "2026-12-09T05:10:53.637659+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Razorpay": {
+  "checked_at": "2026-10-13T01:56:30.486579+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:razorpaysoftwareprivatelimited"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Readystate": {
+  "checked_at": "2026-12-10T05:05:02.363389+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:readystate"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Redwood Capital Management": {
+  "checked_at": "2026-12-09T05:06:04.066459+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Regions Financial": {
+  "checked_at": "2026-12-09T05:11:48.243798+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Renaissance Technologies": {
+  "checked_at": "2026-12-08T05:08:06.022033+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Research Affiliates": {
+  "checked_at": "2026-12-08T05:10:40.716616+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Revolut": {
+  "checked_at": "2026-10-13T01:56:14.056410+00:00",
+  "method": "hint",
+  "sources": [
+   "html:https://www.revolut.com/careers/"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Ripple": {
+  "checked_at": "2026-12-13T15:41:11.951083+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:ripple"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Robeco": {
+  "checked_at": "2026-12-08T05:10:02.308961+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Robert W. Baird": {
+  "checked_at": "2026-12-09T05:11:27.462825+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Robinhood": {
+  "checked_at": "2026-12-13T15:40:57.977283+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:robinhood"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Rock Trading": {
+  "checked_at": "2026-12-08T05:06:10.661242+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Rokos Capital Management": {
+  "checked_at": "2026-12-08T05:08:17.025892+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Rothschild & Co": {
+  "checked_at": "2026-12-09T05:11:57.887094+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Ruitian Capital": {
+  "checked_at": "2026-12-11T05:06:59.644525+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Russell Investments": {
+  "checked_at": "2026-12-13T15:39:45.883986+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:russell/russellinvestments/wd5"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "S&P Global": {
+  "checked_at": "2026-12-11T05:10:32.987936+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "SEB": {
+  "checked_at": "2026-12-09T05:10:57.378282+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "SESCO": {
+  "checked_at": "2026-11-24T05:05:04.646729+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:sesco"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "SMB Capital": {
+  "checked_at": "2026-12-09T05:09:49.815182+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "SMBC Nikko": {
+  "checked_at": "2026-12-09T05:14:46.504464+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Saba Capital Management": {
+  "checked_at": "2026-12-09T05:06:12.159737+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Sachem Head Capital": {
+  "checked_at": "2026-12-09T05:07:42.203832+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Sandbar Asset Management": {
+  "checked_at": "2026-12-13T15:39:41.900924+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:sandbar"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Santander": {
+  "checked_at": "2026-12-07T05:05:05.114853+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:santander/SantanderCareers/wd3#internship",
+   "workday:santander/SantanderCareers/wd3#graduate"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Sardine": {
+  "checked_at": "2026-10-13T01:56:28.028755+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:sardine"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Saxo Bank": {
+  "checked_at": "2026-12-11T05:07:09.791043+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Scalable Capital": {
+  "checked_at": "2026-10-13T01:56:24.507182+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:ScalableGmbH"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Schonfeld Strategic Advisors": {
+  "checked_at": "2026-12-12T05:05:17.212825+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:schonfeld"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Schroders": {
+  "checked_at": "2026-12-08T05:12:43.155295+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Scientech Research": {
+  "checked_at": "2026-11-24T05:05:07.655350+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:scientech-research"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Scotiabank": {
+  "checked_at": "2026-12-07T05:05:16.800497+00:00",
+  "method": "hint",
+  "sources": [
+   "successfactors:jobs.scotiabank.com#intern"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Sculptor Capital Management": {
+  "checked_at": "2026-12-08T05:08:11.394062+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Segantii Capital Management": {
+  "checked_at": "2026-12-08T05:11:25.390673+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Select Equity Group": {
+  "checked_at": "2026-12-09T05:07:54.550158+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Selini Capital": {
+  "checked_at": "2026-12-13T15:41:08.997856+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:selinicapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Senator Investment Group": {
+  "checked_at": "2026-12-09T05:08:22.751739+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Sentosa Capital": {
+  "checked_at": "2026-12-08T05:07:33.853185+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Seven Eight Capital": {
+  "checked_at": "2026-12-08T05:06:52.189648+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Seven Points Capital": {
+  "checked_at": "2026-12-08T05:06:30.489486+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Shanghai Pinjiu Investment": {
+  "checked_at": "2026-12-11T05:09:05.464737+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Shell Trading": {
+  "checked_at": "2026-12-11T05:08:46.753852+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Shenwan Hongyuan": {
+  "checked_at": "2026-12-11T05:08:29.931927+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Sigma Broking": {
+  "checked_at": "2026-12-11T05:07:22.304281+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Silver Point Capital": {
+  "checked_at": "2026-12-08T05:09:13.729232+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Similarweb": {
+  "checked_at": "2026-10-13T01:56:04.428147+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:similarweb"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Simplex Trading": {
+  "checked_at": "2026-12-12T05:05:10.288774+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:simplextrading"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Singapore Exchange": {
+  "checked_at": "2026-12-11T05:06:13.605418+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Sixth Street": {
+  "checked_at": "2026-11-22T12:30:05.142427+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:sixthstreet/sixthstreetcareers/wd1"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "SoFi": {
+  "checked_at": "2026-10-13T01:56:15.656732+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:sofi"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Societe Generale": {
+  "checked_at": "2026-12-09T05:10:58.882017+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Solactive": {
+  "checked_at": "2026-11-24T05:05:09.096089+00:00",
+  "method": "hint",
+  "sources": [
+   "personio:solactive"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Sona Asset Management": {
+  "checked_at": "2026-12-13T15:39:43.031678+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:sona"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Spot Trading": {
+  "checked_at": "2026-12-08T05:05:51.390355+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Springs Capital": {
+  "checked_at": "2026-12-09T05:08:46.110076+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Squarepoint Capital": {
+  "checked_at": "2026-12-12T05:05:17.711571+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:squarepointcapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Standard Chartered": {
+  "checked_at": "2026-12-07T05:05:36.320058+00:00",
+  "method": "hint",
+  "sources": [
+   "successfactors:jobs.standardchartered.com/en_GB#intern"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Starboard Value": {
+  "checked_at": "2026-12-09T05:07:13.944800+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Starling Bank": {
+  "checked_at": "2026-10-13T01:56:14.610666+00:00",
+  "method": "hint",
+  "sources": [
+   "workable:starling-bank"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Stash": {
+  "checked_at": "2026-10-13T01:56:27.363254+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:stashinvest"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "State Street": {
+  "checked_at": "2026-12-13T15:41:14.751090+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:statestreet/Global/wd1"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Stevens Capital Management": {
+  "checked_at": "2026-12-08T05:07:53.577404+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Stifel Financial": {
+  "checked_at": "2026-12-13T15:39:52.987870+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:stifel"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "StoneCo": {
+  "checked_at": "2026-10-13T01:56:20.594981+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:stone"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "StoneX Group": {
+  "checked_at": "2026-12-11T05:09:18.779269+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Stripe": {
+  "checked_at": "2026-10-13T01:56:12.781513+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:stripe"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "SumUp": {
+  "checked_at": "2026-10-13T01:56:21.538093+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:sumup"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Sumo Capital": {
+  "checked_at": "2026-12-08T05:10:09.198024+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Sun Trading Europe": {
+  "checked_at": "2026-12-08T05:07:12.954320+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "SurgoCap Partners": {
+  "checked_at": "2026-12-08T05:08:52.073109+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Susquehanna International Group": {
+  "checked_at": "2026-12-11T05:09:37.845917+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 23
+ },
+ "Susquehanna Private Equity": {
+  "checked_at": "2026-12-08T05:07:18.417128+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Sussex Partners": {
+  "checked_at": "2026-12-08T05:07:29.040427+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Symmetry Investments": {
+  "checked_at": "2026-12-13T15:39:35.429157+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:symmetry"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Systematica Investments": {
+  "checked_at": "2026-12-08T05:08:33.966429+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "T. Rowe Price": {
+  "checked_at": "2026-12-13T15:40:54.077084+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:troweprice/TRowePrice/wd5"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "T3 Trading Group": {
+  "checked_at": "2026-12-08T05:06:49.047828+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "TCI Fund Management": {
+  "checked_at": "2026-12-09T05:08:11.043341+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "TD Securities": {
+  "checked_at": "2026-11-24T05:05:49.997601+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:td/TD_Bank_Careers/wd3",
+   "workday:td/TD_Bank_Careers/wd3#internship",
+   "workday:td/TD_Bank_Careers/wd3#2027",
+   "workday:td/TD_Bank_Careers/wd3#summer analyst",
+   "workday:td/TD_Bank_Careers/wd3#graduate program"
+  ],
+  "status": "ok",
+  "tried": 5
+ },
+ "TGS Management": {
+  "checked_at": "2026-12-11T05:09:02.816854+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "TMX Group": {
+  "checked_at": "2026-10-13T01:55:53.607009+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:tmx/TMX_Careers/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "TP ICAP": {
+  "checked_at": "2026-12-13T15:39:52.565536+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:tpicap"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "TPG": {
+  "checked_at": "2026-12-13T15:39:39.653834+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:tpgcareers"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "TS Imagine": {
+  "checked_at": "2026-12-11T05:06:22.322946+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tairen Capital": {
+  "checked_at": "2026-12-09T05:10:08.368620+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Talos": {
+  "checked_at": "2026-12-11T05:06:48.376002+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Talos Trading": {
+  "checked_at": "2026-12-12T05:05:12.746474+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:talos-trading"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Tanius Technology": {
+  "checked_at": "2026-11-24T05:05:05.104625+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:tanius"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Tastytrade": {
+  "checked_at": "2026-10-13T01:56:07.677200+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:tastytrade"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Taula Capital": {
+  "checked_at": "2026-12-08T05:09:12.079489+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Taurus Trading": {
+  "checked_at": "2026-12-08T05:07:18.412106+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Temasek": {
+  "checked_at": "2026-12-08T05:10:29.038069+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Temenos": {
+  "checked_at": "2026-10-13T01:55:59.962068+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:temenos/Temenoscareers/wd103"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Teza Technologies": {
+  "checked_at": "2026-12-12T05:05:08.185331+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:teza-technologies"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "The Carlyle Group": {
+  "checked_at": "2026-12-08T05:13:18.432838+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "The Voleon Group": {
+  "checked_at": "2026-12-13T15:39:38.431279+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:voleon"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Third Point": {
+  "checked_at": "2026-12-08T05:10:44.610894+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Thunes": {
+  "checked_at": "2026-10-13T01:56:19.355000+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:thunes"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Tianyan Capital": {
+  "checked_at": "2026-12-11T05:08:07.739237+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Tibra Capital": {
+  "checked_at": "2026-12-08T05:07:44.564486+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tibra Trading Europe": {
+  "checked_at": "2026-12-08T05:07:55.530214+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tide": {
+  "checked_at": "2026-10-13T01:56:22.731220+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:tide"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Tiger Global Management": {
+  "checked_at": "2026-12-13T15:39:36.221692+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:tiger"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Tios Capital": {
+  "checked_at": "2026-12-10T05:05:16.613328+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 8
+ },
+ "Titan": {
+  "checked_at": "2026-10-13T01:56:18.179011+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:titan"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Toast": {
+  "checked_at": "2026-10-13T01:56:18.515468+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:toast"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Torq Capital Management": {
+  "checked_at": "2026-12-13T15:39:43.303833+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:torq"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "TotalEnergies Trading": {
+  "checked_at": "2026-12-11T05:09:22.801317+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Tower Research Capital": {
+  "checked_at": "2026-12-12T05:05:04.648500+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:towerresearchcapital"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Tradebot Systems": {
+  "checked_at": "2026-12-08T05:05:57.181718+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tradelink Securities": {
+  "checked_at": "2026-12-08T05:08:46.735805+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tradeweb": {
+  "checked_at": "2026-12-11T05:05:28.194571+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Trading 212": {
+  "checked_at": "2026-10-13T01:56:25.052133+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:trading212"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Trading Technologies": {
+  "checked_at": "2026-12-11T05:06:43.926178+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tradition": {
+  "checked_at": "2026-12-12T05:05:17.139002+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:tradition"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Traditum Group": {
+  "checked_at": "2026-12-08T05:06:40.124682+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Trafigura": {
+  "checked_at": "2026-11-22T12:30:06.897586+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:trafigura/TrafiguraCareerSite/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "TransMarket Group": {
+  "checked_at": "2026-12-12T05:05:07.302644+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:transmarketgroup"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Trexquant Investment": {
+  "checked_at": "2026-12-08T05:10:58.213247+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Trian Partners": {
+  "checked_at": "2026-12-09T05:07:24.048966+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Triata Capital": {
+  "checked_at": "2026-12-08T05:10:01.273576+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tricon Energy": {
+  "checked_at": "2026-11-24T05:05:08.409885+00:00",
+  "method": "hint",
+  "sources": [
+   "bamboohr:triconenergy"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Trium Alternatives": {
+  "checked_at": "2026-12-09T05:07:28.339383+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Trium Capital": {
+  "checked_at": "2026-12-08T05:14:19.829956+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Trivest Advisors": {
+  "checked_at": "2026-12-09T05:08:34.491105+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Truist Securities": {
+  "checked_at": "2026-12-13T15:40:34.774610+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:truist"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Tsagas Capital": {
+  "checked_at": "2026-12-08T05:07:28.919845+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tudor Investment Corporation": {
+  "checked_at": "2026-12-13T15:39:35.594537+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:tudorgroup"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Turquoise": {
+  "checked_at": "2026-12-11T05:05:29.773505+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Two Sigma": {
+  "checked_at": "2026-12-08T05:07:15.776587+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Tybourne Capital": {
+  "checked_at": "2026-12-08T05:10:41.820486+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tyler Capital": {
+  "checked_at": "2026-12-08T05:06:43.673114+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Tyrus Capital": {
+  "checked_at": "2026-12-09T05:06:55.922081+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "U.S. Bancorp": {
+  "checked_at": "2026-12-13T15:42:02.724948+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:usbank/US_Bank_Careers/wd1"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "UBS": {
+  "checked_at": "2026-12-07T05:05:03.813069+00:00",
+  "method": "hint",
+  "sources": [
+   "brassring:jobs.ubs.com/25008/5131"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "UOB": {
+  "checked_at": "2026-12-13T15:40:20.106911+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:uobgroup/UOBExternal/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Ubiquant Investment": {
+  "checked_at": "2026-12-09T05:10:35.466251+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Uniswap Labs": {
+  "checked_at": "2026-12-13T15:41:18.829610+00:00",
+  "method": "hint",
+  "sources": [
+   "ashby:uniswap"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Valkyrie Trading": {
+  "checked_at": "2026-12-12T05:05:11.074983+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:valkyrietrading"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Value Partners Group": {
+  "checked_at": "2026-12-09T05:08:25.781456+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "ValueAct Capital": {
+  "checked_at": "2026-12-09T05:08:14.282298+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Vanguard": {
+  "checked_at": "2026-12-08T05:12:33.494714+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "Vantage Point Asset Management": {
+  "checked_at": "2026-12-09T05:09:57.932414+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Vatic Labs": {
+  "checked_at": "2026-12-12T05:05:06.906394+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:vaticlabs"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Verition Fund Management": {
+  "checked_at": "2026-12-08T05:07:43.110799+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Viking Global Investors": {
+  "checked_at": "2026-12-13T15:39:36.557036+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:vikingglobalinvestors"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Virtu Financial": {
+  "checked_at": "2026-12-12T05:05:12.903271+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:virtu"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Virtu ITG": {
+  "checked_at": "2026-12-13T15:40:47.766363+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:virtu"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Vitol": {
+  "checked_at": "2026-11-22T12:30:03.315687+00:00",
+  "method": "hint",
+  "sources": [
+   "smartrecruiters:Vitol"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Vivcourt Trading": {
+  "checked_at": "2026-10-12T05:28:06.428810+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:vivcourt"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Vivienne Court Trading": {
+  "checked_at": "2026-10-12T05:28:00.388268+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:vivcourt"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Volant Trading": {
+  "checked_at": "2026-12-08T05:06:05.362023+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Voloridge Investment Management": {
+  "checked_at": "2026-12-13T15:39:39.520030+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:voloridgeinvestmentmanagement"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Vontobel": {
+  "checked_at": "2026-12-13T15:39:50.496909+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:vontobel/Vontobel_External_Career/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Voya Investment Management": {
+  "checked_at": "2026-12-13T15:39:50.697234+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:godirect/voya_jobs/wd5"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "WH Trading": {
+  "checked_at": "2026-12-08T05:06:12.960346+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Walleye Capital": {
+  "checked_at": "2026-12-08T05:08:44.699412+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Ward Ferry Management": {
+  "checked_at": "2026-12-09T05:08:41.829926+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Wealthfront": {
+  "checked_at": "2026-10-13T01:56:18.162333+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:wealthfront"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Weiss Multi-Strategy Advisers": {
+  "checked_at": "2026-12-09T05:07:13.474732+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Wellington Management": {
+  "checked_at": "2026-12-13T15:40:35.787949+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:wellington"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Wells Fargo": {
+  "checked_at": "2026-12-07T05:05:14.558030+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:wf/WellsFargoJobs/wd1#internship",
+   "workday:wf/WellsFargoJobs/wd1#2027"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "Welton Investment Partners": {
+  "checked_at": "2026-12-09T05:06:18.549335+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Whitebox Advisors": {
+  "checked_at": "2026-12-09T05:06:08.020340+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "William Blair": {
+  "checked_at": "2026-12-13T15:39:54.811530+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:williamblair"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Wintermute": {
+  "checked_at": "2026-12-11T05:06:36.618677+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Winton": {
+  "checked_at": "2026-12-13T15:39:32.253825+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:winton"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Wise": {
+  "checked_at": "2026-10-13T01:56:14.827272+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:wise"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Wizard Quant": {
+  "checked_at": "2026-12-11T05:07:21.762670+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "Wolverine Trading": {
+  "checked_at": "2026-12-08T05:06:24.861370+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Woodline Partners": {
+  "checked_at": "2026-12-08T05:08:52.079267+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "WorldQuant": {
+  "checked_at": "2026-12-13T15:39:40.011767+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:worldquant"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "XP Inc.": {
+  "checked_at": "2026-12-13T15:39:51.400389+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:xpinc"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "XR Trading": {
+  "checked_at": "2026-12-08T05:05:51.792002+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "XTX Markets": {
+  "checked_at": "2026-11-22T12:30:02.634815+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:xtxmarketstechnologies"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Y-Intercept": {
+  "checked_at": "2026-11-24T05:05:06.515756+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:yintercepthongkonglimited"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Yanfu Investments": {
+  "checked_at": "2026-12-09T05:11:59.810907+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Yinnuo Investment": {
+  "checked_at": "2026-12-11T05:07:44.556568+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 16
+ },
+ "YipitData": {
+  "checked_at": "2026-10-13T01:56:04.036270+00:00",
+  "method": "hint",
+  "sources": [
+   "greenhouse:yipitdata"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Zeal Asset Management": {
+  "checked_at": "2026-12-09T05:07:49.674011+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Zeta Markets": {
+  "checked_at": "2026-10-12T05:28:03.748817+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:zeta"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "Zhongtai Securities": {
+  "checked_at": "2026-12-11T05:07:27.766546+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 15
+ },
+ "Zodia Markets": {
+  "checked_at": "2026-12-11T05:07:19.432821+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 22
+ },
+ "Zopa": {
+  "checked_at": "2026-10-13T01:56:22.321366+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:zopa"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "abrdn": {
+  "checked_at": "2026-12-13T15:39:42.042682+00:00",
+  "method": "hint",
+  "sources": [
+   "workday:abrdn/abrdn/wd3"
+  ],
+  "status": "ok",
+  "tried": 1
+ },
+ "dLocal": {
+  "checked_at": "2026-10-13T01:56:20.235660+00:00",
+  "method": "hint",
+  "sources": [
+   "lever:dlocal"
+  ],
+  "status": "ok",
+  "tried": 2
+ },
+ "dxFeed": {
+  "checked_at": "2026-12-11T05:05:33.387979+00:00",
+  "note": "",
+  "sources": [],
+  "status": "unresolved",
+  "tried": 9
+ },
+ "interactive investor": {
+  "checked_at": "2026-09-26T22:41:15.012172+00:00",
+  "method": "slug-guess",
+  "sources": [
+   "greenhouse:ii"
+  ],
+  "status": "ok",
+  "tried": 3
+ }
+}

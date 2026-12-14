@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+site/
+.DS_Store
+daily/run.log
+daily/.last_digest
+drop/repo/

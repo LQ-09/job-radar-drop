@@ -1,0 +1,641 @@
+Jane Street
+Citadel Securities
+Optiver
+IMC Trading
+Susquehanna International Group
+Jump Trading
+Hudson River Trading
+DRW
+Tower Research Capital
+Flow Traders
+XTX Markets
+Virtu Financial
+Akuna Capital
+Old Mission Capital
+Wolverine Trading
+Belvedere Trading
+PEAK6
+Chicago Trading Company
+Group One Trading
+Five Rings
+Headlands Technologies
+Radix Trading
+Vatic Labs
+Quantlab Financial
+TransMarket Group
+Allston Trading
+Teza Technologies
+Tradebot Systems
+Geneva Trading
+Eagle Seven
+Marquette Partners
+Simplex Trading
+XR Trading
+Volant Trading
+Maven Securities
+All Options
+Mako Trading
+Liquid Capital
+OSTC
+Cutler Group
+Hehmeyer
+Valkyrie Trading
+Gelber Group
+Kershner Trading Group
+Seven Points Capital
+GTS
+Hap Capital
+Spot Trading
+Prime Trading
+Tibra Capital
+Grasshopper Asia
+AlphaGrep Securities
+Aquatic Capital Management
+Talos Trading
+Matrix Executions
+T3 Trading Group
+SMB Capital
+Bluefin Companies
+Consolidated Trading
+Jane Capital Partners
+Sumo Capital
+Optimal Trading
+DV Trading
+Nico Trading
+WH Trading
+Ketchum Trading
+Great Point Capital
+3Red Partners
+Traditum Group
+Optiver US
+Tradelink Securities
+CMT Group
+Blue Capital Group
+Arb Trading Group
+Endeavour Trading
+Rock Trading
+TGS Management
+Stevens Capital Management
+BlackEdge Capital
+Cheiron Trading
+Tyler Capital
+Convexity
+Susquehanna Private Equity
+Seven Eight Capital
+Tsagas Capital
+PDT Capital
+Beacon Platform
+Domeyard
+Pico Quantitative Trading
+Jane Street Capital Asia
+Tibra Trading Europe
+Quantitative Systematic Strategies
+Bluecrest Capital Management
+Millburn Ridgefield
+Sussex Partners
+Marex Solutions
+Sun Trading Europe
+Tradition
+Ardea Partners
+Optiver Asia Pacific
+IMC Asia Pacific
+Grasshopper Trading
+Sentosa Capital
+Taurus Trading
+Kronos Research
+Presto Labs
+Citadel
+Millennium Management
+Point72
+Balyasny Asset Management
+ExodusPoint Capital
+Schonfeld Strategic Advisors
+Verition Fund Management
+Walleye Capital
+Squarepoint Capital
+Qube Research & Technologies
+Man Group
+Two Sigma
+D. E. Shaw & Co.
+Renaissance Technologies
+AQR Capital Management
+Bridgewater Associates
+PDT Partners
+The Voleon Group
+Marshall Wace
+Brevan Howard
+Rokos Capital Management
+Capula Investment Management
+Eisler Capital
+Winton
+GSA Capital
+Aspect Capital
+Systematica Investments
+Florin Court Capital
+Quadrature Capital
+G-Research
+Trium Capital
+Cheyne Capital
+CQS
+Lansdowne Partners
+Sculptor Capital Management
+Elliott Investment Management
+Davidson Kempner
+King Street Capital
+Magnetar Capital
+Garda Capital Partners
+LMR Partners
+Hudson Bay Capital
+Alyeska Investment Group
+Holocene Advisors
+Woodline Partners
+Candlestick Capital
+Freestone Grove Partners
+Jain Global
+Bracebridge Capital
+Arrowstreet Capital
+Acadian Asset Management
+Dimensional Fund Advisors
+Voloridge Investment Management
+SurgoCap Partners
+Taula Capital
+Ilex Capital Partners
+Diameter Capital Partners
+Silver Point Capital
+Marathon Asset Management
+Fortress Investment Group
+Cinctive Capital
+Tudor Investment Corporation
+Moore Capital Management
+Caxton Associates
+Element Capital Management
+Autonomy Capital
+Alphadyne Asset Management
+Kirkoswald Asset Management
+Symmetry Investments
+Modular Asset Management
+Dymon Asia Capital
+Quantedge Capital
+Pinpoint Asset Management
+Polymer Capital Management
+Triata Capital
+FengHe Fund Management
+Aspex Management
+Hillhouse Investment
+Myriad Asset Management
+Tybourne Capital
+Oasis Management
+Indus Capital Partners
+Coatue Management
+Tiger Global Management
+Viking Global Investors
+Lone Pine Capital
+Maverick Capital
+Third Point
+Farallon Capital Management
+Angelo Gordon
+Anchorage Capital Group
+Blue Owl Capital
+Sixth Street
+Blackstone
+KKR
+Apollo Global Management
+The Carlyle Group
+Ares Management
+TPG
+Brookfield Asset Management
+Oaktree Capital Management
+PIMCO
+BlackRock
+Vanguard
+State Street
+Fidelity Investments
+Fidelity International
+Wellington Management
+T. Rowe Price
+Capital Group
+Invesco
+Janus Henderson
+Schroders
+Amundi
+AXA Investment Managers
+Legal & General Investment Management
+abrdn
+Baillie Gifford
+Neuberger Berman
+Nuveen
+MFS Investment Management
+GMO
+Robeco
+APG Asset Management
+Norges Bank Investment Management
+GIC
+Temasek
+CPP Investments
+OMERS
+Ontario Teachers' Pension Plan
+PSP Investments
+CDPQ
+Mubadala
+Trexquant Investment
+WorldQuant
+Numerai
+Laurion Capital Management
+Cubist Systematic Strategies
+Kadensa Capital
+Ovata Capital Management
+Segantii Capital Management
+First Quadrant
+Research Affiliates
+Los Angeles Capital Management
+Martingale Asset Management
+Parametric Portfolio Associates
+Crabel Capital Management
+Graham Capital Management
+Campbell & Company
+Quantitative Investment Management
+ISAM
+Lynx Asset Management
+Brummer & Partners
+Welton Investment Partners
+Dunn Capital Management
+Chesapeake Capital
+Mulvaney Capital Management
+Abraham Trading Company
+Sandbar Asset Management
+Fort LP
+GAM Systematic
+Aspect Diversified
+Eclipse Capital Management
+Weiss Multi-Strategy Advisers
+Ellington Management Group
+Pine River Capital Management
+Saba Capital Management
+Whitebox Advisors
+Napier Park Global Capital
+Palmer Square Capital Management
+Beach Point Capital
+Canyon Partners
+Redwood Capital Management
+Knighthead Capital
+Monarch Alternative Capital
+Avenue Capital Group
+Centerbridge Partners
+GoldenTree Asset Management
+Fir Tree Partners
+Arena Investors
+Mariner Investment Group
+Axonic Capital
+Hein Park Capital
+Lighthouse Investment Partners
+Sona Asset Management
+Kite Lake Capital
+Melqart Asset Management
+Boussard & Gavaudan
+Tyrus Capital
+Naya Capital Management
+Marble Bar Asset Management
+Pertento Partners
+Glen Point Capital
+Astaris Capital
+Trium Alternatives
+CastleKnight Management
+Balyasny Europe
+Pershing Square Capital
+Greenlight Capital
+Glenview Capital Management
+Starboard Value
+Trian Partners
+ValueAct Capital
+Corvex Management
+Sachem Head Capital
+Senator Investment Group
+Select Equity Group
+Egerton Capital
+TCI Fund Management
+Marathon Trading
+Anatole Investment Management
+Golden Pine Capital
+Keywise Capital
+Greenwoods Asset Management
+Panview Capital
+Zeal Asset Management
+Trivest Advisors
+Athos Capital
+Blue Pool Capital
+Janchor Partners
+Ward Ferry Management
+Karst Peak Capital
+Torq Capital Management
+Nine Masts Capital
+Double Haven Capital
+LIM Advisors
+Value Partners Group
+CloudAlpha Capital
+Tairen Capital
+Springs Capital
+Vantage Point Asset Management
+Asia Research & Capital Management
+High-Flyer Quant
+Ubiquant Investment
+Minghong Investment
+Lingjun Investment
+Yanfu Investments
+Mingshi Investment Management
+Baiont Quant
+Panyao Capital
+Franklin Templeton
+PGIM
+AllianceBernstein
+DWS Group
+Allianz Global Investors
+Columbia Threadneedle
+Federated Hermes
+Artisan Partners
+Dodge & Cox
+American Century Investments
+Loomis Sayles
+Principal Financial Group
+Voya Investment Management
+Fisher Investments
+Russell Investments
+Fiera Capital
+CI Financial
+Nikko Asset Management
+Nomura Asset Management
+Eastspring Investments
+Fullerton Fund Management
+Lion Global Investors
+China Asset Management
+E Fund Management
+Harvest Fund Management
+Bosera Asset Management
+Mirae Asset Global Investments
+Goldman Sachs
+Morgan Stanley
+JPMorgan Chase
+Bank of America
+Citi
+Barclays
+HSBC
+Deutsche Bank
+UBS
+BNP Paribas
+Societe Generale
+Natixis
+Credit Agricole CIB
+Santander
+BBVA
+ING
+Rabobank
+ABN AMRO
+Nomura
+Mizuho
+MUFG
+SMBC Nikko
+Daiwa Securities
+RBC Capital Markets
+BMO Capital Markets
+TD Securities
+Scotiabank
+CIBC
+Macquarie Group
+Standard Chartered
+Jefferies
+Lazard
+Wells Fargo
+BNY
+Northern Trust
+SEB
+Danske Bank
+DNB
+Commerzbank
+Intesa Sanpaolo
+Mediobanca
+Julius Baer
+Pictet
+Lombard Odier
+Vontobel
+DBS Bank
+OCBC
+UOB
+Maybank
+CIMB
+CICC
+CITIC Securities
+Huatai Securities
+Guotai Junan
+Itau BBA
+BTG Pactual
+XP Inc.
+NatWest Group
+Lloyds Banking Group
+Cantor Fitzgerald
+BGC Group
+TP ICAP
+Oppenheimer & Co.
+Piper Sandler
+Raymond James
+Stifel Financial
+Guggenheim Partners
+William Blair
+Robert W. Baird
+Houlihan Lokey
+Moelis & Company
+PJT Partners
+Perella Weinberg Partners
+Rothschild & Co
+Evercore
+Truist Securities
+PNC Financial Services
+U.S. Bancorp
+Citizens Financial Group
+Fifth Third Bank
+KeyBank
+M&T Bank
+Regions Financial
+Handelsbanken
+Banco Sabadell
+AIB
+Bank of Ireland
+Bank of China
+ICBC
+China Construction Bank
+Mirae Asset Securities
+Monex Group
+Emirates NBD
+First Abu Dhabi Bank
+Qatar National Bank
+CME Group
+Intercontinental Exchange
+Nasdaq
+NYSE
+Cboe Global Markets
+London Stock Exchange Group
+Hong Kong Exchanges and Clearing
+Singapore Exchange
+MIAX
+IEX
+MEMX
+Tradeweb
+MarketAxess
+Clear Street
+Hidden Road
+Marex
+StoneX Group
+Interactive Brokers
+Virtu ITG
+Quantitative Brokers
+Instinet
+Liquidnet
+Broadridge
+Murex
+Numerix
+ION Group
+Bloomberg
+MSCI
+S&P Global
+Moody's
+FactSet
+Databento
+Options Clearing Corporation
+LCH
+Eurex
+OneChronos
+Aquis Exchange
+Turquoise
+KX
+TS Imagine
+Trading Technologies
+Exegy
+OneTick
+dxFeed
+Adaptive Financial Consulting
+Sigma Broking
+ED&F Man Capital
+R.J. O'Brien
+ADM Investor Services
+Robinhood
+IG Group
+CMC Markets
+Plus500
+Saxo Bank
+Alpaca
+QuantConnect
+Kalshi
+Polymarket
+Jump Crypto
+Wintermute
+GSR Markets
+Amber Group
+Auros
+Keyrock
+B2C2
+Cumberland
+Galaxy Digital
+Selini Capital
+Coinbase
+Kraken
+Gemini
+OKX
+Bybit
+Circle
+Ripple
+Anchorage Digital
+Fireblocks
+Chainalysis
+Paxos
+BitGo
+Copper.co
+FalconX
+Talos
+Binance
+Crypto.com
+KuCoin
+Gate.io
+Bitget
+MEXC
+Bitfinex
+Bitstamp
+Flowdesk
+DWF Labs
+Portofino Technologies
+QCP Capital
+Arbelos Markets
+Efficient Frontier
+Altonomy
+Nonco
+Hex Trust
+Matrixport
+Blockchain.com
+Zodia Markets
+Bitwise Asset Management
+Grayscale Investments
+Pantera Capital
+Polychain Capital
+Multicoin Capital
+Dragonfly
+Hashed
+Amber Premium
+Uniswap Labs
+Chainlink Labs
+Consensys
+Ruitian Capital
+Wizard Quant
+Kuande Investment
+Black Wing Asset Management
+Jiaqi Investment
+Chengqi Capital
+Yinnuo Investment
+Shanghai Pinjiu Investment
+Abax Global Capital
+Tianyan Capital
+China Galaxy Securities
+Haitong International
+CMB International
+ICBC International
+China Securities (CSC)
+GF Securities
+Guosen Securities
+Everbright Securities
+Orient Securities
+Shenwan Hongyuan
+Founder Securities
+Zhongtai Securities
+Graticule Asset Management
+Dorman Trading
+Breakwater Trading
+Gunvor
+Trafigura
+Vitol
+Mercuria
+Glencore
+Hartree Partners
+Castleton Commodities
+Koch Supply & Trading
+Louis Dreyfus Company
+Cargill Trading
+BP Trading
+Shell Trading
+TotalEnergies Trading
+Engelhart Commodities
+Freepoint Commodities
+AXQ Capital
+Caladan
+Maverick Derivatives
+MerQube
+Metabit Technology
+Readystate
+SESCO
+Tanius Technology
+Eqvilent
+Quantbox Research
+Y-Intercept
+Ansatz Capital
+Deeter Analytics
+Ramiel Capital
+Scientech Research
+Javelin Global Commodities
+Tios Capital
+Tricon Energy
+Solactive
