@@ -1,0 +1,9 @@
+company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline
+First Hawaiian Bank,Associate Equity Trader & Analyst,"Honolulu, HI",US,full-time,628,https://ibfhqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FHBCareers/job/628,Handshake,2026-12-10,
+Morgan Stanley,"Associate, Strats","New York, New York, United States of America",US,full-time,JR044854,https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Associate--Strats_JR044854,workday,2026-12-07,
+Shelter Products Inc,Trader,"Portland, OR (Remote)",US,full-time,4500919403,,LinkedIn,2026-12-14,
+Cargill,Grains & Oilseeds Commercial Intern,Singapore,SG,internship,336887,https://careers.cargill.com/en/job/singapore/grains-and-oilseeds-commercial-intern/23251/102628720464,web,2026-12-02,
+ExxonMobil,2027 Campus Hire - Trader Development Program,Singapore,SG,full-time,1400140300,https://jobs.exxonmobil.com/ExxonMobil/job/Singapore-2027-Campus-Hire-Trader-Development-Program-98633/1400140300/,web,2026-12-07,2026-12-31
+中金公司,项目实习生-量化研究(J19411),北京,CN,internship,J19411,,web,2026-12-10,2027-02-08
+路易达孚(中国)贸易有限责任公司,Trading Assistant ID216131,上海,CN,full-time,JR0099037,https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000145451495-trading-assistant,LinkedIn,2026-08-25,
+黑翼资产,策略研究员实习生（股票）,北京、上海、成都,CN,internship,,,web,,
