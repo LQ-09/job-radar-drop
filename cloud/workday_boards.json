@@ -1,0 +1,181 @@
+{
+ "_note": "Workday 直连：POST https://{tenant}.{wd}.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs  body {\"limit\":20,\"offset\":0,\"searchText\":\"\"}。限流很严，每个请求间隔几秒。站点来自 Simplify 投递链接（2026-11-19）",
+ "boards": [
+  {
+   "firm": "Jain Global",
+   "tenant": "jainglobal",
+   "wd": "wd5",
+   "site": "ExternalSite",
+   "tested": false,
+   "in_radar": true
+  },
+  {
+   "firm": "Glencore",
+   "tenant": "glencorecorp",
+   "wd": "wd3",
+   "site": "External",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "MUFG",
+   "tenant": "mufgub",
+   "wd": "wd3",
+   "site": "MUFG-EarlyCareers",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "Bank of America",
+   "tenant": "ghr",
+   "wd": "wd1",
+   "site": "Lateral-US",
+   "tested": false,
+   "in_radar": true
+  },
+  {
+   "firm": "Wells Fargo",
+   "tenant": "wf",
+   "wd": "wd1",
+   "site": "WellsFargoJobs",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "Invesco",
+   "tenant": "invesco",
+   "wd": "wd1",
+   "site": "IVZ",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "Morgan Stanley",
+   "tenant": "ms",
+   "wd": "wd5",
+   "site": "External",
+   "tested": false,
+   "in_radar": true
+  },
+  {
+   "firm": "Gunvor / Centalion",
+   "tenant": "gunvor",
+   "wd": "wd3",
+   "site": "Gunvor_Careers",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "Barclays",
+   "tenant": "barclays",
+   "wd": "wd3",
+   "site": "External_Career_Site_Barclays",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "American Century Investments",
+   "tenant": "americancentury",
+   "wd": "wd5",
+   "site": "AmericanCenturyInvestments",
+   "tested": false,
+   "in_radar": true
+  },
+  {
+   "firm": "MUFG",
+   "tenant": "mufgub",
+   "wd": "wd3",
+   "site": "MUFG-Careers",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "OCBC",
+   "tenant": "ocbc",
+   "wd": "wd102",
+   "site": "External",
+   "tested": true,
+   "in_radar": false
+  },
+  {
+   "firm": "Huatai International",
+   "tenant": "htsc",
+   "wd": "wd102",
+   "site": "Huatai_Careers",
+   "tested": true,
+   "in_radar": false
+  },
+  {
+   "firm": "ConocoPhillips",
+   "tenant": "conocophillips",
+   "wd": "wd1",
+   "site": "External",
+   "tested": true,
+   "in_radar": false
+  },
+  {
+   "firm": "Jain Global",
+   "tenant": "jainglobal",
+   "wd": "wd5",
+   "site": "LinkedInCareerSite",
+   "tested": true,
+   "in_radar": true
+  },
+  {
+   "firm": "Dodge & Cox",
+   "tenant": "dodgeandcox",
+   "wd": "wd5",
+   "site": "Dodgecox",
+   "tested": true,
+   "in_radar": true
+  },
+  {
+   "firm": "RBC Capital Markets",
+   "tenant": "rbc",
+   "wd": "wd3",
+   "site": "RBCGLOBAL1",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "Jain Global",
+   "tenant": "jainglobal",
+   "wd": "wd5",
+   "site": "externalsite",
+   "tested": false,
+   "in_radar": true
+  },
+  {
+   "firm": "Neuberger Berman",
+   "tenant": "nb",
+   "wd": "wd1",
+   "site": "NBCareers",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "Dimensional Fund Advisors",
+   "tenant": "dimensional",
+   "wd": "wd5",
+   "site": "DFA_Careers",
+   "tested": false,
+   "in_radar": true
+  },
+  {
+   "firm": "Aviva Investors",
+   "tenant": "aviva",
+   "wd": "wd1",
+   "site": "Aviva_Investors_External",
+   "tested": false,
+   "in_radar": false
+  },
+  {
+   "firm": "Fidelity Investments",
+   "tenant": "fmr",
+   "wd": "wd1",
+   "site": "targeted",
+   "tested": false,
+   "in_radar": false
+  }
+ ]
+}

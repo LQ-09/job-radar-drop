@@ -1,0 +1,132 @@
+# Ling 找工作流程 · 完整操作手册 (WORKFLOW.md)
+
+> 目的：任何 agent（Codex、另一个 Claude 等）只读这个仓库就能复刻全部日常产出。
+> **维护规则：流程、脚本、过滤规则、时间、来源有任何改动，必须在同一天更新本文件和仓库里的脚本副本。**
+> 最后更新：2026-12-14
+
+---
+
+## 0. 一句话概览
+
+每天美东 ~0:15 Windows 机器扫描（quant-radar 641 家公司 ATS、LinkedIn 48h、Handshake、香港招聘网站），结果 git push 到本仓库；美东 1:00 云端跑 `fetch_jobs.py`（Simplify/NUFT/vansh 等公开列表 + ATS 直连 + 网页搜索），拉取本仓库的 Windows 结果合并，去掉 Ling 已投过的（Simplify 导出），按规则过滤，生成当日中文清单 + 扫描日志，并给 `qiling3456@gmail.com` 发一封机器可读的邮件。**只找岗位，不投递。**
+
+## 1. 目标与身份（过滤依据）
+
+- 2027 年夏或 12 月毕业。要 **2027 实习（含 off-cycle）** 和 **2027/28 全职 new grad / entry / junior / campus**。
+- 岗位族：quant research、quant trading、trader / trading、commodity trading、卖方 quant strats（structuring、derivatives、global markets 项目可）。
+- 地区：US、UK、Singapore、Hong Kong、中国内地（邮件 region 字段还允许 EU）。
+- 签证：US 需 sponsorship（有 CPT/STEM OPT），UK/SG 需工签。**不因 sponsorship 字样筛掉岗位**；只有明确要求美国公民的标 skip。
+
+## 2. 过滤规则（全部必须执行，被过滤的要进日志）
+
+| 规则 | 来源/日期 | 实现 |
+|---|---|---|
+| 排除所有 risk 岗（risk analyst / risk management / quant risk / credit risk） | Ling 2026-10-21 | `fetch_jobs.py role_ok/HARD_EXCLUDE`、`merge_external.py RISK` |
+| 排除只招 PhD 的岗位（标题含 PhD/Postdoc/博士 且没有 Master/Bachelor/MS） | 2026-10-26 | `phd_only()`；正文才写 PhD only 的靠正文核对（第 5 步） |
+| 排除所有 **Summer 2028** 项目，不列不发，日志记 "2028暑期项目(Ling不要)" | 2026-12-01 | `S2028` 正则（fetch_jobs + merge_external keep()） |
+| 排除 Ling 已投过的（Simplify 导出 `simplify_applied.csv`，公司+岗位名或链接匹配），日志记"已在 Simplify 投过" | 2026-10-25 | `load_applied()/applied_match()` |
+| 资深岗：senior / VP / director / manager / principal / lead / head（实习除外） | 初始 | `HARD_EXCLUDE` |
+| 非目标：软件/工程/开发/运营/合规/审计/会计/税/HR/IT/基础设施/数据分析/估值/保险等 | 初始 | `HARD_EXCLUDE`, `NON_TARGET` |
+| LinkedIn/Handshake 额外：去掉 Reposted（只要 48h 内真首发）、猎头/中介（`agencies.txt`）、要求 2 年以上经验、已关闭不收申请、Simplify 已投 | 2026-11-07 / 12-12 | Windows 端脚本 |
+| 不提醒 Ling 重新导出 Simplify CSV；静默用现有快照（10/24 起） | 2026-11-02 | 流程约定 |
+| 跨来源去重：同公司同岗位只列一次；不重复前几天发过的 | — | `row_key`、jobs.csv `first_seen` |
+
+## 3. 机器与职责
+
+### 3.1 Windows（Ling-Desktop）— 需要登录态 / 中国或亚洲网站的扫描
+- 目录：`C:\Users\Administrator\claude-transition\quant-radar`（quant-radar 基于 github mrzero0000boiii/quant-radar，无 license，仅个人用）。
+- 计划任务（隐藏窗口运行，有运行锁，超时 3h，开唤醒）：美东 ~0:15 执行 `run_daily.bat`，依次：
+  1. quant-radar：641 家公司的 Greenhouse/Lever/Ashby/Workday 等 ATS 扫描 → `daily/new_<date>.md`（分节 `## US/UK/SG/HK/CN/Boards`，行格式 `- company | title | location | url`）。
+  2. `boards_hk.py`：JobsDB HK、JobStreet SG、eFinancialCareers HK/SG/UK/US（公开 JSON API，每板 8 请求、间隔 2s），去重库 `data/boards_jobs.json`，过滤日志 `daily/boards_filtered.log`，写入 new_<date>.md 的 "Boards: JobsDB / JobStreet / eFC" 节。
+  3. LinkedIn 48h：专用已登录 Chrome（CDP 端口 9223），只读、慢速。`scan.py`（搜索页卡片）→ `enrich.py`（仅对初筛通过的打开详情页，查经验年限/是否关闭）→ `report.py`（清洗、去重 vs Simplify、写 `linkedin_<date>.md`）。参考副本见 `cloud/linkedin-legacy/`，原始任务说明见 `cloud/job-search/linkedin/CODEX_LINKEDIN_TASK.md`。遇到验证码/"异常活动"立刻停止并写明。
+  4. Handshake（Ling 的 GT 账号，已登录、只读），同样过滤，写 new_<date>.md 的 "Handshake" 节。
+  5. `quant-radar/drop/push_daily.ps1`：把最近 7 天的 `new_*.md`、`linkedin_*.md` 和 `LAST_RUN.txt` git push 到本仓库 `main`。
+- Windows 不能扫到的：Millennium / Citadel / Two Sigma / DE Shaw / Balyasny（由云端网页搜索补）；内地 Moka/飞书招聘页加密，未破解，内地量化只给链接。
+- Windows 端脚本完整副本：目标放在本仓库 `windows/`（待 Windows 会话导出；见第 9 节 TODO）。
+
+### 3.2 云端每日任务（Claude 计划任务"每日岗位搜集"，`CRON_TZ=America/New_York 0 1 * * *`）
+工作目录是 Claude 项目共享文件夹 `/mnt/project-files/`，本仓库 `cloud/` 就是它的镜像：
+
+```
+/mnt/project-files/                 == cloud/
+  ats_boards.json, ats_boards_v2.json   # Greenhouse/Lever/Ashby 直连公司表
+  workday_boards.json                   # Workday cxs 直连表（限流，3s/请求，429 重试）
+  agencies.txt                          # 猎头/中介黑名单
+  linkedin_<date>.md, new_<date>.md     # 从本仓库拷来的 Windows 结果
+  job-search/
+    scripts/fetch_jobs.py               # 主脚本
+    scripts/merge_external.py           # 合并 Windows 结果
+    jobs.csv                            # 岗位库（缓存，含 first_seen/status）
+    simplify_applied.csv                # Ling 的 Simplify 投递导出（去重真源）
+    companies.json, .rotation.json      # 网页搜索轮换名单 + 进度
+    .radar_firms.json                   # quant-radar 已覆盖公司（轮换时跳过）
+    manual_watch.md                     # 每天必须网页搜索的公司
+    filtered_log.csv                    # 过滤日志（不入库，运行生成）
+    daily/今日新增_<date>.md, 今日新增_<date>_合并.md, email_<date>.txt
+```
+在别的环境复刻：`sudo ln -s $PWD/cloud /mnt/project-files`（脚本里有硬编码的 `/mnt/project-files` 路径），Python 3.11+，只用标准库。
+
+## 4. 每日步骤（云端，按顺序）
+
+0. 记录开始时间 `date -u +%FT%TZ`。
+1. **拉 Windows 结果**：`git clone/pull https://github.com/LQ-09/job-radar-drop.git /tmp/radar_drop/repo`，把当天 `new_<date>.md`、`linkedin_<date>.md` 拷到 `/mnt/project-files/`（缺才拷）。两处都没有 → 报告 "今天 Windows 文件没到" 并附 `LAST_RUN.txt` 内容，文件到了之后补发（catch-up 行进下一天邮件，不重复）。
+2. `python3 job-search/scripts/fetch_jobs.py scan`（10–20 分钟，后台跑，等结束）。来源：SimplifyJobs Summer2027-Internships 与 New-Grad-Positions 的 listings.json、NUFT 2027QuantInternships、vanshb03 实习/new grad、speedyapply、quant-radar 公开 jobs.json、ATS 直连、Workday 直连。**scan 结束时会覆盖 jobs.csv，所以 scan 运行期间不能 `add`**（可先做网页搜索、记下结果）。
+3. **网页搜索**（不能跳过）：
+   - `fetch_jobs.py next-batch --n 80` 取今天轮到的 80 家公司，搜 2027 intern / off-cycle / graduate / new grad（QR、QT、trader、commodity、strats）。
+   - `manual_watch.md` 里的公司每天全搜一遍；另外搜新加坡、香港、内地量化校招。
+   - 找到的用 `fetch_jobs.py add --company X --title Y --location Z --url U [--region R] [--type intern|fulltime] [--posted D]` 加入。PhD only 的不加。
+   - 然后再跑一次 `scan` 和 `report`，确保对新加入的再做 Simplify 去重。
+4. **正文核对**：对今天要列出的每个岗位打开官方链接，查学历/资格。不符合（PhD only、只招本科 rising junior 等）→ `fetch_jobs.py status <链接或id前缀> skip --note "原因(正文核对)"`。打不开的写"正文未核对"。
+5. `fetch_jobs.py report` → `daily/今日新增_<date>.md`（按地区的完整清单 + 末尾「扫描日志」）。
+6. `python3 job-search/scripts/merge_external.py --date <date>` → `daily/今日新增_<date>_合并.md`（LinkedIn 48h、radar、Boards、Handshake 节；与 scan 结果同公司同岗位只列一次；每条去重 vs Simplify，丢弃都有原因）。
+7. **邮件**（见第 5 节）。
+8. 在 Claude 项目聊天发中文摘要：新增数量、全部新增岗位（按地区、带链接）、排除了多少已投、哪些正文已核对、Workday 429 读不全的站点、记录结束时间与耗时（看不到 token 就写"本会话看不到 token 用量，未估算"）。
+9. 跑 `cloud/sync_from_project.sh` 并 push，保持本仓库副本最新（见第 8 节）。
+
+周末照常运行。
+
+## 5. 每日报告和邮件格式
+
+**中文清单**（`今日新增_<date>.md`）：全部当天新增岗位，按 美国/英国/新加坡/香港/内地 分组，每行公司、岗位、地点、链接；不是精选；带「昨日补列」；末尾「扫描日志」：抓取总数、列出数、每个被过滤岗位及原因（大类只给数量）。"下架" 只代表来源列表这次没有，未核实。
+
+**邮件**（Ling 2026-11-22，给机器人 grokbot 读）：
+- 收件人 `qiling3456@gmail.com`；标题 `[Daily Jobs] YYYY-MM-DD`。
+- 正文只有纯文本 CSV，表头：
+  `company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline`
+  - region ∈ HK/US/UK/EU/SG/CN；type ∈ internship/full-time。
+  - official_apply_url 只能是雇主官网或官方 ATS（Workday/Greenhouse/Lever/Ashby…），否则留空；不放 LinkedIn/第三方。
+- 只列当天新增，不重复；无附件、无说明。没有新岗位就正文写 `No new jobs`。
+- 同时存 `daily/email_<date>.txt`（补发用 `email_<date>_catchup.txt`）。发送工具：Gmail 连接器（Claude 中由项目协调会话发送）。
+
+## 6. 失败处理
+
+| 现象 | 处理 |
+|---|---|
+| 当天 Windows 文件没到 | 看 `LAST_RUN.txt`；报告里明说；到了补发。常见原因：电脑离线、有人关掉控制台窗口（现已隐藏运行）、Windows 会话失效。 |
+| scan 期间 add 丢失 | 只在 scan 结束后 add（11/23 丢过 17 条）。 |
+| Workday 429 | 脚本自动慢速重试；读不全的站点在摘要说明。 |
+| LinkedIn 验证码/异常 | 立即停止该源，写明，不重试。 |
+| 云端访问不了公司官网 | 用网页搜索找同岗位页面；仍不行写"正文未核对"。 |
+| 发现任何故障 | 主动排查并修复，不等 Ling 问（Ling 2026-11-20）。 |
+
+## 7. 不做的事（Ling 的规则）
+
+- 不投递（2026-10-21 起），不建议自动投递，除非 Ling 主动要求。
+- 不做 LinkedIn networking（2026-10-23 取消）。
+- 不发 CSV 给 Ling 看；不提醒更新 Simplify 导出。
+- 不向 Ling 要审批；需要权限前先用中文说明用途。LinkedIn/Handshake 只读、慢速，绝不索要密码。
+
+## 8. 同步规则（必须遵守）
+
+任何流程变化（脚本、过滤规则、来源、时间、邮件格式、机器分工）：
+1. 改动当天更新本 `WORKFLOW.md`（顶部"最后更新"日期 + 相关章节）。
+2. 云端改动后运行 `cloud/sync_from_project.sh`，commit 并 push；Windows 改动后把脚本复制到 `windows/` 并 push。
+3. 数据文件（jobs.csv、simplify_applied.csv、companies.json）随每日运行同步，保证复刻时有最新去重基准。
+
+## 9. 简历（相关但不在每日流程里）
+
+- 上传用文件：Mac `~/Desktop/Intern/2027/{全职,实习}/{QR,QT}/LingQi_Resume.pdf` / `LingQi_Resume_CN.pdf`；2028 版在 `~/Desktop/Intern/2028/{QR,QT}/{全职,实习}/{US,UK,APAC,CN}`。上传名一律 `LingQi_Resume.pdf`，一页。全职版投 new grad，实习版投实习/off-cycle。按地区选联系方式版本（US / UK / APAC=HK+SG / CN）。简历不在本仓库。
+
+## 10. TODO
+
+- [ ] Windows 端脚本（run_daily.bat、push_daily.ps1、quant-radar 修改、boards_hk.py、LinkedIn/Handshake 扫描脚本、计划任务 XML）复制到 `windows/` 并写 `windows/README.md`（不含任何密码/cookie）。
