@@ -1,4 +1,6 @@
 id,region,company,title,type,locations,url,source,date_posted,first_seen,active,flags,status,applied_date,notes
+s-93fbf63b,US,Bank of Montreal,MFE Summer Associate Intern - Global Markets,intern,NYC,https://bmo.wd3.myworkdayjobs.com/Privileged/job/New-York-NY-USA/MFE-Summer-Associate--Global-Markets_R260026728-1,simplify,2026-12-14,2026-12-15,yes,adv-degree,new,,
+s-642a0bd5,US,PEAK6,Trading Intern,intern,"Chicago, IL",https://peak6group.wd1.myworkdayjobs.com/PEAK6/job/Chicago-IL/Trading-Internship-for-Women--Summer-2027_JR105061,simplify,2026-08-11,2026-12-15,yes,,new,,
 w-a3f8eeb750,US,Invesco,Quantitative Analyst,new grad,"New York, New York",https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/New-York-New-York/Quantitative-Analyst_R-15895-1,workday,,2026-12-14,yes,,new,,
 w-fbe740be57,US,Morgan Stanley,"Associate, Strats",new grad,"New York, New York, United States of America",https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Associate--Strats_JR044854,workday,,2026-12-14,yes,,new,,
 w-fded561849,UK,BNP Paribas,2027 Global Markets Graduate Analyst - Trading,full-time,"London, UK",https://bwelcome.hr.bnpparibas/en_US/externalcareers/JobDetail/London-England-United-Kingdom-of-Great-Britain-and-Northern-Ireland-London-2027-Global-Markets-Graduate-Analyst-Trading/107441,web,,2026-12-14,yes,,new,,
@@ -275,7 +277,7 @@ s-93484d90,US,Akuna Capital,Junior Quantitative Researcher,new grad,"Chicago, IL
 s-aaf4fadb,US,Akuna Capital,Junior Quantitative Researcher,new grad,"Chicago, IL",https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065202,simplify,2026-07-15,2026-10-29,no,,applied,,Simplify已投
 s-6ecfeb4e,US,Akuna Capital,Junior Quantitative Researcher,new grad,"Chicago, IL",https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065309,simplify,2026-07-15,2026-10-29,no,,applied,,Simplify已投
 s-b11fffdb,UK,Prima,Quantitative Analyst,new grad,"London, UK",https://jobs.eu.lever.co/prima/e3a6b540-1cff-436b-bdc1-1289284d187d/apply,simplify,2026-10-28,2026-10-28,yes,,new,,
-s-983d9672,UK,Glencore,Industrial Placement Intern - Quantitative Research - Analytics,intern,"London, UK",https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5013289101,simplify,2026-10-23,2026-10-28,yes,,skip,,"仅限在读本科、一年工业实习, 且10/9已截止(正文核对)"
+s-983d9672,UK,Glencore,Industrial Placement Intern - Quantitative Research - Analytics,intern,"London, UK",https://job-boards.eu.greenhouse.io/glencoreuk/jobs/5013289101,simplify,2026-10-23,2026-10-28,no,,skip,,"仅限在读本科、一年工业实习, 且10/9已截止(正文核对)"
 s-0af222fe,US,Old Mission,Floor Trader New Grad,new grad,"Chicago, IL",https://jobs.ashbyhq.com/old-mission-capital/f41d3ded-526b-49e2-9cad-21223b048161/application?embed=true,simplify,2026-09-16,2026-10-28,yes,,new,,
 s-5c47dfa0,US,NXP Semiconductors,Data Science / Structured Problem Solving Intern - Summer 2027,intern,"Austin, TX",https://nxp.wd3.myworkdayjobs.com/en-US/careers/job/Austin-Ed-Bluestein-Office/Data-Science---Structured-Problem-Solving-Intern---Summer-2027_R-10065037,simplify,2026-09-07,2026-10-28,no,,new,,
 s-b4842701,UK,Old Mission,Quantitative Trader New Grad,new grad,"London, UK",https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d/application?embed=true,simplify,2026-07-13,2026-10-28,yes,,new,,
@@ -608,10 +610,10 @@ s-443c0a68,US,Goldman Sachs,Quantitative Strategist Associate Intern - The Core 
 s-439c65c1,US,Goldman Sachs,Quantitative Strategist Intern - Multiple Teams,intern,NYC,https://higher.gs.com/roles/171563?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
 s-1560332f,US,Goldman Sachs,Summer Analyst Intern - FICC and Equities - Sales and Trading,intern,"West Palm Beach, FL",https://higher.gs.com/roles/181628?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
 s-3197c0fa,US,Goldman Sachs,Associate Intern - The Core Quantitative Strats,intern,"Dallas, TX",https://higher.gs.com/roles/171546?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
-s-f3cb1e27,UK,Goldman Sachs,Quantitative Strategist Intern - Asset and Wealth Management - Quantitative Strats,intern,"London, UK",https://higher.gs.com/roles/175421?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
+s-f3cb1e27,UK,Goldman Sachs,Quantitative Strategist Intern - Asset and Wealth Management - Quantitative Strats,intern,"London, UK",https://higher.gs.com/roles/175421?type=students,simplify,2026-08-15,2026-10-21,no,,new,,
 s-f3fffaac,US,Goldman Sachs,Quantitative Strategist Intern - Americas - The Core Quantitative Strats,intern,"Salt Lake City, UT",https://higher.gs.com/roles/171551?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
 s-f6b73d49,US,Goldman Sachs,Quantitative Strats Analyst Intern - Americas - Investment Banking,intern,"Dallas, TX",https://higher.gs.com/roles/171548?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
-s-60f69f38,UK,Goldman Sachs,Summer Analyst Intern - The Core Quantitative Strats,intern,"London, UK",https://higher.gs.com/roles/175426?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
+s-60f69f38,UK,Goldman Sachs,Summer Analyst Intern - The Core Quantitative Strats,intern,"London, UK",https://higher.gs.com/roles/175426?type=students,simplify,2026-08-15,2026-10-21,no,,new,,
 s-9d3e4916,US,Goldman Sachs,Quantitative Strategist Intern - Americas,intern,"Dallas, TX",https://higher.gs.com/roles/171532?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
 s-a815c1a3,US,Goldman Sachs,Quantitative Strategist Intern - Americas - The Core Quantitative Strats,intern,"Dallas, TX",https://higher.gs.com/roles/171534?type=students,simplify,2026-08-15,2026-10-21,yes,,new,,
 s-814b873c,UK,Goldman Sachs,Quantitative Strategist Intern - Investment Banking,intern,"London, UK",https://higher.gs.com/roles/175428?type=students,simplify,2026-08-15,2026-10-21,no,,new,,
@@ -681,13 +683,13 @@ s-1728da0d,UK,Five Rings Capital,Quantitative Trader - Quantitative Trader,new g
 s-f5ed05a7,UK,Jump Trading,Campus Quantitative Researcher M1/M2 Intern,intern,"London, UK",https://boards.greenhouse.io/embed/job_app?token=8059384,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify已投
 s-c8d12bba,UK,DRW,Quantitative Trading Analyst Intern,intern,"London, UK",https://job-boards.greenhouse.io/drweng/jobs/7957243,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify 10/14
 s-136acc19,UK,DRW,Quantitative Research Intern,intern,"London, UK",https://job-boards.greenhouse.io/drweng/jobs/7957756,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify 10/14
-s-6ebea6a5,UK,Jump Trading,Campus Quantitative Researcher Intern,intern,"London, UK",https://boards.greenhouse.io/embed/job_app?token=8010307,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify已投
+s-6ebea6a5,UK,Jump Trading,Campus Quantitative Researcher Intern,intern,"London, UK",https://boards.greenhouse.io/embed/job_app?token=8010307,simplify,2026-07-13,2026-10-21,no,,applied,,Simplify已投
 s-1de8fe40,UK,Jump Trading,Campus Quantitative Trader Intern,intern,"London, UK",https://boards.greenhouse.io/embed/job_app?token=8050772,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify已投
 s-aeb731f5,UK,Citadel Securities,Quantitative Trading Intern,intern,"London, UK; Paris, France",https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-europe/,simplify,2026-07-13,2026-10-21,no,,applied,,Simplify: Citadel/CitSec trading apps
 s-d6690f5c,US,Akuna Capital University,Quantitative Research Intern,intern,"Chicago, IL",https://www.akunacapital.com/careers/job/8036614/?gh_jid=8036614,simplify,2026-07-13,2026-10-21,yes,,rejected,,Simplify match
 s-e7fc3ab1,US,DRW,Quantitative Research Intern,intern,"Chicago, IL; NYC",https://job-boards.greenhouse.io/drweng/jobs/7818540,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify 10/14
 s-82a9dd04,US,DRW,Quantitative Trading Analyst Intern,intern,"Chicago, IL",https://job-boards.greenhouse.io/drweng/jobs/7668776,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify 10/14
-s-b2e656b6,UK,Jump Trading,Quantitative Researcher,new grad,"London, UK",https://boards.greenhouse.io/embed/job_app?token=8050796,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify已投
+s-b2e656b6,UK,Jump Trading,Quantitative Researcher,new grad,"London, UK",https://boards.greenhouse.io/embed/job_app?token=8050796,simplify,2026-07-13,2026-10-21,no,,applied,,Simplify已投
 s-6cc2611a,UK,Jump Trading,Campus Quantitative Trader,new grad,"London, UK",https://boards.greenhouse.io/embed/job_app?token=8050801,simplify,2026-07-13,2026-10-21,yes,,applied,,Simplify已投
 s-0ddd865a,US,Akuna Capital University,Junior Quantitative Researcher,new grad,"Chicago, IL",https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541,simplify,2026-07-13,2026-10-21,yes,,interview,,Simplify match
 s-73cbd0da,US,Akuna Capital University,Junior Trader,new grad,"Chicago, IL",https://www.akunacapital.com/careers/job/7773141/?gh_jid=7773141,simplify,2026-07-13,2026-10-21,yes,,rejected,,Simplify match
