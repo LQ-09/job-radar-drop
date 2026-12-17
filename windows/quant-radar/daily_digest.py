@@ -6,6 +6,7 @@ Run after `python -m radar.main`.
 from __future__ import annotations
 
 import json
+import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -102,7 +103,16 @@ def main() -> None:
             if r["url"] in seen_urls or (r["company"].lower(), r["title"].lower()) in seen_ft:
                 continue
             lrows.append(r)
-    lines.append(f"## LinkedIn 48h ({len(lrows)})" + ("" if lpath.exists() else " — scan not run today"))
+    lnote = ""
+    if not lpath.exists():
+        lnote = " — scan not run today"
+        llog = Path(os.environ.get("LOCALAPPDATA", "")) / "linkedin-scan" / "log.txt"
+        tail = llog.read_text(encoding="utf-8", errors="replace").strip().splitlines()[-1:] if llog.exists() else []
+        if tail and "check/" in tail[0]:
+            lnote = " — BLOCKED: LinkedIn checkpoint (log in / verify in the scan Chrome window)"
+        elif tail and tail[0].startswith("ABORT"):
+            lnote = f" — {tail[0][:160]}"
+    lines.append(f"## LinkedIn 48h ({len(lrows)})" + lnote)
     for r in sorted(lrows, key=lambda x: (x["region"], x["company"], x["title"])):
         lines.append(f"- [{r['region']}] {r['company']} | {r['title']} | {r['location']} | {r['url']}")
     if not lrows:
