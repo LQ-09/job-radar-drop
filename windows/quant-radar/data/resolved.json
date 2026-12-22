@@ -3558,7 +3558,7 @@
   "tried": 2
  },
  "Northland Securities": {
-  "checked_at": "2026-11-21T12:30:02.800261+00:00",
+  "checked_at": "2026-12-22T05:05:03.263073+00:00",
   "method": "hint",
   "sources": [
    "workday:firstnational/northlandcareers/wd12"
