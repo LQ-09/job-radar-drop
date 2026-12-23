@@ -538,7 +538,7 @@
   "tried": 1
  },
  "BP Trading": {
-  "checked_at": "2026-11-22T12:30:18.432273+00:00",
+  "checked_at": "2026-12-23T05:05:11.953011+00:00",
   "method": "hint",
   "sources": [
    "workday:bpinternational/bpCareers/wd3"
@@ -1405,7 +1405,7 @@
   "tried": 22
  },
  "D. E. Shaw & Co.": {
-  "checked_at": "2026-11-22T12:30:07.232166+00:00",
+  "checked_at": "2026-12-23T05:05:04.122238+00:00",
   "method": "hint",
   "sources": [
    "html:https://www.deshaw.com/careers"
@@ -2230,7 +2230,7 @@
   "tried": 1
  },
  "Gunvor": {
-  "checked_at": "2026-11-22T12:30:04.390473+00:00",
+  "checked_at": "2026-12-23T05:05:03.922256+00:00",
   "method": "hint",
   "sources": [
    "workday:gunvor/Gunvor_Careers/wd3"
@@ -2253,7 +2253,7 @@
   "tried": 16
  },
  "HSBC": {
-  "checked_at": "2026-11-22T12:33:20.186847+00:00",
+  "checked_at": "2026-12-23T05:06:03.514218+00:00",
   "method": "hint",
   "sources": [
    "eightfold:hsbc.eightfold.ai/hsbc.com"
@@ -2262,7 +2262,7 @@
   "tried": 1
  },
  "Haitong International": {
-  "checked_at": "2026-11-22T12:30:03.740190+00:00",
+  "checked_at": "2026-12-23T05:05:03.371091+00:00",
   "method": "hint",
   "sources": [
    "workday:htisec/hti_careers/wd3"
@@ -2338,7 +2338,7 @@
   "tried": 22
  },
  "Hex Trust": {
-  "checked_at": "2026-11-22T12:30:04.149601+00:00",
+  "checked_at": "2026-12-23T05:05:03.467262+00:00",
   "method": "hint",
   "sources": [
    "workable:hextrust"
@@ -2544,7 +2544,7 @@
   "tried": 22
  },
  "JPMorgan Chase": {
-  "checked_at": "2026-11-22T12:30:32.473035+00:00",
+  "checked_at": "2026-12-23T05:05:36.126761+00:00",
   "method": "hint",
   "sources": [
    "oracle:jpmc.fa.oraclecloud.com/CX_1001"
@@ -2956,7 +2956,7 @@
   "tried": 22
  },
  "Louis Dreyfus Company": {
-  "checked_at": "2026-11-22T12:30:07.967472+00:00",
+  "checked_at": "2026-12-23T05:05:04.850186+00:00",
   "method": "hint",
   "sources": [
    "smartrecruiters:louisdreyfuscompany"
@@ -3245,7 +3245,7 @@
   "tried": 22
  },
  "Millennium Management": {
-  "checked_at": "2026-11-22T12:30:24.341597+00:00",
+  "checked_at": "2026-12-23T05:05:19.871720+00:00",
   "method": "hint",
   "sources": [
    "eightfold:mlp.com"
@@ -4155,7 +4155,7 @@
   "tried": 22
  },
  "Qube Research & Technologies": {
-  "checked_at": "2026-11-22T12:30:03.495681+00:00",
+  "checked_at": "2026-12-23T05:05:03.401605+00:00",
   "method": "hint",
   "sources": [
    "greenhouse:quberesearchandtechnologies"
@@ -4600,7 +4600,7 @@
   "tried": 22
  },
  "Sixth Street": {
-  "checked_at": "2026-11-22T12:30:05.142427+00:00",
+  "checked_at": "2026-12-23T05:05:06.353605+00:00",
   "method": "hint",
   "sources": [
    "workday:sixthstreet/sixthstreetcareers/wd1"
@@ -5148,7 +5148,7 @@
   "tried": 22
  },
  "Trafigura": {
-  "checked_at": "2026-11-22T12:30:06.897586+00:00",
+  "checked_at": "2026-12-23T05:05:07.330676+00:00",
   "method": "hint",
   "sources": [
    "workday:trafigura/TrafiguraCareerSite/wd3"
@@ -5400,7 +5400,7 @@
   "tried": 1
  },
  "Vitol": {
-  "checked_at": "2026-11-22T12:30:03.315687+00:00",
+  "checked_at": "2026-12-23T05:05:03.298501+00:00",
   "method": "hint",
   "sources": [
    "smartrecruiters:Vitol"
@@ -5611,7 +5611,7 @@
   "tried": 16
  },
  "XTX Markets": {
-  "checked_at": "2026-11-22T12:30:02.634815+00:00",
+  "checked_at": "2026-12-23T05:05:02.664705+00:00",
   "method": "hint",
   "sources": [
    "greenhouse:xtxmarketstechnologies"
