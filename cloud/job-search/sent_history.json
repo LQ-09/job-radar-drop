@@ -1,0 +1,22 @@
+[
+  {
+    "message_id": "1a2a6b76512214c3",
+    "date": "2026-12-24",
+    "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\r\nEngelhart,Quantitative Research Intern,\"Houston, TX\",US,internship,8267059,https://www.google.com/url?q=https://job-boards.greenhouse.io/engelhart/jobs/8267059,Greenhouse,&source=gmail&ust=1798179766540000&sa=E,\r\nQube Research & Technologies,Quantitative Research Intern,\"Houston, TX\",US,internship,8998828002,https://www.google.com/url?q=https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002,Greenhouse,&source=gmail&ust=1798179766540000&sa=E,\r\nMorgan Stanley,Fixed Income Division - AN - US Rates Financing Trading (New York),\"New York, NY\",US,full-time,JR044215,https://www.google.com/url?q=https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---AN---US-Rates-Financing-Trading--New-York-_JR044215,Workday,&source=gmail&ust=1798179766540000&sa=E,\r\nPotomac,Investment Analyst - Quantitative Research,\"Bethesda, MD\",US,full-time,e943be00-d3f7-4c71-b9a1-4ddecc9d0e95,https://www.google.com/url?q=https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95,Rippling,&source=gmail&ust=1798179766540000&sa=E,\r\nMarshall Wace,Quant Research - Quant Associate Programme - 2027,\"New York, NY\",US,full-time,,,Handshake,,"
+  },
+  {
+    "message_id": "1a2abde78cccd094",
+    "date": "2026-12-25",
+    "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\r\nHudson River Trading,Algorithm Development (Quant Research & Trading) Internship - Summer 2027,\"London, UK\",UK,internship,,,eFinancialCareers,,\r\nPacific Life,\"Junior Trader, Investment Grade Credit\",\"Newport Beach, CA\",US,full-time,,,Handshake,,"
+  },
+  {
+    "message_id": "1a2b1024427ae9ea",
+    "date": "2026-12-26",
+    "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\r\nTokka Labs,Coverage Trader (Night Shift),Singapore,SG,full-time,,,LinkedIn,,\r\nRock Bund Capital,Quant Trader (Structured Products),Shanghai,CN,full-time,,,LinkedIn,,"
+  },
+  {
+    "message_id": "1a29c68511ab282d",
+    "date": "2026-12-22",
+    "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\r\nRoyal Bank of Canada,Capital Markets AidenEdge Program Winter Analyst Intern,\"New York, NY\",US,internship,R-0000186586,https://www.google.com/url?q=https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/XMLNAME-2027-Capital-Markets--AidenEdge-Program-Winter-Analyst--4-Months-_R-0000186586-1,Workday,&source=gmail&ust=1798006811766000&sa=E,"
+  }
+]

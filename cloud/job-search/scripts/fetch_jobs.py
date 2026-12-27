@@ -16,6 +16,7 @@ Usage:
 import time, argparse, csv, datetime as dt, hashlib, json, os, re, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PROJECT_ROOT = os.path.dirname(ROOT)
 CSV_PATH = os.path.join(ROOT, "jobs.csv")
 DAILY_DIR = os.path.join(ROOT, "daily")
 FIELDS = ["id", "region", "company", "title", "type", "locations", "url", "source",
@@ -82,7 +83,9 @@ S2028 = re.compile(r"\b2028\b|summer\s*'?28\b", re.I)
 
 def title_reason(title):
     """Why role_ok() rejects a title ("" if it passes)."""
-    if S2028.search(title) and not re.search(r"\b2027\b", title):
+    if re.search(r'\bassociate\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', title, re.I):
+        return 'Associate及以上或资深岗位'
+    if S2028.search(title) and re.search(r'summer|intern|暑期', title, re.I):
         return "2028暑期项目(Ling不要)"
     if phd_only(title):
         return "PhD-only(Ling不考虑)"
@@ -107,6 +110,8 @@ def phd_only(title):
 
 
 def role_ok(title):
+    if re.search(r'\bassociate\b', title, re.I):
+        return False
     if S2028.search(title) and not re.search(r"\b2027\b", title):  # Ling 2026-12-01: no Summer 2028 roles
         return False
     if phd_only(title):  # Ling: skip roles that are PhD-only
@@ -275,7 +280,7 @@ def from_quantradar(raw):
     return out
 
 
-ATS_PATHS = ["/mnt/project-files/ats_boards.json", "/mnt/project-files/ats_boards_v2.json"]
+ATS_PATHS = [os.path.join(PROJECT_ROOT, n) for n in ('ats_boards.json', 'ats_boards_v2.json')]
 ATS_URL = {
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}/jobs",
     "greenhouse_eu": "https://boards-api.greenhouse.io/v1/boards/{}/jobs",
@@ -290,7 +295,7 @@ def _ats_jobs(kind, data):
     """Yield (id, title, location, url, date) from one ATS JSON payload."""
     if kind.startswith("greenhouse"):
         for j in data.get("jobs", []):
-            yield str(j["id"]), j.get("title", ""), (j.get("location") or {}).get("name", ""), j.get("absolute_url", ""), (j.get("updated_at") or "")[:10]
+            yield str(j["id"]), j.get("title", ""), (j.get("location") or {}).get("name", ""), j.get("absolute_url", ""), (j.get("first_published") or "")[:10]
     elif kind == "lever":
         for j in data:
             yield j["id"], j.get("text", ""), (j.get("categories") or {}).get("location", "") or "", j.get("hostedUrl", ""), ""
@@ -309,7 +314,7 @@ def from_ats(errors):
     cfg = {}
     for path in ATS_PATHS:
         try:
-            for k, v in json.load(open(path)).items():
+            for k, v in json.load(open(path, encoding='utf-8')).items():
                 if k in ATS_URL:
                     cfg.setdefault(k, {}).update(v)
         except Exception as e:
@@ -335,8 +340,7 @@ def from_ats(errors):
                 if not why and re.search(r"mid[- ]level|experienced|lateral", title, re.I):
                     why = "排除词(工程/运营/senior等)"
                 if why:
-                    if not why.startswith(("标题不属于", "排除词")):
-                        drop("ats", company, title, loc, why)
+                    drop("ats", company, title, loc, why)
                     continue
                 reg = region_of([loc]) if loc else ""
                 if not reg:
@@ -348,7 +352,7 @@ def from_ats(errors):
     return out
 
 
-WORKDAY_PATH = "/mnt/project-files/workday_boards.json"
+WORKDAY_PATH = os.path.join(PROJECT_ROOT, 'workday_boards.json')
 WD_QUERIES = ["intern", "graduate", "quant", "trader"]  # server-side keyword search; keeps requests few (Workday rate-limits hard)
 
 
@@ -362,7 +366,7 @@ def from_workday(errors):
     """Workday cxs JSON boards from workday_boards.json. Slow on purpose: one request every ~3s, retry on 429."""
     out, seen = [], set()
     try:
-        boards = json.load(open(WORKDAY_PATH))["boards"]
+        boards = json.load(open(WORKDAY_PATH, encoding='utf-8'))["boards"]
     except Exception as e:
         errors.append(f"workday_boards.json: {e}")
         return out
@@ -403,8 +407,7 @@ def from_workday(errors):
                     if not why and re.search(r"mid[- ]level|experienced|lateral", title, re.I):
                         why = "排除词(工程/运营/senior等)"
                     if why:
-                        if not why.startswith(("标题不属于", "排除词")):
-                            drop("workday", b["firm"], title, loc, why)
+                        drop("workday", b["firm"], title, loc, why)
                         continue
                     reg = region_of([loc]) if loc else ""
                     if not reg:
@@ -503,11 +506,11 @@ def log_drops(today):
     seen = set()
     if not first:
         with open(LOG_PATH, newline="", encoding="utf-8") as f:
-            seen = {tuple(r[1:]) for r in csv.reader(f)}
+            seen = {tuple(r) for r in csv.reader(f)}
     new = []
     for d in dict.fromkeys(DROPPED):
-        if d not in seen:
-            new.append(("baseline" if first else today,) + d)
+        if (today,) + d not in seen:
+            new.append((today,) + d)
     with open(LOG_PATH, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if first:
@@ -634,14 +637,22 @@ APPLIED_CSV = os.path.join(ROOT, "simplify_applied.csv")
 
 
 def _co(x):
+    if re.search(r'graviton', x or '', re.I):
+        return 'graviton'
+    if re.search(r'qube research|^qrt$', x or '', re.I):
+        return 'quberesearchtechnologies'
+    if re.search(r'verition', x or '', re.I):
+        return 'verition'
+    if re.search(r'balyasny|^bam$', x or '', re.I):
+        return 'balyasny'
     x = re.sub(r"\(.*?\)", "", (x or "").lower())
     x = re.sub(r"\b(inc|llc|ltd|lp|llp|group|capital|management|trading|securities|chase|the|company|co|plc|holdings?|international|global)\b", " ", x)
     x = x.replace("jp morgan", "jpmorgan")
-    return re.sub(r"[^a-z0-9]", "", x)
+    return re.sub(r"[^\w]", "", x, flags=re.UNICODE)
 
 
 def _ti(x):
-    return re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", (x or "").lower()))
+    return re.sub(r"[^\w]", "", re.sub(r"\(.*?\)", "", (x or "").lower()), flags=re.UNICODE)
 
 
 def load_applied():
@@ -651,7 +662,8 @@ def load_applied():
         with open(APPLIED_CSV, newline="", encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 urls.add((r.get("Job URL") or "").split("?")[0].rstrip("/"))
-                pairs.append((_co(r.get("Company Name")), _ti(r.get("Job Title"))))
+                kind = 'intern' if re.search(r'intern|实习', (r.get('job_type') or '') + ' ' + (r.get('Job Title') or ''), re.I) else 'full'
+                pairs.append((_co(r.get("Company Name")), _ti(r.get("Job Title")), kind))
     return urls, pairs
 
 
@@ -660,7 +672,8 @@ def applied_match(r, applied):
     if (r.get("url") or "").split("?")[0].rstrip("/") in urls:
         return True
     c, t = _co(r.get("company")), _ti(r.get("title"))
-    return any(c and c == pc and (t == pt or (len(t) > 12 and len(pt) > 12 and (t in pt or pt in t))) for pc, pt in pairs)
+    kind = 'intern' if re.search(r'intern|实习', (r.get('type') or '') + ' ' + (r.get('title') or ''), re.I) else 'full'
+    return any(c and c == pc and kind == pk and (t == pt or (len(t) > 12 and len(pt) > 12 and (t in pt or pt in t))) for pc, pt, pk in pairs)
 
 
 def _firm_key(name):
@@ -672,7 +685,7 @@ def _firm_key(name):
 
 def next_batch(args):
     """Print the next slice of companies.json to web-search today (rotates through the whole universe)."""
-    uni = json.load(open(os.path.join(ROOT, "companies.json")))
+    uni = json.load(open(os.path.join(ROOT, "companies.json"), encoding='utf-8'))
     uni.pop("_note", None)
     items = [(cat, reg, c) for cat, regs in uni.items() for reg, cs in regs.items() for c in cs]
     # quant-radar already sweeps these firms' boards every 4h, so only web-search the rest

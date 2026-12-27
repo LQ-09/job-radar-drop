@@ -2,7 +2,24 @@
 
 > 目的：任何 agent（Codex、另一个 Claude 等）只读这个仓库就能复刻全部日常产出。
 > **维护规则：流程、脚本、过滤规则、时间、来源有任何改动，必须在同一天更新本文件和仓库里的脚本副本。**
-> 最后更新：2026-12-14
+> 最后更新：2026-12-27
+
+## 2026-12-27 接手更新（与下文冲突时以本节为准）
+
+- 只搜集岗位，不投递。ChatGPT 每日任务在 `America/New_York` 01:00 运行，周末照常；Windows 原有扫描保持不变。
+- 额外硬性过滤适用于全部来源：排除 Associate 及以上、senior、要求至少 2 年相关经验、中介猎头；PhD-only、risk、Summer 2028、Reposted、已关闭、Simplify 已投同样排除。签证不用于过滤。
+- 使用现有 Simplify 10/24 快照，不索要更新。保留中文公司/岗位字符参与去重，不能把中文归一化为空字符串。
+- Python 3.11+，Windows 使用 `python -X utf8`；ATS/Workday 配置路径已改为相对 `cloud/`，不再需要 `/mnt/project-files` 符号链接。
+- `scan` 完整结束后才允许 `add`。手工补搜后运行 `report`、`merge_external.py` 和最终汇总，不再为了手工添加重复跑一次完整网络扫描。
+- 每天必须搜索 Millennium、Citadel、Two Sigma、DE Shaw、Balyasny，`manual_watch.md`、轮换 80 家及抓取失败公司的补搜不得把搜索不到解释成无岗位。
+- 将正文核对结论写入 `cloud/job-search/daily/review_<date>.json`：以岗位 URL 为键，值为 `decision` (`include`/`exclude`)、`note`、`official` (是否核实官网)、可选 `job_id`/`posted_date`/`deadline`。不编造发布时间和截止日期；ATS updated_at 不是首次发布时间。
+- 完成扫描、合并和正文核对后运行 `python -X utf8 cloud/job-search/scripts/finalize_daily.py --date YYYY-MM-DD`。生成根目录 `daily/new_<date>.md`、`daily/email_<date>.txt`、候选审计 JSON；所有最终过滤追加到 `cloud/job-search/filtered_log.csv`。风险/学历/资历等过滤必须逐条记，非目标大类在日报只给数量。
+- 最终汇总合并 Windows 与云端岗位，按地区列全部新岗位；同时对照仓库以往日报及 `sent_history.json` 去重。现有 `new_<date>.md` 根文件保留为 Windows 原始输入，最终清单写 `daily/`。
+- 发信前查 Gmail sent：收件人 `qiling3456@gmail.com`，标题 `[Daily Jobs] YYYY-MM-DD`。已有当天消息时不重发相同岗位；如有确切尚未发送的新增可补发仅含新行的 CSV。发送后将实际 Gmail message ID、日期和纯文本 CSV 保存到 `sent_history.json`，不要把准备好的邮件当成发送成功。
+- 邮件只能为一个 `text/plain` MIME 部件，正文纯 CSV（无说明/附件/HTML），十列及枚举遵守第 5 节；没有新岗位为 `No new jobs`。官方链接只填直接官网/官方 ATS，不能填写 Google 跳转、LinkedIn 或第三方聚合链接。
+- 来源失败保留失败状态和覆盖缺口，尤其 Handshake `LAYOUT NOT RECOGNIZED` 不是“成功扫描 0 条”。自动重试不能绕过验证码或异常活动检查。
+- 当前 Windows 源 2026-12-27 已到；Handshake 布局识别失败。Git CLI 网络读取可用 OpenSSL 后端，但沙箱内 Windows Credential Manager 写入失败，推送改用已连接 GitHub API，不改认证或降低 TLS 校验。
+- 数据、流程与修复当天提交 `main`；Windows 原目录写入权限与执行环境不同，不把仓库镜像修复声称为已部署到原计划任务。后续运行仍须核对源健康状态。
 
 ---
 
