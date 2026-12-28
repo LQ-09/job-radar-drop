@@ -681,7 +681,7 @@
   "tried": 1
  },
  "Bitfinex": {
-  "checked_at": "2026-11-27T05:05:03.643320+00:00",
+  "checked_at": "2026-12-28T05:05:02.203877+00:00",
   "method": "hint",
   "sources": [
    "recruitee:bitfinex"
