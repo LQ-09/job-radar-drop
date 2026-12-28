@@ -87,8 +87,8 @@ def main():
         why = ''
         if re.search(r'\brisk\b|风控|风险', r['title'], re.I):
             why = 'risk岗位'
-        elif re.search(r'\bassociate\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', r['title'], re.I):
-            why = 'Associate及以上或资深岗位'
+        elif re.search(r'\bavp\b|assistant vice president|\bmd\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', r['title'], re.I):
+            why = 'Associate以上或资深岗位'
         elif re.search(r'(summer|intern|暑期).*2028|2028.*(summer|intern|暑期)', r['title'], re.I):
             why = '2028暑期项目(Ling不要)'
         elif F.phd_only(r['title']):
