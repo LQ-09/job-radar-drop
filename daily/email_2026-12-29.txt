@@ -1,0 +1,2 @@
+company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline
+TerraForm Power,"Intern, Energy Trading Analyst","New York, NY",US,internship,INTER005961,https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=b2a9ae09-cc2b-434c-bc44-01271b156a6a,LinkedIn,2026-12-28,

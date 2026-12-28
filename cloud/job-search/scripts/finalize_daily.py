@@ -36,6 +36,8 @@ def identity(row):
 def official(url, approved):
     url = canonical(url)
     host = urlparse(url).hostname or ''
+    if any(host == h or host.endswith('.' + h) for h in ('linkedin.com', 'joinhandshake.com', 'google.com')):
+        return ''
     ats = ('greenhouse.io', 'lever.co', 'ashbyhq.com', 'myworkdayjobs.com',
            'mokahr.com', 'smartrecruiters.com', 'workable.com', 'rippling.com')
     return url if approved or any(host == d or host.endswith('.' + d) for d in ats) else ''
@@ -68,7 +70,10 @@ def main():
     li, rd = M.find(f'linkedin_{day}*.md'), M.find(f'new_{day}.md')
     windows_text = Path(rd).read_text(encoding='utf-8') if rd else ''
     handshake = next((line for line in windows_text.splitlines() if line.startswith('## Handshake')), 'Handshake: 当日输入文件未到')
-    external = (M.parse_linkedin(li) if li else []) + (M.parse_radar(rd) if rd else [])
+    live_browser, browser_health = M.browser_rows(day)
+    if browser_health:
+        handshake = '内置浏览器: ' + json.dumps(browser_health['sources'], ensure_ascii=False) + '; coverage_complete=' + str(browser_health['coverage_complete'])
+    external = live_browser + (M.parse_linkedin(li) if li else []) + (M.parse_radar(rd) if rd else [])
     for r in external:
         company = re.sub(r'^\[[^]]+\]\s*', '', r['company'])
         candidates.append(dict(company=company, title=r['title'], locations=r['loc'],
@@ -165,7 +170,7 @@ def main():
         for r in listed:
             w.writerow(dict(company=r['company'],title=r['title'],location=r['locations'],region=r['region'].split('/')[0],
                 type='internship' if re.search(r'intern|实习',r['type']+' '+r['title'],re.I) else 'full-time',
-                job_id=r['review'].get('job_id',''),official_apply_url=official(r['url'],r['review'].get('official',False)),
+                job_id=r['review'].get('job_id',''),official_apply_url=official(r['review'].get('official_apply_url',r['url']),r['review'].get('official',False)),
                 source=r['source'],posted_date=r['review'].get('posted_date',r.get('date_posted','')),deadline=r['review'].get('deadline','')))
         text=buf.getvalue()
     (outdir / f'email_{day}.txt').write_text(text, encoding='utf-8')

@@ -1,0 +1,50 @@
+{
+  "browser": "iab",
+  "date": "2026-12-29",
+  "coverage_complete": false,
+  "sources": [
+    {
+      "source": "LinkedIn",
+      "query": "quantitative researcher intern; US; past 2 days; page 1",
+      "status": "ok",
+      "read": 25
+    },
+    {
+      "source": "Handshake",
+      "query": "quantitative researcher; newest; page 1",
+      "status": "ok",
+      "read": 25
+    },
+    {
+      "source": "Handshake",
+      "query": "trading; newest; page 1",
+      "status": "ok",
+      "read": 25
+    }
+  ],
+  "rows": [
+    {
+      "src": "LinkedIn",
+      "source": "LinkedIn",
+      "company": "TerraForm Power",
+      "title": "Intern, Energy Trading Analyst",
+      "loc": "New York, NY",
+      "reg": "US",
+      "url": "https://www.linkedin.com/jobs/view/4505019511",
+      "age": "Posted 30 minutes ago",
+      "job_id": "4505019511"
+    },
+    {
+      "src": "LinkedIn",
+      "source": "LinkedIn",
+      "company": "PortfolioFuture",
+      "title": "Factor Research Quant Intern",
+      "loc": "United States (Remote)",
+      "reg": "US",
+      "url": "https://www.linkedin.com/jobs/view/4506823716",
+      "age": "Posted 10 minutes ago",
+      "job_id": "4506823716"
+    }
+  ],
+  "pending": []
+}

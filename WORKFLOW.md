@@ -6,6 +6,11 @@
 
 ## 2026-12-29 职级与时间更新（优先于所有旧约定）
 
+- LinkedIn/Handshake 改用 ChatGPT 内置浏览器 iab，visibility=false，不依赖 Windows Chrome 或 CDP 9223。每次定时运行先验证实际会话与搜索结果，跨运行登录状态不能假定持久有效。原 Windows 原生 quant-radar 仍可提供已同步结果。
+- 浏览器结果接入见 `cloud/job-search/browser/README.md`；先导出实际可见卡片，再运行 `ingest_browser.py`，之后 merge/finalize 直接读取 `browser/browser_<date>.json`。未完成全量搜索必须标记 coverage_complete=false。
+- Handshake 当前为按钮式卡片，不能依赖 a[href] 判定有无岗位。LinkedIn 卡片去掉 Verified job 标签后再去重，避免公司字段错位。Administrative 不得因包含字母片段 strat 被识别为 strats。
+- 审核可记录 `official_apply_url`；最终 CSV 仅输出实际官网/ATS链接，不把 LinkedIn/Handshake 链接当官方入口，保留 opportunityId 等身份参数。测试不发邮件，不写虚假发送回执。
+
 - Associate、Summer Associate、Quant Associate 均允许；排除更高职级 AVP/Assistant Vice President、VP/Vice President、Director/MD、Head、Principal，以及既有 senior/经验门槛。其他岗位类型、risk、PhD-only、已投/已发规则保持生效。
 - 重新核对旧规则仅因 Associate 被排除的候选；旧 skip 或 review 不能直接作为永久排除结论，必须重新读正文。
 - ChatGPT 每日任务改为北京时间 Asia/Shanghai 凌晨 03:00 左右，flexible_schedule；目的是避开用户晚间使用时段，不保证平台 5 小时额度重置时间。日报和 Python local_day() 统一使用北京时间。

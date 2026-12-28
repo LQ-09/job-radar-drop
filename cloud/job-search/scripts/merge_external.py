@@ -33,6 +33,17 @@ def find(pattern):
     return max(c, key=os.path.getmtime) if c else None
 
 
+def browser_rows(day):
+    path = f'{JS}/browser/browser_{day}.json'
+    if not os.path.exists(path):
+        return [], None
+    with open(path, encoding='utf-8') as handle:
+        payload = json.load(handle)
+    if payload.get('browser') != 'iab' or payload.get('date') != day:
+        raise ValueError('Browser export identity/date mismatch')
+    return payload['rows'], payload
+
+
 def applied_text():
     return open(f'{JS}/simplify_applied.csv', encoding='utf-8', errors='ignore').read().lower()
 
@@ -125,11 +136,11 @@ def keep(r):
         return False, 'PhD-only'
     if RISK.search(t):
         return False, 'risk/合规/审计类(Ling不考虑)'
-    if r['src'] == 'LinkedIn':
+    if r['src'] in ('LinkedIn', 'Handshake'):
         if re.search(r'supply chain|solution engineer|dmpk|pharmacology|clinical|funded|day trader|\bforex\b|\bcrypto\b.*\b(trader|bot)\b|trading coach|sports', t, re.I):
             return False, '领英：非目标岗位(Funded Trader/外汇/体育等)'
         why = FJ.title_reason(t)  # 排除词 / 标题不属于目标岗位类型 / risk / PhD-only，与脚本扫描同一套标题过滤
-        if why.startswith('标题不属于') and re.search(r'quant|\btrad(er|ing)\b|strat', t, re.I) and not FJ.HARD_EXCLUDE.search(t):
+        if why.startswith('标题不属于') and re.search(r'\bquant(?:itative)?\b|\btrad(?:er|ing)\b|\bstrats?\b', t, re.I) and not FJ.HARD_EXCLUDE.search(t):
             why = ''  # 带 quant/trader/strats 且无排除词的领英标题（如 Quantitative Intern、Quant Summer Analyst）保留
         if why:
             return False, '领英：' + why
@@ -149,7 +160,8 @@ def main():
     app = applied_text()
     review_path = f'{JS}/daily/review_{a.date}.json'
     reviews = json.load(open(review_path, encoding='utf-8')) if os.path.exists(review_path) else {}
-    rows = (parse_linkedin(li) if li else []) + (parse_radar(rd) if rd else [])
+    live_browser, browser_health = browser_rows(a.date)
+    rows = live_browser + (parse_linkedin(li) if li else []) + (parse_radar(rd) if rd else [])
     listed, dropped, seen = [], [], set()
     for r in rows:
         if r['url'] in seen:
