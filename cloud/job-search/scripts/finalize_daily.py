@@ -12,7 +12,7 @@ import io
 import json
 import re
 from pathlib import Path
-from urllib.parse import parse_qs, unquote, urlparse
+from urllib.parse import parse_qs, unquote, urlparse, urlencode
 import fetch_jobs as F
 import merge_external as M
 
@@ -23,11 +23,7 @@ FIELDS = ['company', 'title', 'location', 'region', 'type', 'job_id',
 
 
 def canonical(url):
-    p = urlparse(url)
-    if p.hostname in ('www.google.com', 'google.com') and p.path == '/url':
-        url = parse_qs(p.query).get('q', parse_qs(p.query).get('url', ['']))[0]
-        p = urlparse(url)
-    return p._replace(query='', fragment='').geturl().rstrip('/')
+    return F.canonical_url(url)
 
 
 def identity(row):
@@ -107,6 +103,8 @@ def main():
             why = '跨来源重复'
         elif r.get('status') != 'new' or r.get('active') != 'yes':
             why = r.get('notes') or '状态不是new或岗位不活跃'
+        elif not M.keep(dict(title=r['title'], src=r['source']))[0]:
+            why = M.keep(dict(title=r['title'], src=r['source']))[1]
         elif review.get('decision') == 'exclude':
             why = review['note']
         elif review.get('decision') != 'include':
@@ -143,7 +141,7 @@ def main():
     with log_path.open(encoding='utf-8', newline='') as f:
         day_drops = [r for r in csv.DictReader(f) if r['date'] == day]
     lines = [f'# 每日新增岗位 {day}', '', f'列出 {len(listed)} 条；只搜集，不投递。', '']
-    for reg, name in [('US','美国'),('UK','英国'),('SG','新加坡'),('HK','香港'),('CN','中国大陆')]:
+    for reg, name in [('US','美国'),('UK','英国'),('EU','欧洲'),('SG','新加坡'),('HK','香港'),('CN','中国大陆')]:
         rs = [r for r in listed if r['region'].split('/')[0] == reg]
         lines += [f'## {name}（{len(rs)}）', '']
         lines += [f"- **{r['company']}** | [{r['title']}]({r['url']}) | {r['locations']} | {r['review']['note']}" for r in rs] or ['- 无新增']

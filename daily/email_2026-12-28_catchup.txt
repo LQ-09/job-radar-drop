@@ -1,0 +1,4 @@
+company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline
+洛书,2027 Summer Internship Program – Quantitative Trading,"Shanghai, China",CN,internship,3296273c-be57-4062-b588-61feefb08492,https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/3296273c-be57-4062-b588-61feefb08492,web,,
+洛书,Off-Cycle Internship – Quantitative Research / Trading,"Shanghai, China",CN,internship,27ec3465-43f4-4084-8d99-5911080b521e,https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/27ec3465-43f4-4084-8d99-5911080b521e,web,,
+磐通,Quantitative Market Analysis Summer Intern,"Shenzhen, China",CN,internship,,https://www.pandtong.com/brightStudent,web,,

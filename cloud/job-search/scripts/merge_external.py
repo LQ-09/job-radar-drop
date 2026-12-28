@@ -8,7 +8,7 @@ Reads (latest file wins) from /mnt/project-files/, job-search/linkedin/, job-sea
 Writes daily/今日新增_<date>_合并.md. Every listed row is deduped against simplify_applied.csv;
 every dropped row is logged with a reason. Nothing is hand-picked.
 """
-import argparse, csv, glob, os, re, sys, datetime
+import argparse, csv, glob, os, re, sys, datetime, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fetch_jobs as FJ  # same title filter as the daily script scan
 
@@ -20,7 +20,7 @@ RISK = re.compile(r'\brisk\b|compliance|audit|legal|credit risk', re.I)
 PHD = re.compile(r'\bph\.?d\b|postdoc|doctora', re.I)
 PHD_OK = re.compile(r'master|\bms\b|msc|bachelor|undergrad|mfe', re.I)
 # target role families (radar rows only; LinkedIn rows were filtered upstream)
-TARGET = re.compile(r'quant|strat|trad(er|ing)|sales\s*(and|&)\s*trading|research|systematic|macro|commodit|derivativ|portfolio|market[s ]', re.I)
+TARGET = re.compile(r'quant|strat|trad(er|ing)|sales\s*(and|&)\s*trading|research|systematic|macro|commodit|derivativ|portfolio|market[s ]|量化|交易|策略研究|商品', re.I)
 NON_TARGET = re.compile(r'engineering|technology|software|developer|operations|controller|tax|treasury|internal audit|compliance|'
                         r'corporate|workplace|investment banking \||^investment banking|private (equity|investing|credit)|'
                         r'apprentice|executive office|regulatory|legal|human|marketing|wealth management, tax', re.I)
@@ -147,12 +147,17 @@ def main():
     a = ap.parse_args()
     li, rd = find(f'linkedin_{a.date}*.md'), find(f'new_{a.date}.md')
     app = applied_text()
+    review_path = f'{JS}/daily/review_{a.date}.json'
+    reviews = json.load(open(review_path, encoding='utf-8')) if os.path.exists(review_path) else {}
     rows = (parse_linkedin(li) if li else []) + (parse_radar(rd) if rd else [])
     listed, dropped, seen = [], [], set()
     for r in rows:
         if r['url'] in seen:
             dropped.append((r, '重复(同链接)')); continue
         seen.add(r['url'])
+        review = reviews.get(r['url'], reviews.get(FJ.canonical_url(r['url']), {}))
+        if review.get('decision') == 'exclude':
+            dropped.append((r, review.get('note', '正文核对不符'))); continue
         ok, why = keep(r)
         if not ok:
             dropped.append((r, why)); continue

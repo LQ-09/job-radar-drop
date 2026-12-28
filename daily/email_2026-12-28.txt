@@ -1,0 +1,2 @@
+company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline
+Dare,Trading Intern,"London, UK",UK,internship,8862519,https://www.google.com/url?q=https://careers.dare.global/jobs/8862519-trading-summer-internship-2027,Teamtailor,&source=gmail&ust=1798525271020000&sa=E,

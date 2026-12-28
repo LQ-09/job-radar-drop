@@ -1,0 +1,215 @@
+{
+  "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/72546908-f970-4800-bb65-0fdb081b2f38": {
+    "decision": "exclude",
+    "note": "Simplify已投；同一Moka岗位UUID，旧标题为秋招量化交易实习生",
+    "official": true,
+    "job_id": "72546908-f970-4800-bb65-0fdb081b2f38"
+  },
+  "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/3296273c-be57-4062-b588-61feefb08492": {
+    "decision": "include",
+    "note": "官网正文核对：硕士及以上在读；2027年7月初至8月末（暂定），未要求2年以上经验",
+    "official": true,
+    "job_id": "3296273c-be57-4062-b588-61feefb08492"
+  },
+  "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/8ff363f2-1d9a-4036-b985-22347587ff36": {
+    "decision": "exclude",
+    "note": "Simplify已投同一Moka岗位UUID",
+    "official": true,
+    "job_id": "8ff363f2-1d9a-4036-b985-22347587ff36"
+  },
+  "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/27ec3465-43f4-4084-8d99-5911080b521e": {
+    "decision": "include",
+    "note": "官网正文核对：STEM在读；每周5天、连续至少4个月；未限定博士或要求2年以上经验",
+    "official": true,
+    "job_id": "27ec3465-43f4-4084-8d99-5911080b521e"
+  },
+  "https://www.pandtong.com/brightStudent/": {
+    "decision": "include",
+    "note": "官网正文核对：本科或研究生，Python/R；常设暑期实习，官网未写项目年份，2027档期待确认",
+    "official": true,
+    "job_id": ""
+  },
+  "https://campusjobs.mlp.com/careers/job/755960235042": {
+    "decision": "exclude",
+    "note": "2026-12-27 Gmail已发送，message_id=1a2b7e4e4a69b81d",
+    "official": true,
+    "job_id": "REQ-32269"
+  },
+  "https://www.deshaw.com/careers/quantitative-researcher-intern-new-york-summer-2027-5890": {
+    "decision": "exclude",
+    "note": "2026-12-09 Gmail已发送同一5890岗位；官网正文已核对",
+    "official": true,
+    "job_id": "5890"
+  },
+  "https://careers.brevanhoward.com/gb/en/job/JR101587/2027-Summer-Internship-Program-Trading-Singapore": {
+    "decision": "exclude",
+    "note": "官网正文明确岗位已招满/filled",
+    "official": true,
+    "job_id": "JR101587"
+  },
+  "https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/": {
+    "decision": "exclude",
+    "note": "Simplify已有Quant Trading and Research Intern，12-05 Gmail已有Trading and Research Intern；同项目不重复",
+    "official": true,
+    "job_id": "A15A62A8BE"
+  },
+  "https://www.fenix-one.com/careers": {
+    "decision": "exclude",
+    "note": "Simplify已投同一雇主交易员岗位（Junior Trader - MCF-2026-1690540），官网为常设同类岗位",
+    "official": true,
+    "job_id": ""
+  },
+  "https://job-boards.greenhouse.io/globalcampus/jobs/8805466002": {
+    "decision": "exclude",
+    "note": "Simplify已投同名岗位旧board编号8862376002，官网Campus为同岗位镜像",
+    "official": true,
+    "job_id": "8805466002"
+  },
+  "https://job-boards.greenhouse.io/globalcampus/jobs/8805553002": {
+    "decision": "exclude",
+    "note": "Simplify已有Quantitative Researcher (Singapore)全职，按同公司同岗位不重复；Campus与主board8899670002为同名镜像",
+    "official": true,
+    "job_id": "8805553002"
+  },
+  "https://www.y-intercept.org/careers/quantitative-researcher-intern/": {
+    "decision": "exclude",
+    "note": "Simplify已投同名岗位4000160201",
+    "official": true,
+    "job_id": ""
+  },
+  "https://www.onyxcapitalgroup.com/careers/apply": {
+    "decision": "exclude",
+    "note": "Simplify已投Graduate Trader，旧官方Workable ID 0AD579CC5A，同项目不重复",
+    "official": true,
+    "job_id": ""
+  },
+  "https://app.joinhandshake.com/job-search/12293947": {
+    "decision": "exclude",
+    "note": "正文核对：压力测试、信用/市场risk模型；要求4年以上SQL/R/PowerBI经验，排除risk及经验不符",
+    "official": true,
+    "job_id": "12293947"
+  },
+  "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Off-Cycle-Internship-_REQ8058": {
+    "decision": "exclude",
+    "note": "Simplify已投Quant Research Off Cycle；官网详情打开CSS Error，未声称完整正文已核对",
+    "official": true,
+    "job_id": "REQ8058"
+  },
+  "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro---Commodities-Investment-Teams--Summer-Internship-_REQ8477": {
+    "decision": "exclude",
+    "note": "Simplify已投同一REQ8477",
+    "official": true,
+    "job_id": "REQ8477"
+  },
+  "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro-Investment-Team--Summer-Internship-_REQ8453": {
+    "decision": "exclude",
+    "note": "Simplify已投同一REQ8453",
+    "official": true,
+    "job_id": "REQ8453"
+  },
+  "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Systematic--Multi-Asset-Arbitrage--Summer-Internship-_REQ8461": {
+    "decision": "exclude",
+    "note": "Simplify已投Quantitative Researcher - Quantitative Strategies及Multi-Asset Arbitrage；官网详情CSS Error",
+    "official": true,
+    "job_id": "REQ8461"
+  },
+  "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Risk--Summer-Internship-_REQ8478": {
+    "decision": "exclude",
+    "note": "risk；官方索引正文为PhD学生，且Simplify已有Quant Researcher - Risk",
+    "official": true,
+    "job_id": "REQ8478"
+  },
+  "https://job-boards.greenhouse.io/axq/jobs/6181069004": {
+    "decision": "exclude",
+    "note": "PhD-only，官方正文要求PhD在读",
+    "official": true,
+    "job_id": "6181069004"
+  },
+  "https://dodgeandcox.wd5.myworkdayjobs.com/dodgecox/job/XMLNAME-2027-Trading-Strategy-Associate_R0000661": {
+    "decision": "exclude",
+    "note": "Associate及以上",
+    "official": true,
+    "job_id": "R0000661"
+  },
+  "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201": {
+    "decision": "include",
+    "note": "官网正文核对：Summer 2027，本硕博；毕业窗口2027-12至2028-12，无2年以上经验门槛；签证不用于筛除",
+    "official": true,
+    "job_id": "4010070201"
+  },
+  "https://www.gardacp.com/ja/careers/6179468004/": {
+    "decision": "exclude",
+    "note": "Simplify已投同一6179468004；官网正文已核对为Summer 2027",
+    "official": true,
+    "job_id": "6179468004"
+  },
+  "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5264435007": {
+    "decision": "exclude",
+    "note": "Simplify已有Investment Team Intern，按同公司同项目同义岗位去重",
+    "official": true,
+    "job_id": "5264435007"
+  },
+  "https://join.mhfunds.com/index/position/7684214234682575158/detail": {
+    "decision": "exclude",
+    "note": "Simplify已投同一7684214234682575158；官网正文动态页无可读内容",
+    "official": true,
+    "job_id": "7684214234682575158"
+  },
+  "https://recruit.wanyantech.com/campus/position/7703771250967841065/detail": {
+    "decision": "exclude",
+    "note": "官网索引正文核对：只面向2028届及之后毕业生，Ling 2027-12毕业不符；不是Summer2028项目",
+    "official": true,
+    "job_id": "7703771250967841065"
+  },
+  "https://www.cqfunds.com/trainee/96.html": {
+    "decision": "exclude",
+    "note": "Simplify已投同一官方URL；正文核对为常设实习，每周至少3天",
+    "official": true,
+    "job_id": ""
+  },
+  "https://www.yaojingriver.com/tplsys/list-69.html": {
+    "decision": "exclude",
+    "note": "Simplify已投Quantitative Research Intern (72c741b9-0611-43ad-96f6-8af3efe00036)；官网仅招聘入口未恢复具体岗位正文",
+    "official": true,
+    "job_id": ""
+  },
+  "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002": {
+    "decision": "exclude",
+    "official": true,
+    "note": "2026-12-24 Gmail已发送相同岗位"
+  },
+  "https://job-boards.greenhouse.io/engelhart/jobs/8267059": {
+    "decision": "exclude",
+    "official": true,
+    "note": "2026-12-24 Gmail已发送相同岗位"
+  },
+  "https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95": {
+    "decision": "exclude",
+    "official": true,
+    "note": "2026-12-24 Gmail已发送相同岗位"
+  },
+  "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333": {
+    "decision": "exclude",
+    "official": true,
+    "note": "药物发现的结构模拟/AIDD实习，不属于金融量化或交易"
+  },
+  "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor": {
+    "decision": "include",
+    "official": true,
+    "job_id": "8862519",
+    "note": "官网正文核对：2027年7–8月，6周；大学最后或倒数第二学年，无PhD-only或2年以上经验门槛",
+    "posted_date": ""
+  },
+  "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/SAINT-LOUIS-MO/Retail-Fixed-Income-Trader_R-593832": {
+    "decision": "exclude",
+    "official": true,
+    "job_id": "R-593832",
+    "deadline": "2027-01-07",
+    "note": "官方正文要求2+年Retail Fixed Income Trading经验；按经验门槛排除，未用签证筛选"
+  },
+  "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---AN---US-Rates-Financing-Trading--New-York-_JR044215": {
+    "decision": "exclude",
+    "official": true,
+    "note": "2026-12-24 Gmail已发送相同岗位"
+  }
+}

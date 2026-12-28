@@ -2,7 +2,24 @@
 
 > 目的：任何 agent（Codex、另一个 Claude 等）只读这个仓库就能复刻全部日常产出。
 > **维护规则：流程、脚本、过滤规则、时间、来源有任何改动，必须在同一天更新本文件和仓库里的脚本副本。**
-> 最后更新：2026-12-27
+> 最后更新：2026-12-28
+
+## 2026-12-28 修复与执行约定（与下文冲突时以本节为准）
+
+- Python 日期显式使用 `America/New_York`，不依赖执行主机默认时区；Windows 运行 Python 一律加 `-X utf8`。
+- Git 证书错误使用环境提供的 CA bundle（`http.sslCAInfo` 指向 `SSL_CERT_FILE`），不关闭 TLS 验证；仓库写回可用已连接 GitHub API，分支更新须核对最新 head，保留并发 Windows 提交。
+- 直接在仓库 `cloud/` 工作时，无需 `/mnt/project-files`；`cloud/sync_from_project.sh` 在外部项目目录不存在时安全跳过复制。外部镜像根可用 `JOB_RADAR_PROJECT_ROOT` 指定。
+- 去重保留 Unicode；Moka 的 `#/job/<UUID>`、Balyasny 的 `jobReq`、UBS 的 `jobid` 等参数属于岗位身份。只移除跟踪参数；不能将同一招聘入口下的不同岗位折叠。Moka 换招聘入口而 UUID 不变时仍按同岗位已投处理。
+- 2028 届全职 new grad 不因年份自动删除；硬性年份排除针对 Summer 2028/2028 实习。正文若只接受 2028 届及之后毕业生，则另记“毕业窗口不符”，不能误记 Summer 2028。
+- `merge_external.py` 同时读取当天 review，避免已确认的正文排除仍出现在中间合并日报。
+- 最终汇总对 Windows 与云端统一执行岗位类型过滤；中文量化/交易/策略研究参与目标识别。正文未确认的候选保留审计记录并暂缓，不把搜索不到解释成无岗位。
+- 每日网页查询须保存轮换 80 家、完整人工名单与失败公司查询记录；可在 scan 期间查询和准备 review，**必须等待 scan 退出后再 add 或改 jobs.csv**。不要为手工添加再跑完整 scan。
+- Javelin Workable slug 从失效的 `javelin` 改为官网核实的 `javelin-global-commodities`；修复后的单站重试结果单独记入当天日志。
+- ATS/Workday 对 404 等永久 HTTP 错误不反复重试，429/5xx 继续退避；stdout 逐公司写进度。
+- `fetch_jobs.py scan` 新版额外写 `cloud/job-search/daily/source_health_<date>.json`，保留完整源错误及 Workday 站点失败信息。代码变更前启动的旧进程仍执行旧版；本次若只剩旧 stdout 的汇总警告，要注明具体逐站状态未完整保留，不能据此虚构站点成功。
+- 同日邮件已存在时，`daily/new_<date>.md`保留当天全量并标明已发部分；补发正文另存`daily/email_<date>_catchup.txt`，不得重发已发岗位。
+- Gmail Sent 是发送去重真源。读取可见历史纯文本正文，恢复 `sent_history.json` 缺失的真实 message ID/日期/CSV；准备好的正文不算已发送。发信前再次查询当天标题，已有当天邮件只补尚未发送的新行。
+- 当天 Windows `new_<date>.md` 内的 LinkedIn/Handshake 状态也必须核对；LinkedIn checkpoint 不重试绕过。独立 `linkedin_<date>.md` 缺失与嵌入源已阻断分别记录。
 
 ## 2026-12-27 接手更新（与下文冲突时以本节为准）
 
@@ -81,7 +98,7 @@
     filtered_log.csv                    # 过滤日志（不入库，运行生成）
     daily/今日新增_<date>.md, 今日新增_<date>_合并.md, email_<date>.txt
 ```
-在别的环境复刻：`sudo ln -s $PWD/cloud /mnt/project-files`（脚本里有硬编码的 `/mnt/project-files` 路径），Python 3.11+，只用标准库。
+在别的环境复刻：在仓库根执行 `python3 -X utf8 cloud/job-search/scripts/fetch_jobs.py scan`；Python 3.11+，只用标准库。配置与数据路径相对 `cloud/`，不需要符号链接。
 
 ## 4. 每日步骤（云端，按顺序）
 
@@ -92,7 +109,7 @@
    - `fetch_jobs.py next-batch --n 80` 取今天轮到的 80 家公司，搜 2027 intern / off-cycle / graduate / new grad（QR、QT、trader、commodity、strats）。
    - `manual_watch.md` 里的公司每天全搜一遍；另外搜新加坡、香港、内地量化校招。
    - 找到的用 `fetch_jobs.py add --company X --title Y --location Z --url U [--region R] [--type intern|fulltime] [--posted D]` 加入。PhD only 的不加。
-   - 然后再跑一次 `scan` 和 `report`，确保对新加入的再做 Simplify 去重。
+   - scan 完整退出后再 add；运行 `report`、`merge_external.py`、`finalize_daily.py` 做最终 Simplify 与历史发送去重。不要重复完整 scan。
 4. **正文核对**：对今天要列出的每个岗位打开官方链接，查学历/资格。不符合（PhD only、只招本科 rising junior 等）→ `fetch_jobs.py status <链接或id前缀> skip --note "原因(正文核对)"`。打不开的写"正文未核对"。
 5. `fetch_jobs.py report` → `daily/今日新增_<date>.md`（按地区的完整清单 + 末尾「扫描日志」）。
 6. `python3 job-search/scripts/merge_external.py --date <date>` → `daily/今日新增_<date>_合并.md`（LinkedIn 48h、radar、Boards、Handshake 节；与 scan 结果同公司同岗位只列一次；每条去重 vs Simplify，丢弃都有原因）。
@@ -146,4 +163,4 @@
 
 ## 10. TODO
 
-- [ ] Windows 端脚本（run_daily.bat、push_daily.ps1、quant-radar 修改、boards_hk.py、LinkedIn/Handshake 扫描脚本、计划任务 XML）复制到 `windows/` 并写 `windows/README.md`（不含任何密码/cookie）。
+- [x] 仓库已有 Windows 端镜像与 `windows/README.md`；镜像存在不代表当天原计划任务健康，仍需逐次核对源状态。

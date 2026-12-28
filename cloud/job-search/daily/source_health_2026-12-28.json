@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-28",
+  "scan_exit_code": 0,
+  "legacy_stdout": "daily/scan_2026-12-28.log",
+  "new_in_store": 7,
+  "total_tracked_after_scan": 871,
+  "source_errors": [],
+  "source_warnings": [
+    "quantradar public feed HTTP 404",
+    "Javelin old slug HTTP 404; fixed slug single-board retry succeeded (8 location rows)"
+  ],
+  "raw_fetch_count": null,
+  "raw_fetch_count_note": "旧版进程未记录每源原始抓取总数，不能用过滤日志条数冒充",
+  "workday": "配置的站点/查询执行结束，最终stdout没有Workday失败警告；单词查询每词最多60条，不等于整站全量",
+  "windows_new": "new_2026-12-28.md",
+  "windows_linkedin_file": "missing",
+  "windows_linkedin_embedded": "BLOCKED checkpoint; stopped",
+  "windows_handshake": "1 card extracted; Banner Bank excluded by body risk/experience",
+  "last_run": "2026-12-28 13:11",
+  "coverage_complete": false,
+  "ended_utc": "2026-12-28T06:27:27.745185+00:00"
+}

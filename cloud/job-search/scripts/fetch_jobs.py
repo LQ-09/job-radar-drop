@@ -13,7 +13,12 @@ Usage:
   python3 fetch_jobs.py add  --company X --title Y --location Z --url U [--region R] [--source web]
   python3 fetch_jobs.py status <id-prefix|url> <new|interested|applied|skip|oa|interview|rejected|offer|closed> [--note ...]
 """
-import time, argparse, csv, datetime as dt, hashlib, json, os, re, sys, urllib.request
+import time, argparse, csv, datetime as dt, hashlib, json, os, re, sys, urllib.request, urllib.error
+from zoneinfo import ZoneInfo
+from urllib.parse import urlparse, parse_qs, urlencode
+
+def local_day():
+    return dt.datetime.now(ZoneInfo("America/New_York")).date()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROJECT_ROOT = os.path.dirname(ROOT)
@@ -39,7 +44,7 @@ SOURCES = {
 STRONG = re.compile(r"quant\w*\s+(research|researcher|trad|strat|analyst|investment)|\btrader\b|trading|"
                     r"commodit|\bstrats?\b|strategist|algorithm\w* develop|sales\s*(and|&)\s*trading|"
                     r"global markets|\bmarkets\b.*(analyst|programme|program|intern)|structur|derivativ|"
-                    r"systematic", re.I)
+                    r"systematic|量化|交易|策略研究|商品", re.I)
 HARD_EXCLUDE = re.compile(r"\bsenior\b|\bsr\.?\b|vice president|\bvp\b|director|\bmanager\b|principal|"
                           r"\blead\b|\bhead\b|sports|operations|\bops\b|actuar|audit|compliance|accounting|"
                           r"\btax\b|legal|recruit|\bhr\b|fpga|hardware|infrastructure|support|"
@@ -112,7 +117,7 @@ def phd_only(title):
 def role_ok(title):
     if re.search(r'\bassociate\b', title, re.I):
         return False
-    if S2028.search(title) and not re.search(r"\b2027\b", title):  # Ling 2026-12-01: no Summer 2028 roles
+    if S2028.search(title) and re.search(r"summer|intern|暑期", title, re.I):  # Ling 2026-12-01: no Summer 2028 roles
         return False
     if phd_only(title):  # Ling: skip roles that are PhD-only
         return False
@@ -129,6 +134,17 @@ def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "job-scan"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read().decode("utf-8")
+
+
+def canonical_url(url):
+    p = urlparse(url)
+    if p.hostname in ('www.google.com', 'google.com') and p.path == '/url':
+        url = parse_qs(p.query).get('q', parse_qs(p.query).get('url', ['']))[0]
+        p = urlparse(url)
+    tracking = {'gh_src', 'source', 'src', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'trackingId', 'iis', 'mode', 'ats'}
+    query = {k: v for k, v in sorted(parse_qs(p.query).items()) if k not in tracking}
+    fragment = p.fragment if ('/job/' in p.fragment or '/careers/' in p.fragment or 'position' in p.fragment) else ''
+    return p._replace(query=urlencode(query, doseq=True), fragment=fragment).geturl().rstrip('/')
 
 
 def mk_id(*parts):
@@ -323,6 +339,7 @@ def from_ats(errors):
         if kind not in ATS_URL:
             continue
         for company, slug in boards.items():
+            print(f"ats_start={company}", flush=True)
             data = None
             for attempt in range(3):  # 429/502 are transient
                 try:
@@ -330,6 +347,8 @@ def from_ats(errors):
                     break
                 except Exception as e:
                     err = e
+                    if isinstance(e, urllib.error.HTTPError) and e.code not in (429, 500, 502, 503, 504):
+                        break
                     time.sleep(2 * (attempt + 1))
             time.sleep(0.3)
             if data is None:
@@ -375,6 +394,7 @@ def from_workday(errors):
         if key in seen:
             continue
         seen.add(key)
+        print(f"workday_start={b['firm']} site={b['site']}", flush=True)
         base = f"https://{b['tenant']}.{b['wd']}.myworkdayjobs.com"
         api = f"{base}/wday/cxs/{b['tenant']}/{b['site']}/jobs"
         failed = False
@@ -390,7 +410,7 @@ def from_workday(errors):
                         break
                     except Exception as e:
                         err = e
-                        if "Tunnel connection failed" in str(e):
+                        if "Tunnel connection failed" in str(e) or (isinstance(e, urllib.error.HTTPError) and e.code not in (429, 500, 502, 503, 504)):
                             break
                 if data is None:
                     errors.append(f"workday {b['firm']}: {err}")
@@ -422,10 +442,13 @@ def from_workday(errors):
 
 
 def scan(args):
-    today = dt.date.today().isoformat()
+    today = local_day().isoformat()
     rows = {} if args.fresh else load()
     found, errors, warnings, down_sources = [], [], [], set()
+    source_health = {}
     for name, url in SOURCES.items():
+        print(f"source_start={name}", flush=True)
+        source_start = len(found)
         try:
             raw = fetch(url)
             if name == "quantradar":
@@ -442,7 +465,9 @@ def scan(args):
                     flagmap = {}
                     errors.append(f"{name} readme: {e}")
                 found += from_simplify(raw, "intern" if name.endswith("intern") else "new grad", flagmap)
+            source_health[name] = {"status": "ok", "candidates": len(found) - source_start}
         except Exception as e:  # keep going if one source is down
+            source_health[name] = {"status": "failed", "error": str(e)}
             if name == "quantradar":
                 down_sources.add("quantradar")  # optional third-party feed: don't block closure marking for the rest
                 warnings.append(f"quantradar 数据源不可用({e})，本次跳过")
@@ -452,6 +477,9 @@ def scan(args):
     warnings += ["ATS: " + e for e in errors_ats]
     found += from_workday(errors_wd := [])
     warnings += ["Workday: " + e for e in errors_wd[:3]] + ([f"Workday 另有 {len(errors_wd)-3} 个站点失败"] if len(errors_wd) > 3 else [])
+    os.makedirs(DAILY_DIR, exist_ok=True)
+    with open(os.path.join(DAILY_DIR, f"source_health_{today}.json"), "w", encoding="utf-8") as health_file:
+        json.dump({"sources": source_health, "ats_errors": errors_ats, "workday_errors": errors_wd, "warnings": warnings, "errors": errors}, health_file, ensure_ascii=False, indent=2)
     # de-dup same posting listed by several sources
     seen_urls = {r["url"] for r in rows.values()}
     by_key = {}
@@ -548,8 +576,8 @@ def report(args):
     store = load()
     allrows = store.values()
     for r in allrows:  # Ling 2026-12-01: drop Summer 2028 roles (title or URL says 2028, no 2027)
-        if r["status"] == "new" and (S2028.search(r["title"]) or re.search(r"2028", r["url"])) \
-                and not re.search(r"2027", r["title"] + r["url"]):
+        if r["status"] == "new" and S2028.search(r["title"] + " " + r["url"]) \
+                and re.search(r"summer|intern|暑期", r["title"] + " " + r["url"], re.I):
             r["status"], r["notes"] = "skip", "2028暑期项目(Ling不要)"
     save(store)
     rows = [r for r in allrows if r["first_seen"] == d]
@@ -597,7 +625,7 @@ def report(args):
 
 def add(args):
     rows = load()
-    today = dt.date.today().isoformat()
+    today = local_day().isoformat()
     if any(r["url"] == args.url for r in rows.values()):
         print("exists"); return
     jid = "w-" + mk_id(args.url)
@@ -618,7 +646,7 @@ def status(args):
     r = hits[0]
     r["status"] = args.status
     if args.status == "applied" and not r["applied_date"]:
-        r["applied_date"] = dt.date.today().isoformat()
+        r["applied_date"] = local_day().isoformat()
     if args.note:
         r["notes"] = (r["notes"] + " | " if r["notes"] else "") + args.note
     save(rows)
@@ -627,7 +655,7 @@ def status(args):
 
 def row_key(r):
     """Same posting under a different URL/source: company + title + first location, normalized."""
-    n = lambda x: re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", (x or "").lower()))
+    n = lambda x: re.sub(r"[^\w]", "", re.sub(r"\(.*?\)", "", (x or "").lower()), flags=re.UNICODE)
     loc = re.split(r"[;,]", r.get("locations", ""))[0]
     loc = re.sub(r"^\s*(nyc|new york city|ny)\s*$", "new york", loc.lower())
     return n(re.sub(r"\b(inc|llc|ltd|lp|group|capital|management|trading)\b", "", r.get("company", "").lower())) + "|" + n(r.get("title")) + "|" + n(loc)
@@ -661,7 +689,7 @@ def load_applied():
     if os.path.exists(APPLIED_CSV):
         with open(APPLIED_CSV, newline="", encoding="utf-8") as f:
             for r in csv.DictReader(f):
-                urls.add((r.get("Job URL") or "").split("?")[0].rstrip("/"))
+                urls.add(canonical_url(r.get("Job URL") or ""))
                 kind = 'intern' if re.search(r'intern|实习', (r.get('job_type') or '') + ' ' + (r.get('Job Title') or ''), re.I) else 'full'
                 pairs.append((_co(r.get("Company Name")), _ti(r.get("Job Title")), kind))
     return urls, pairs
@@ -669,7 +697,12 @@ def load_applied():
 
 def applied_match(r, applied):
     urls, pairs = applied
-    if (r.get("url") or "").split("?")[0].rstrip("/") in urls:
+    if canonical_url(r.get("url") or "") in urls:
+        return True
+    # Moka changes recruitment roots while preserving the exact job UUID.
+    uuid_rx = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+    job_tokens = set(re.findall(uuid_rx, r.get("url", "").lower()))
+    if job_tokens and any(job_tokens & set(re.findall(uuid_rx, u.lower())) for u in urls):
         return True
     c, t = _co(r.get("company")), _ti(r.get("title"))
     kind = 'intern' if re.search(r'intern|实习', (r.get('type') or '') + ' ' + (r.get('title') or ''), re.I) else 'full'
@@ -679,7 +712,7 @@ def applied_match(r, applied):
 def _firm_key(name):
     name = re.sub(r"\(.*?\)", "", name.lower())
     name = re.sub(r"\b(llc|lp|ltd|inc|group|capital|management|trading|securities|partners|technologies|"
-                  r"advisors|strategic|investments?|financial|co|the|us|uk)\b|[^a-z0-9 ]", " ", name)
+                  r"advisors|strategic|investments?|financial|co|the|us|uk)\b|[^\w ]", " ", name)
     return " ".join(name.split())
 
 
@@ -712,7 +745,7 @@ if __name__ == "__main__":
     a.add_argument("--region"); a.add_argument("--type", default="intern")
     a.add_argument("--source", default="web"); a.add_argument("--posted"); a.add_argument("--note")
     rp = sub.add_parser("report")
-    rp.add_argument("--date", default=dt.date.today().isoformat())
+    rp.add_argument("--date", default=local_day().isoformat())
     nb = sub.add_parser("next-batch")
     nb.add_argument("--n", type=int, default=60)
     s = sub.add_parser("status")

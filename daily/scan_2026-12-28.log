@@ -1,0 +1,1 @@
+new=7 total=871 errors=[] warnings=['quantradar 数据源不可用(HTTP Error 404: Not Found)，本次跳过', 'ATS: ats Javelin Global Commodities: HTTP Error 404: Not Found']

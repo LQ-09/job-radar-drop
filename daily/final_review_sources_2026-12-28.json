@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-28",
+  "additional_queries": [
+    "Wells Fargo Retail Fixed Income Trader R-593832",
+    "Javelin Global Commodities 2027 intern graduate trading official",
+    "Dare 8862519 trading 2027 internship",
+    "site:careers.dare.global/jobs/8862519-trading-summer-internship-2027",
+    "site:apply.workable.com/javelin-global-commodities Summer Intern Commodities Trading"
+  ],
+  "evidence": [
+    {
+      "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027",
+      "review": "官网完整正文已读：6周，2027年7-8月，最后或倒数第二学年；今日已由另一封真实邮件发出，不重复。"
+    },
+    {
+      "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/SAINT-LOUIS-MO/Retail-Fixed-Income-Trader_R-593832",
+      "review": "官方索引完整正文：2+年Retail Fixed Income Trading，按经验排除。未因签证排除。"
+    },
+    {
+      "url": "https://apply.workable.com/javelin-global-commodities/",
+      "review": "官网定位到正确slug；公开widget API重试成功8行，全部过滤，交易暑期岗位不在当前接口中。"
+    },
+    {
+      "url": "https://www.luoshu.com/En/join-us",
+      "review": "官网完整正文已读；HTML链接保留Moka精确UUID；冬季和Junior QR与已投UUID一致，夏季与off-cycle为另外两个UUID。"
+    },
+    {
+      "url": "https://www.pandtong.com/brightStudent/",
+      "review": "官网正文已读；本科/研究生暑期量化实习，未标年份，2027档期待确认。"
+    }
+  ]
+}

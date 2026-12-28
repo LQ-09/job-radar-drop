@@ -1,0 +1,19 @@
+{
+  "message_id": "1a2bb5644bf0c131",
+  "date": "2026-12-28",
+  "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\n洛书,2027 Summer Internship Program – Quantitative Trading,\"Shanghai, China\",CN,internship,3296273c-be57-4062-b588-61feefb08492,https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/3296273c-be57-4062-b588-61feefb08492,web,,\n洛书,Off-Cycle Internship – Quantitative Research / Trading,\"Shanghai, China\",CN,internship,27ec3465-43f4-4084-8d99-5911080b521e,https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/27ec3465-43f4-4084-8d99-5911080b521e,web,,\n磐通,Quantitative Market Analysis Summer Intern,\"Shenzhen, China\",CN,internship,,https://www.pandtong.com/brightStudent,web,,\n",
+  "gmail_receipt": {
+    "id": "1a2bb5644bf0c131",
+    "thread_id": "1a2bb5644bf0c131",
+    "label_ids": [
+      "SENT",
+      "Label_6"
+    ],
+    "snippet": null,
+    "history_id": null,
+    "internal_date": null,
+    "payload": null,
+    "size_estimate": null,
+    "classification_label_values": null
+  }
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "s-f5efc1f1",
+    "region": "UK",
+    "company": "Dare",
+    "title": "Trading Summer Internship 2027",
+    "type": "intern",
+    "locations": "London, UK",
+    "url": "https://careers.dare.global/jobs/8862519-trading-summer-internship-2027?ats=teamtailor",
+    "source": "simplify",
+    "date_posted": "2026-12-09",
+    "first_seen": "2026-12-28",
+    "active": "yes",
+    "flags": "",
+    "status": "new",
+    "applied_date": "",
+    "notes": "",
+    "review": {
+      "decision": "include",
+      "official": true,
+      "job_id": "8862519",
+      "note": "官网正文核对：2027年7–8月，6周；大学最后或倒数第二学年，无PhD-only或2年以上经验门槛",
+      "posted_date": ""
+    }
+  },
+  {
+    "id": "w-9b51fae244",
+    "region": "CN",
+    "company": "洛书",
+    "title": "2027 Summer Internship Program – Quantitative Trading",
+    "type": "intern",
+    "locations": "Shanghai, China",
+    "url": "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/3296273c-be57-4062-b588-61feefb08492",
+    "source": "web",
+    "date_posted": "",
+    "first_seen": "2026-12-28",
+    "active": "yes",
+    "flags": "",
+    "status": "new",
+    "applied_date": "",
+    "notes": "官网正文核对：硕士及以上在读；2027年7月初至8月末（暂定），未要求2年以上经验",
+    "review": {
+      "decision": "include",
+      "note": "官网正文核对：硕士及以上在读；2027年7月初至8月末（暂定），未要求2年以上经验",
+      "official": true,
+      "job_id": "3296273c-be57-4062-b588-61feefb08492"
+    }
+  },
+  {
+    "id": "w-8929728d53",
+    "region": "CN",
+    "company": "洛书",
+    "title": "Off-Cycle Internship – Quantitative Research / Trading",
+    "type": "intern",
+    "locations": "Shanghai, China",
+    "url": "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/27ec3465-43f4-4084-8d99-5911080b521e",
+    "source": "web",
+    "date_posted": "",
+    "first_seen": "2026-12-28",
+    "active": "yes",
+    "flags": "",
+    "status": "new",
+    "applied_date": "",
+    "notes": "官网正文核对：STEM在读；每周5天、连续至少4个月；未限定博士或要求2年以上经验",
+    "review": {
+      "decision": "include",
+      "note": "官网正文核对：STEM在读；每周5天、连续至少4个月；未限定博士或要求2年以上经验",
+      "official": true,
+      "job_id": "27ec3465-43f4-4084-8d99-5911080b521e"
+    }
+  },
+  {
+    "id": "w-10da0bab76",
+    "region": "CN",
+    "company": "磐通",
+    "title": "Quantitative Market Analysis Summer Intern",
+    "type": "intern",
+    "locations": "Shenzhen, China",
+    "url": "https://www.pandtong.com/brightStudent/",
+    "source": "web",
+    "date_posted": "",
+    "first_seen": "2026-12-28",
+    "active": "yes",
+    "flags": "",
+    "status": "new",
+    "applied_date": "",
+    "notes": "官网正文核对：本科或研究生，Python/R；常设暑期实习，官网未写项目年份，2027档期待确认",
+    "review": {
+      "decision": "include",
+      "note": "官网正文核对：本科或研究生，Python/R；常设暑期实习，官网未写项目年份，2027档期待确认",
+      "official": true,
+      "job_id": ""
+    }
+  }
+]

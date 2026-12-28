@@ -1,0 +1,362 @@
+[
+  {
+    "company": "洛书",
+    "title": "2027 Winter Internship Program – Quantitative Trading",
+    "url": "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/72546908-f970-4800-bb65-0fdb081b2f38",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投；同一Moka岗位UUID，旧标题为秋招量化交易实习生",
+      "official": true,
+      "job_id": "72546908-f970-4800-bb65-0fdb081b2f38"
+    },
+    "existing": []
+  },
+  {
+    "company": "洛书",
+    "title": "2027 Summer Internship Program – Quantitative Trading",
+    "url": "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/3296273c-be57-4062-b588-61feefb08492",
+    "review": {
+      "decision": "include",
+      "note": "官网正文核对：硕士及以上在读；2027年7月初至8月末（暂定），未要求2年以上经验",
+      "official": true,
+      "job_id": "3296273c-be57-4062-b588-61feefb08492"
+    },
+    "existing": []
+  },
+  {
+    "company": "洛书",
+    "title": "Junior Quantitative Researcher",
+    "url": "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/8ff363f2-1d9a-4036-b985-22347587ff36",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同一Moka岗位UUID",
+      "official": true,
+      "job_id": "8ff363f2-1d9a-4036-b985-22347587ff36"
+    },
+    "existing": []
+  },
+  {
+    "company": "洛书",
+    "title": "Off-Cycle Internship – Quantitative Research / Trading",
+    "url": "https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/27ec3465-43f4-4084-8d99-5911080b521e",
+    "review": {
+      "decision": "include",
+      "note": "官网正文核对：STEM在读；每周5天、连续至少4个月；未限定博士或要求2年以上经验",
+      "official": true,
+      "job_id": "27ec3465-43f4-4084-8d99-5911080b521e"
+    },
+    "existing": []
+  },
+  {
+    "company": "磐通",
+    "title": "Quantitative Market Analysis Summer Intern",
+    "url": "https://www.pandtong.com/brightStudent/",
+    "review": {
+      "decision": "include",
+      "note": "官网正文核对：本科或研究生，Python/R；常设暑期实习，官网未写项目年份，2027档期待确认",
+      "official": true,
+      "job_id": ""
+    },
+    "existing": []
+  },
+  {
+    "company": "Millennium",
+    "title": "Off-Cycle Quant Research Trading Intern, Volatility Arbitrage, 2027, Hong Kong",
+    "url": "https://campusjobs.mlp.com/careers/job/755960235042",
+    "review": {
+      "decision": "exclude",
+      "note": "2026-12-27 Gmail已发送，message_id=1a2b7e4e4a69b81d",
+      "official": true,
+      "job_id": "REQ-32269"
+    },
+    "existing": []
+  },
+  {
+    "company": "D. E. Shaw",
+    "title": "Quantitative Researcher Intern (New York) – Summer 2027",
+    "url": "https://www.deshaw.com/careers/quantitative-researcher-intern-new-york-summer-2027-5890",
+    "review": {
+      "decision": "exclude",
+      "note": "2026-12-09 Gmail已发送同一5890岗位；官网正文已核对",
+      "official": true,
+      "job_id": "5890"
+    },
+    "existing": []
+  },
+  {
+    "company": "Brevan Howard",
+    "title": "2027 Summer Internship Program – Trading, Singapore",
+    "url": "https://careers.brevanhoward.com/gb/en/job/JR101587/2027-Summer-Internship-Program-Trading-Singapore",
+    "review": {
+      "decision": "exclude",
+      "note": "官网正文明确岗位已招满/filled",
+      "official": true,
+      "job_id": "JR101587"
+    },
+    "existing": []
+  },
+  {
+    "company": "Capula",
+    "title": "2027 Trading and Research Summer Internship",
+    "url": "https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已有Quant Trading and Research Intern，12-05 Gmail已有Trading and Research Intern；同项目不重复",
+      "official": true,
+      "job_id": "A15A62A8BE"
+    },
+    "existing": []
+  },
+  {
+    "company": "Fenix One",
+    "title": "Trader",
+    "url": "https://www.fenix-one.com/careers",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同一雇主交易员岗位（Junior Trader - MCF-2026-1690540），官网为常设同类岗位",
+      "official": true,
+      "job_id": ""
+    },
+    "existing": []
+  },
+  {
+    "company": "Graviton",
+    "title": "Graduate Central Execution Trader",
+    "url": "https://job-boards.greenhouse.io/globalcampus/jobs/8805466002",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同名岗位旧board编号8862376002，官网Campus为同岗位镜像",
+      "official": true,
+      "job_id": "8805466002"
+    },
+    "existing": []
+  },
+  {
+    "company": "Graviton",
+    "title": "Quantitative Researcher - 2027 Graduates",
+    "url": "https://job-boards.greenhouse.io/globalcampus/jobs/8805553002",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已有Quantitative Researcher (Singapore)全职，按同公司同岗位不重复；Campus与主board8899670002为同名镜像",
+      "official": true,
+      "job_id": "8805553002"
+    },
+    "existing": []
+  },
+  {
+    "company": "Y-Intercept",
+    "title": "Quantitative Researcher Intern",
+    "url": "https://www.y-intercept.org/careers/quantitative-researcher-intern/",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同名岗位4000160201",
+      "official": true,
+      "job_id": ""
+    },
+    "existing": []
+  },
+  {
+    "company": "Onyx Capital Group",
+    "title": "Graduate Trader - 2027 Cohorts",
+    "url": "https://www.onyxcapitalgroup.com/careers/apply",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投Graduate Trader，旧官方Workable ID 0AD579CC5A，同项目不重复",
+      "official": true,
+      "job_id": ""
+    },
+    "existing": []
+  },
+  {
+    "company": "Banner Bank",
+    "title": "Quantitative Analyst (Hybrid - WA)",
+    "url": "https://app.joinhandshake.com/job-search/12293947",
+    "review": {
+      "decision": "exclude",
+      "note": "正文核对：压力测试、信用/市场risk模型；要求4年以上SQL/R/PowerBI经验，排除risk及经验不符",
+      "official": true,
+      "job_id": "12293947"
+    },
+    "existing": []
+  },
+  {
+    "company": "Balyasny Asset Management",
+    "title": "Quantitative Researcher (Off Cycle Internship)",
+    "url": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher--Off-Cycle-Internship-_REQ8058",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投Quant Research Off Cycle；官网详情打开CSS Error，未声称完整正文已核对",
+      "official": true,
+      "job_id": "REQ8058"
+    },
+    "existing": []
+  },
+  {
+    "company": "Balyasny Asset Management",
+    "title": "Quantitative Analyst - Macro & Commodities Investment Teams (Summer Internship)",
+    "url": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro---Commodities-Investment-Teams--Summer-Internship-_REQ8477",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同一REQ8477",
+      "official": true,
+      "job_id": "REQ8477"
+    },
+    "existing": []
+  },
+  {
+    "company": "Balyasny Asset Management",
+    "title": "Quantitative Analyst - Macro Investment Team (Summer Internship)",
+    "url": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Analyst---Macro-Investment-Team--Summer-Internship-_REQ8453",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同一REQ8453",
+      "official": true,
+      "job_id": "REQ8453"
+    },
+    "existing": []
+  },
+  {
+    "company": "Balyasny Asset Management",
+    "title": "Quantitative Researcher - Systematic, Multi-Asset Arbitrage (Summer Internship)",
+    "url": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Systematic--Multi-Asset-Arbitrage--Summer-Internship-_REQ8461",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投Quantitative Researcher - Quantitative Strategies及Multi-Asset Arbitrage；官网详情CSS Error",
+      "official": true,
+      "job_id": "REQ8461"
+    },
+    "existing": []
+  },
+  {
+    "company": "Balyasny Asset Management",
+    "title": "Quantitative Researcher - Risk (Summer Internship)",
+    "url": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Researcher---Risk--Summer-Internship-_REQ8478",
+    "review": {
+      "decision": "exclude",
+      "note": "risk；官方索引正文为PhD学生，且Simplify已有Quant Researcher - Risk",
+      "official": true,
+      "job_id": "REQ8478"
+    },
+    "existing": []
+  },
+  {
+    "company": "AXQ Capital",
+    "title": "Quantitative Research Intern (PhD, Summer 2027)",
+    "url": "https://job-boards.greenhouse.io/axq/jobs/6181069004",
+    "review": {
+      "decision": "exclude",
+      "note": "PhD-only，官方正文要求PhD在读",
+      "official": true,
+      "job_id": "6181069004"
+    },
+    "existing": [
+      {
+        "id": "s-553e936d",
+        "first_seen": "2026-10-21",
+        "status": "new"
+      }
+    ]
+  },
+  {
+    "company": "Dodge & Cox",
+    "title": "2027 Trading Strategy Associate",
+    "url": "https://dodgeandcox.wd5.myworkdayjobs.com/dodgecox/job/XMLNAME-2027-Trading-Strategy-Associate_R0000661",
+    "review": {
+      "decision": "exclude",
+      "note": "Associate及以上",
+      "official": true,
+      "job_id": "R0000661"
+    },
+    "existing": []
+  },
+  {
+    "company": "Dymon Asia Capital",
+    "title": "Quantitative Research Internship — Systematic Futures",
+    "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
+    "review": {
+      "decision": "include",
+      "note": "官网正文核对：Summer 2027，本硕博；毕业窗口2027-12至2028-12，无2年以上经验门槛；签证不用于筛除",
+      "official": true,
+      "job_id": "4010070201"
+    },
+    "existing": [
+      {
+        "id": "s-e9b7ba96",
+        "first_seen": "2026-12-01",
+        "status": "new"
+      }
+    ]
+  },
+  {
+    "company": "Garda Capital Partners",
+    "title": "Trading Analyst Intern, Mortgages",
+    "url": "https://www.gardacp.com/ja/careers/6179468004/",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同一6179468004；官网正文已核对为Summer 2027",
+      "official": true,
+      "job_id": "6179468004"
+    },
+    "existing": []
+  },
+  {
+    "company": "Verition Fund Management",
+    "title": "2027 Investment Internship (APAC)",
+    "url": "https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5264435007",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已有Investment Team Intern，按同公司同项目同义岗位去重",
+      "official": true,
+      "job_id": "5264435007"
+    },
+    "existing": []
+  },
+  {
+    "company": "明汯投资",
+    "title": "量化研究实习生（2027实习）",
+    "url": "https://join.mhfunds.com/index/position/7684214234682575158/detail",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同一7684214234682575158；官网正文动态页无可读内容",
+      "official": true,
+      "job_id": "7684214234682575158"
+    },
+    "existing": []
+  },
+  {
+    "company": "顽岩资产",
+    "title": "量化策略研究员-27年暑期训练营实习",
+    "url": "https://recruit.wanyantech.com/campus/position/7703771250967841065/detail",
+    "review": {
+      "decision": "exclude",
+      "note": "官网索引正文核对：只面向2028届及之后毕业生，Ling 2027-12毕业不符；不是Summer2028项目",
+      "official": true,
+      "job_id": "7703771250967841065"
+    },
+    "existing": []
+  },
+  {
+    "company": "诚奇",
+    "title": "量化研究实习（CTA方向/股票方向）",
+    "url": "https://www.cqfunds.com/trainee/96.html",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投同一官方URL；正文核对为常设实习，每周至少3天",
+      "official": true,
+      "job_id": ""
+    },
+    "existing": []
+  },
+  {
+    "company": "姚泾河",
+    "title": "Quantitative Research Intern",
+    "url": "https://www.yaojingriver.com/tplsys/list-69.html",
+    "review": {
+      "decision": "exclude",
+      "note": "Simplify已投Quantitative Research Intern (72c741b9-0611-43ad-96f6-8af3efe00036)；官网仅招聘入口未恢复具体岗位正文",
+      "official": true,
+      "job_id": ""
+    },
+    "existing": []
+  }
+]
