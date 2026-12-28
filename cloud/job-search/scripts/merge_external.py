@@ -115,8 +115,8 @@ SENIOR = re.compile(r'\bAVP\b|assistant vice president|\bVP\b|vice president|\bd
 
 def keep(r):
     t = r['title']
-    if re.search(r'\bassociate\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', t, re.I):
-        return False, 'Associate及以上或资深岗位'
+    if re.search(r'\bavp\b|assistant vice president|\bmd\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', t, re.I):
+        return False, 'Associate以上或资深岗位'
     if FJ.S2028.search(t) and not re.search(r'\b2027\b', t):
         return False, '2028暑期项目(Ling不要)'
     if SENIOR.search(t) and not re.search(r'summer|intern|graduate|campus|analyst program', t, re.I):
