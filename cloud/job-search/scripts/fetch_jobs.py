@@ -18,7 +18,7 @@ from zoneinfo import ZoneInfo
 from urllib.parse import urlparse, parse_qs, urlencode
 
 def local_day():
-    return dt.datetime.now(ZoneInfo("America/New_York")).date()
+    return dt.datetime.now(ZoneInfo("Asia/Shanghai")).date()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROJECT_ROOT = os.path.dirname(ROOT)
@@ -88,8 +88,8 @@ S2028 = re.compile(r"\b2028\b|summer\s*'?28\b", re.I)
 
 def title_reason(title):
     """Why role_ok() rejects a title ("" if it passes)."""
-    if re.search(r'\bassociate\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', title, re.I):
-        return 'Associate及以上或资深岗位'
+    if re.search(r'\bavp\b|assistant vice president|\bmd\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', title, re.I):
+        return 'Associate以上或资深岗位'
     if S2028.search(title) and re.search(r'summer|intern|暑期', title, re.I):
         return "2028暑期项目(Ling不要)"
     if phd_only(title):
@@ -115,7 +115,7 @@ def phd_only(title):
 
 
 def role_ok(title):
-    if re.search(r'\bassociate\b', title, re.I):
+    if re.search(r'\bavp\b|assistant vice president|\bmd\b', title, re.I):
         return False
     if S2028.search(title) and re.search(r"summer|intern|暑期", title, re.I):  # Ling 2026-12-01: no Summer 2028 roles
         return False
