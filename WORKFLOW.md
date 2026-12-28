@@ -2,7 +2,15 @@
 
 > 目的：任何 agent（Codex、另一个 Claude 等）只读这个仓库就能复刻全部日常产出。
 > **维护规则：流程、脚本、过滤规则、时间、来源有任何改动，必须在同一天更新本文件和仓库里的脚本副本。**
-> 最后更新：2026-12-28
+> 最后更新：2026-12-29
+
+## 2026-12-29 职级与时间更新（优先于所有旧约定）
+
+- Associate、Summer Associate、Quant Associate 均允许；排除更高职级 AVP/Assistant Vice President、VP/Vice President、Director/MD、Head、Principal，以及既有 senior/经验门槛。其他岗位类型、risk、PhD-only、已投/已发规则保持生效。
+- 重新核对旧规则仅因 Associate 被排除的候选；旧 skip 或 review 不能直接作为永久排除结论，必须重新读正文。
+- ChatGPT 每日任务改为北京时间 Asia/Shanghai 凌晨 03:00 左右，flexible_schedule；目的是避开用户晚间使用时段，不保证平台 5 小时额度重置时间。日报和 Python local_day() 统一使用北京时间。
+- Windows 原生 Python 扫描时间暂时保持不变；凌晨汇总先取最近一次已完成的 Windows 日报/LinkedIn 输出和 LAST_RUN.txt，注明实际源日期及时间并去重。不要因为当天 Windows 扫描尚未运行而漏读前一日最近结果。必要时在 cloud/ 下按汇总日期准备输入副本，并注明原始文件名；不得把旧数据写成当天新扫描。
+- 本地 quant-radar 是主要扫描来源，公共 GitHub 数据源只作补充；公共源 404 与本地运行结果分别报告。
 
 ## 2026-12-28 修复与执行约定（与下文冲突时以本节为准）
 
