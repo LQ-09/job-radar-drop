@@ -1,0 +1,5 @@
+company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline
+Engineers Gate,Quantitative Researcher Intern,NYC,US,internship,8521152,https://job-boards.greenhouse.io/engineersgate/jobs/8521152,simplify,2026-12-29,
+AXQ Capital,2027 校园招聘｜量化研究员,Shanghai,CN,full-time,6147008004,https://job-boards.greenhouse.io/axq/jobs/6147008004,ats,2026-08-19,
+AXQ Capital,「启元计划」2027 暑期实习｜量化研究实习生,Shanghai,CN,internship,5636192004,https://job-boards.greenhouse.io/axq/jobs/5636192004,ats,2025-08-31,
+Morgan Stanley,"Institutional Equity - Prime Brokerage Strat, Associate (New York)","New York, New York, United States of America",US,full-time,JR047766,https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Institutional-Equity---Prime-Brokerage-Strat--Associate--New-York-_JR047766,workday,,

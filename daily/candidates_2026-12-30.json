@@ -1,0 +1,94 @@
+[
+  {
+    "id": "s-135d6293",
+    "region": "US",
+    "company": "Engineers Gate",
+    "title": "Quantitative Researcher Intern",
+    "type": "intern",
+    "locations": "NYC",
+    "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+    "source": "simplify",
+    "date_posted": "2026-12-29",
+    "first_seen": "2026-12-30",
+    "active": "yes",
+    "flags": "",
+    "status": "new",
+    "applied_date": "",
+    "notes": "",
+    "review": {
+      "decision": "include",
+      "note": "Official JD checked: masters students eligible; quantitative research internship in NYC.",
+      "job_id": "8521152",
+      "official": true
+    }
+  },
+  {
+    "id": "a-436c2eee27",
+    "region": "CN",
+    "company": "AXQ Capital",
+    "title": "2027 校园招聘｜量化研究员",
+    "type": "new grad",
+    "locations": "Shanghai",
+    "url": "https://job-boards.greenhouse.io/axq/jobs/6147008004",
+    "source": "ats",
+    "date_posted": "2026-08-19",
+    "first_seen": "2026-12-30",
+    "active": "yes",
+    "flags": "",
+    "status": "new",
+    "applied_date": "",
+    "notes": "",
+    "review": {
+      "decision": "include",
+      "note": "Official JD checked: 2027 graduate quantitative researcher, bachelor or above, Python.",
+      "job_id": "6147008004",
+      "official": true
+    }
+  },
+  {
+    "id": "a-2d05422031",
+    "region": "CN",
+    "company": "AXQ Capital",
+    "title": "「启元计划」2027 暑期实习｜量化研究实习生",
+    "type": "new grad",
+    "locations": "Shanghai",
+    "url": "https://job-boards.greenhouse.io/axq/jobs/5636192004",
+    "source": "ats",
+    "date_posted": "2025-08-31",
+    "first_seen": "2026-12-30",
+    "active": "yes",
+    "flags": "",
+    "status": "new",
+    "applied_date": "",
+    "notes": "",
+    "review": {
+      "decision": "include",
+      "note": "Official JD checked: quantitative research internship June 28–September 3 2027, bachelor or above.",
+      "job_id": "5636192004",
+      "official": true
+    }
+  },
+  {
+    "id": "w-3be8842fa1",
+    "region": "US",
+    "company": "Morgan Stanley",
+    "title": "Institutional Equity - Prime Brokerage Strat, Associate (New York)",
+    "type": "new grad",
+    "locations": "New York, New York, United States of America",
+    "url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Institutional-Equity---Prime-Brokerage-Strat--Associate--New-York-_JR047766",
+    "source": "workday",
+    "date_posted": "",
+    "first_seen": "2026-12-30",
+    "active": "yes",
+    "flags": "",
+    "status": "new",
+    "applied_date": "",
+    "notes": "",
+    "review": {
+      "decision": "include",
+      "note": "Official Workday JD checked: 2+ years developing applications at college or work, not hard professional experience; quantitative strat.",
+      "job_id": "JR047766",
+      "official": true
+    }
+  }
+]

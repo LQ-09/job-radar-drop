@@ -1,0 +1,21 @@
+{
+  "browser": "iab",
+  "date": "2026-12-30",
+  "coverage_complete": false,
+  "sources": [
+    {
+      "source": "LinkedIn",
+      "query": "US quantitative researcher OR quantitative trader OR quant strategist; past 2 days, page 1; two detail pages retained",
+      "status": "partial",
+      "read": 2
+    },
+    {
+      "source": "Handshake",
+      "query": "quantitative research trading; newest; 666 results; first page visible excerpt",
+      "status": "partial",
+      "read": 10
+    }
+  ],
+  "rows": [],
+  "pending": []
+}

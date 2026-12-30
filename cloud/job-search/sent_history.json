@@ -163,5 +163,20 @@
     "message_id": "1a2bb5644bf0c131",
     "date": "2026-12-28",
     "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\n洛书,2027 Summer Internship Program – Quantitative Trading,\"Shanghai, China\",CN,internship,3296273c-be57-4062-b588-61feefb08492,https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/3296273c-be57-4062-b588-61feefb08492,web,,\n洛书,Off-Cycle Internship – Quantitative Research / Trading,\"Shanghai, China\",CN,internship,27ec3465-43f4-4084-8d99-5911080b521e,https://app.mokahr.com/social-recruitment/luoshu/192102?locale=en-US#/job/27ec3465-43f4-4084-8d99-5911080b521e,web,,\n磐通,Quantitative Market Analysis Summer Intern,\"Shenzhen, China\",CN,internship,,https://www.pandtong.com/brightStudent,web,,\n"
+  },
+  {
+    "message_id": "1a2c076f9ad4d569",
+    "date": "2026-12-29",
+    "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\r\nTerraForm Power,\"Intern, Energy Trading Analyst\",\"New York, NY\",US,internship,,,LinkedIn,,"
+  },
+  {
+    "message_id": "1a2be2dc66208c96",
+    "date": "2026-12-29",
+    "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\nRBC Capital Markets,\"Associate Front Office Quantitative Analyst - Commodities, Capital Markets (London)\",\"London, United Kingdom of Great Britain and Northern Ireland\",UK,full-time,R-0000195529,https://jobs.rbc.com/ca/en/job/R-0000195529/Associate-Front-Office-Quantitative-Analyst-Commodities-Capital-Markets-London,workday,2026-12-17,2026-12-31\nSociete Generale,Internship - Equity Derivatives Quantitative Pricing,New York,US,internship,26000MO2,https://careers.societegenerale.com/en/job-offers/internship-equity-derivatives-quantitative-pricing-26000MO2-en,web,2026-10-26,\nGoldman Sachs,2027 | APEJ | Singapore | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Associate,Singapore,SG,internship,170601,https://higher.gs.com/roles/170601,web,,\n"
+  },
+  {
+    "message_id": "1a2c5909d32d5457",
+    "date": "2026-12-30",
+    "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\nEngineers Gate,Quantitative Researcher Intern,NYC,US,internship,8521152,https://job-boards.greenhouse.io/engineersgate/jobs/8521152,simplify,2026-12-29,\nAXQ Capital,2027 校园招聘｜量化研究员,Shanghai,CN,full-time,6147008004,https://job-boards.greenhouse.io/axq/jobs/6147008004,ats,2026-08-19,\nAXQ Capital,「启元计划」2027 暑期实习｜量化研究实习生,Shanghai,CN,internship,5636192004,https://job-boards.greenhouse.io/axq/jobs/5636192004,ats,2025-08-31,\nMorgan Stanley,\"Institutional Equity - Prime Brokerage Strat, Associate (New York)\",\"New York, New York, United States of America\",US,full-time,JR047766,https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Institutional-Equity---Prime-Brokerage-Strat--Associate--New-York-_JR047766,workday,,\n"
   }
 ]
