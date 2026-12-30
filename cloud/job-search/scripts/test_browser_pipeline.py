@@ -82,7 +82,7 @@ class BrowserPipelineTests(unittest.TestCase):
             history_path.write_text(json.dumps(history), encoding='utf-8')
             result = json.loads(run('finalize_daily.py', '--date', DAY))
             self.assertEqual(result['listed'], 0)
-            self.assertEqual((repo / f'daily/email_{DAY}.txt').read_text(encoding='utf-8'), 'No new jobs')
+            self.assertEqual((repo / f'daily/email_{DAY}.txt').read_text(encoding='utf-8'), 'Incomplete scan - do not send')
 
 
 if __name__ == '__main__':

@@ -61,10 +61,6 @@ def main():
                 sent_urls.add(canonical(r['official_apply_url']))
             if r.get('company') and r.get('title'):
                 sent_keys.add(identity(r))
-    prior_urls = set()
-    for p in list(REPO.glob('new_*.md')) + list(outdir.glob('new_*.md')):
-        if p.name[4:14] < day:
-            prior_urls.update(canonical(u.rstrip(').,')) for u in re.findall(r'https?://[^\s|]+', p.read_text(encoding='utf-8')))
     store = F.load()
     candidates = [dict(r) for r in store.values() if r['first_seen'] == day]
     li, rd = M.find(f'linkedin_{day}*.md'), M.find(f'new_{day}.md')
@@ -102,7 +98,7 @@ def main():
             why = '中介/猎头'
         elif F.applied_match(r, applied):
             why = '已在Simplify投过'
-        elif u in sent_urls or key in sent_keys or u in prior_urls:
+        elif u in sent_urls or key in sent_keys:
             why = '此前日报已列/已发送，不重复'
         elif u in seen_urls or key in seen_keys:
             why = '跨来源重复'
@@ -154,6 +150,10 @@ def main():
     lines += ['## 扫描日志', '', f'- 最终候选输入 {len(candidates)} 条；列出 {len(listed)} 条；本阶段过滤 {len(drops)} 条。',
               '- Windows ATS抓取数与云端源状态见 run_<date>.md；过滤全量记录见 cloud/job-search/filtered_log.csv。',
               '- ' + handshake.lstrip('# '), '']
+    health_path = ROOT / 'daily' / f'source_health_{day}.json'
+    health = json.loads(health_path.read_text(encoding='utf-8')) if health_path.exists() else {}
+    partial = not (browser_health and browser_health.get('coverage_complete') and health.get('sources')) or any(health.get(k) for k in ('errors','warnings','ats_errors','workday_errors'))
+    lines += [f'- Inputs: {li and Path(li).name}, {rd and Path(rd).name}', f'- Browser/public sources incomplete: {partial}', str(health.get('errors', [])), str(health.get('warnings', []))]
     counts = collections.Counter(r['reason'] for r in day_drops)
     lines += [f'- {why}: {count} 条' for why,count in counts.items()]
     lines += ['', '### 被过滤岗位', '']
@@ -162,7 +162,7 @@ def main():
             continue
         lines.append(f"- {r['company']} | {r['title']} | {r['location']} | {r['reason']}")
     (outdir / f'new_{day}.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
-    text = 'No new jobs'
+    text = 'Incomplete scan - do not send' if partial else 'No new jobs'
     if listed:
         buf = io.StringIO(newline='')
         w = csv.DictWriter(buf, fieldnames=FIELDS, lineterminator='\n')

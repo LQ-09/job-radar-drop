@@ -28,9 +28,17 @@ NON_TARGET = re.compile(r'engineering|technology|software|developer|operations|c
 
 def find(pattern):
     c = []
-    for d in (ROOT, f'{JS}/linkedin', f'{JS}/windows'):
+    for d in (os.path.dirname(ROOT), ROOT, f'{JS}/linkedin', f'{JS}/windows'):
         c += glob.glob(f'{d}/{pattern}')
-    return max(c, key=os.path.getmtime) if c else None
+    match = re.fullmatch(r'(linkedin_|new_)([0-9-]{10})(.*)', pattern)
+    if not c and match:
+        prefix, day, suffix = match.groups()
+        for directory in (os.path.dirname(ROOT), ROOT, f'{JS}/linkedin', f'{JS}/windows'):
+            for file in glob.glob(f'{directory}/{prefix}????-??-??{suffix}'):
+                stamp = os.path.basename(file)[len(prefix):len(prefix)+10]
+                if re.fullmatch(r'\d{4}-\d{2}-\d{2}', stamp) and stamp < day:
+                    c.append(file)
+    return max(c, key=lambda f: (os.path.basename(f).split('_')[1][:10], os.path.getmtime(f))) if c else None
 
 
 def browser_rows(day):

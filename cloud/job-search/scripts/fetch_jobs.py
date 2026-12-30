@@ -132,7 +132,7 @@ def role_ok(title):
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": "job-scan"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=20) as r:
         return r.read().decode("utf-8")
 
 
@@ -377,7 +377,7 @@ WD_QUERIES = ["intern", "graduate", "quant", "trader"]  # server-side keyword se
 
 def _wd_post(url, body):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"User-Agent": "job-scan", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=20) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
@@ -389,6 +389,19 @@ def from_workday(errors):
     except Exception as e:
         errors.append(f"workday_boards.json: {e}")
         return out
+    from concurrent.futures import ThreadPoolExecutor
+    groups = {}
+    for b in boards:
+        groups.setdefault(b["tenant"], []).append(b)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for rows, failures in pool.map(_tenant_scan, groups.values()):
+            out.extend(rows)
+            errors.extend(failures)
+    return out
+
+
+def _tenant_scan(boards):
+    out, seen, errors = [], set(), []
     for b in boards:
         key = (b["tenant"], b["site"])
         if key in seen:
@@ -405,7 +418,7 @@ def from_workday(errors):
                 data = None
                 for attempt in range(3):
                     try:
-                        time.sleep(6 * (attempt + 1))
+                        time.sleep(3 * (attempt + 1))
                         data = _wd_post(api, {"limit": 20, "offset": offset, "searchText": q})
                         break
                     except Exception as e:
@@ -416,7 +429,7 @@ def from_workday(errors):
                     errors.append(f"workday {b['firm']}: {err}")
                     if "Tunnel connection failed" in str(err):  # domain not allowed in the cloud network policy: skip every board
                         errors.append("workday 域名被云环境网络策略拦截(*.myworkdayjobs.com)，本次整体跳过")
-                        return out
+                        return out, errors
                     failed = True
                     break
                 posts = data.get("jobPostings", [])
@@ -438,7 +451,7 @@ def from_workday(errors):
                                 "url": f"{base}/en-US/{b['site']}{path}", "source": "workday", "date_posted": ""})
                 if offset + 20 >= data.get("total", 0) or not posts:
                     break
-    return out
+    return out, errors
 
 
 def scan(args):
