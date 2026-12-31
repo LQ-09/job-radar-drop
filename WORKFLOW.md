@@ -1,6 +1,8 @@
 ## 2026-12-30 — Daily recovery
 Start public scan first. On Windows Schannel credential failure use git -c http.sslBackend=openssl fetch origin with certificate checks enabled. Workday scans up to six tenants concurrently, serial within each tenant. Check source_health after exit. Merge reads repository-root Windows files and falls back to the latest prior date. Reconcile Gmail Sent into sent_history.json before finalizing. Raw feeds, rejected links and unsent drafts do not prove delivery. Never send the incomplete-scan placeholder. Retry unavailable browser sources separately, preserve dated historical inputs, and log gaps including manual searches. Do not advance the company rotation until checked.
 
+The former public `mrzero0000boiii/quant-radar` JSON endpoint is retired (404). It is no longer a cloud scan source and is not retried; local Windows/custom radar exports remain the authoritative radar supplement and are merged separately. Web rotation must not be suppressed by stale `.radar_firms.json` coverage metadata.
+
 # Ling 找工作流程 · 完整操作手册 (WORKFLOW.md)
 
 > 目的：任何 agent（Codex、另一个 Claude 等）只读这个仓库就能复刻全部日常产出。
