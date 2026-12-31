@@ -37,8 +37,8 @@ SOURCES = {
     "vansh_intern": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
     "vansh_newgrad": "https://raw.githubusercontent.com/vanshb03/New-Grad-2027/dev/README.md",
     "speedyapply": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
-    # quant-radar sweeps ~800 firms' ATS boards every 4h
-    "quantradar": "https://raw.githubusercontent.com/mrzero0000boiii/quant-radar/main/data/jobs.json",
+    # The old public quant-radar endpoint is retired (404). Local Windows/custom
+    # radar results are ingested by merge_external.py; do not retry that feed.
 }
 
 STRONG = re.compile(r"quant\w*\s+(research|researcher|trad|strat|analyst|investment)|\btrader\b|trading|"
@@ -457,17 +457,14 @@ def _tenant_scan(boards):
 def scan(args):
     today = local_day().isoformat()
     rows = {} if args.fresh else load()
-    found, errors, warnings, down_sources = [], [], [], set()
-    source_health = {}
+    found, errors, warnings, down_sources = [], [], [], {"quantradar"}
+    source_health = {"quantradar": {"status": "delegated", "detail": "retired public endpoint; use local Windows/custom radar"}}
     for name, url in SOURCES.items():
         print(f"source_start={name}", flush=True)
         source_start = len(found)
         try:
             raw = fetch(url)
-            if name == "quantradar":
-                found += from_quantradar(raw)
-                json.dump(sorted(json.loads(raw)["meta"]["firms"]), open(os.path.join(ROOT, ".radar_firms.json"), "w"))
-            elif name == "nuft":
+            if name == "nuft":
                 found += from_nuft(raw)
             elif name.startswith(("vansh", "speedy")):
                 found += from_mdtable(raw, "new grad" if "newgrad" in name else "intern", name.split("_")[0])
@@ -481,11 +478,7 @@ def scan(args):
             source_health[name] = {"status": "ok", "candidates": len(found) - source_start}
         except Exception as e:  # keep going if one source is down
             source_health[name] = {"status": "failed", "error": str(e)}
-            if name == "quantradar":
-                down_sources.add("quantradar")  # optional third-party feed: don't block closure marking for the rest
-                warnings.append(f"quantradar 数据源不可用({e})，本次跳过")
-            else:
-                errors.append(f"{name}: {e}")
+            errors.append(f"{name}: {e}")
     found += from_ats(errors_ats := [])
     warnings += ["ATS: " + e for e in errors_ats]
     found += from_workday(errors_wd := [])
@@ -734,11 +727,7 @@ def next_batch(args):
     uni = json.load(open(os.path.join(ROOT, "companies.json"), encoding='utf-8'))
     uni.pop("_note", None)
     items = [(cat, reg, c) for cat, regs in uni.items() for reg, cs in regs.items() for c in cs]
-    # quant-radar already sweeps these firms' boards every 4h, so only web-search the rest
-    rp = os.path.join(ROOT, ".radar_firms.json")
-    if os.path.exists(rp):
-        covered = [_firm_key(f) for f in json.load(open(rp))]
-        items = [it for it in items if not any(k and _firm_key(it[2]).startswith(k) for k in covered)]
+    # Do not suppress web searches using stale public quant-radar coverage metadata.
     state_path = os.path.join(ROOT, ".rotation.json")
     pos = json.load(open(state_path))["pos"] if os.path.exists(state_path) else 0
     batch = [items[(pos + i) % len(items)] for i in range(min(args.n, len(items)))]
