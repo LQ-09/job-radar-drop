@@ -1933,8 +1933,8 @@
   "tried": 16
  },
  "Freepoint Commodities": {
-  "checked_at": "2026-11-30T05:05:09.429721+00:00",
-  "method": "careers-page",
+  "checked_at": "2026-12-31T05:05:02.762364+00:00",
+  "method": "hint",
   "sources": [
    "workday:freepoint/Freepoint_Commodities/wd12"
   ],
