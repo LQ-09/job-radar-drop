@@ -1,0 +1,24 @@
+{
+  "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/AMER-Trading---Manager-II---MUSA_10081600-WD-1": {
+    "decision": "include",
+    "note": "Official MUFG Workday listing; title is USD Vanilla Options Trader, New York.",
+    "official": true,
+    "job_id": "w-787b2e6613",
+    "posted_date": ""
+  },
+  "https://mlp.wd5.myworkdayjobs.com/en-US/campuspublicmicrosite/job/London/XMLNAME-2027-Quantitative-Researcher-Intern--London--6-Month-Internship-_REQ-30702": {
+    "decision": "exclude",
+    "note": "已在 Simplify 投递去重",
+    "official": true
+  },
+  "https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-asia/": {
+    "decision": "exclude",
+    "note": "已在 Simplify 投递去重",
+    "official": true
+  },
+  "https://www.deshaw.com/careers/quantitative-researcher-intern-new-york-summer-2027-5890": {
+    "decision": "exclude",
+    "note": "此前日报已列/已发送去重",
+    "official": true
+  }
+}

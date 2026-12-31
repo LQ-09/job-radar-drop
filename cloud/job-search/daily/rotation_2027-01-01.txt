@@ -1,0 +1,80 @@
+US	hedge_fund_quant	TSY Capital
+US	hedge_fund_quant	Time Seventeen
+US	hedge_fund_quant	Torchcast AI
+US	hedge_fund_quant	Trillium
+US	hedge_fund_quant	Waterfall Asset Management
+US	hedge_fund_quant	WizardQuant
+US	hedge_fund_quant	XY Capital
+US	hedge_fund_quant	Xantium
+US	hedge_fund_quant	Yubo Trading
+US	hedge_fund_quant	Zero Plus Derivatives
+UK	hedge_fund_quant	Man Group / Man AHL
+UK	hedge_fund_quant	Winton
+UK	hedge_fund_quant	G-Research
+UK	hedge_fund_quant	Qube Research & Technologies
+UK	hedge_fund_quant	Squarepoint Capital
+UK	hedge_fund_quant	Marshall Wace
+UK	hedge_fund_quant	Capula Investment Management
+UK	hedge_fund_quant	Brevan Howard
+UK	hedge_fund_quant	Rokos Capital
+UK	hedge_fund_quant	Millennium London
+UK	hedge_fund_quant	Balyasny London
+UK	hedge_fund_quant	Citadel London
+UK	hedge_fund_quant	Two Sigma London
+UK	hedge_fund_quant	Point72 London
+UK	hedge_fund_quant	ExodusPoint London
+UK	hedge_fund_quant	Schonfeld London
+UK	hedge_fund_quant	Aspect Capital
+UK	hedge_fund_quant	GSA Capital
+UK	hedge_fund_quant	Quadrature Capital
+UK	hedge_fund_quant	Lynx Asset Management
+UK	hedge_fund_quant	Systematica Investments
+UK	hedge_fund_quant	Cantab (GAM Systematic)
+UK	hedge_fund_quant	Fasanara Capital
+UK	hedge_fund_quant	LMR Partners
+UK	hedge_fund_quant	Eisler Capital
+UK	hedge_fund_quant	BlueCrest Capital
+UK	hedge_fund_quant	Caxton London
+UK	hedge_fund_quant	Kirkoswald
+UK	hedge_fund_quant	Gemsstock
+UK	hedge_fund_quant	Sona Asset Management
+UK	hedge_fund_quant	Jain Global London
+UK	hedge_fund_quant	Verition London
+UK	hedge_fund_quant	Hudson Bay London
+UK	hedge_fund_quant	Pharo
+UK	hedge_fund_quant	Alpha Sciences
+UK	hedge_fund_quant	Florin Court
+UK	hedge_fund_quant	Blackstone Alternative (Quant)
+UK	hedge_fund_quant	Unigestion
+UK	hedge_fund_quant	Crabel London
+UK	hedge_fund_quant	Oxford Asset Management
+UK	hedge_fund_quant	Brummer & Partners
+UK	hedge_fund_quant	Graham London
+UK	hedge_fund_quant	Dymon London
+UK	hedge_fund_quant	Walleye London
+UK	hedge_fund_quant	Garda London
+UK	hedge_fund_quant	Tudor London
+UK	hedge_fund_quant	Element London
+UK	hedge_fund_quant	Capstone London
+UK	hedge_fund_quant	Jump Capital London
+SG	hedge_fund_quant	Millennium Singapore
+SG	hedge_fund_quant	Balyasny Singapore
+SG	hedge_fund_quant	Point72 Singapore
+SG	hedge_fund_quant	Citadel Singapore
+SG	hedge_fund_quant	Dymon Asia
+SG	hedge_fund_quant	Quantedge Capital
+SG	hedge_fund_quant	Hosking Partners
+SG	hedge_fund_quant	Squarepoint Singapore
+SG	hedge_fund_quant	QRT Singapore
+SG	hedge_fund_quant	WorldQuant Singapore
+SG	hedge_fund_quant	Graviton
+SG	hedge_fund_quant	Grasshopper
+SG	hedge_fund_quant	Arrowpoint
+SG	hedge_fund_quant	Segantii (SG)
+SG	hedge_fund_quant	ExodusPoint Singapore
+SG	hedge_fund_quant	Schonfeld Singapore
+SG	hedge_fund_quant	Capula Singapore
+SG	hedge_fund_quant	Brevan Howard Singapore
+SG	hedge_fund_quant	Marshall Wace Singapore
+SG	hedge_fund_quant	LMR Singapore
+SG	hedge_fund_quant	Garda Singapore

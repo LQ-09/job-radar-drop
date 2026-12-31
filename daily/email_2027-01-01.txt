@@ -1,0 +1,2 @@
+company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline
+MUFG,USD Vanilla Options Trader,"New York, NY",US,full-time,w-787b2e6613,https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/AMER-Trading---Manager-II---MUSA_10081600-WD-1,workday,,

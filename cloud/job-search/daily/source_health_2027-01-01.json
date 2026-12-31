@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "quantradar": {
+      "status": "delegated",
+      "detail": "retired public endpoint; use local Windows/custom radar"
+    },
+    "simplify_intern": {
+      "status": "ok",
+      "candidates": 120
+    },
+    "simplify_newgrad": {
+      "status": "ok",
+      "candidates": 57
+    },
+    "nuft": {
+      "status": "ok",
+      "candidates": 39
+    },
+    "vansh_intern": {
+      "status": "ok",
+      "candidates": 16
+    },
+    "vansh_newgrad": {
+      "status": "ok",
+      "candidates": 14
+    },
+    "speedyapply": {
+      "status": "ok",
+      "candidates": 0
+    }
+  },
+  "ats_errors": [],
+  "workday_errors": [],
+  "warnings": [],
+  "errors": []
+}

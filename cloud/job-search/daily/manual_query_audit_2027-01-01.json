@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "started_utc": "2026-12-31T19:45:09Z",
+  "source": "chat_search_web_run",
+  "queries": [
+    "Millennium Management 2027 quant trading internship jobs official careers",
+    "Citadel 2027 quantitative researcher intern official careers",
+    "Two Sigma 2027 quant research intern official careers",
+    "DE Shaw Balyasny 2027 quantitative trading internship official careers",
+    "site:balyasny.com careers 2027 quantitative intern",
+    "site:citadel.com/careers/details 2027 quantitative intern",
+    "site:twosigma.com/careers 2027 quantitative research intern",
+    "site:deshaw.com/careers quantitative researcher intern 2027"
+  ],
+  "required_watch": ["Millennium", "Citadel", "Two Sigma", "DE Shaw", "Balyasny"],
+  "verified_official_candidates": [
+    {"company":"Millennium", "title":"2027 Quantitative Researcher Intern, London (6 Month Internship)", "url":"https://mlp.wd5.myworkdayjobs.com/en-US/campuspublicmicrosite/job/London/XMLNAME-2027-Quantitative-Researcher-Intern--London--6-Month-Internship-_REQ-30702"},
+    {"company":"Citadel", "title":"Quantitative Research Analyst Intern - BS/MS (Asia)", "url":"https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-asia/"},
+    {"company":"Citadel", "title":"Quantitative Research Analyst Intern - BS/MS (Europe)", "url":"https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/"},
+    {"company":"Two Sigma", "title":"Quant Research internships", "url":"https://www.twosigma.com/careers/internships/"},
+    {"company":"D. E. Shaw", "title":"Quantitative Researcher Intern (New York) - Summer 2027", "url":"https://www.deshaw.com/careers/quantitative-researcher-intern-new-york-summer-2027-5890"}
+  ],
+  "balyasny": {"status":"no_verified_official_result_in_search", "included_as_gap":true},
+  "coverage_complete": false,
+  "notes": "Manual web results are independent supplements; no LinkedIn/Handshake browser success is inferred. Candidates require dedup/body review before add."
+}
