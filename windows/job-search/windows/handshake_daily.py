@@ -25,7 +25,7 @@ FRESH = re.compile(r'^(New|Just now|Today|Yesterday|\d+\s*(?:m|min|h|hr)\s*ago|[
 REGION = [('US', r'\b(?:[A-Z]{2}|NY|United States|USA|Remote)\b'), ('UK', r'London|England|United Kingdom|\bUK\b|Scotland'),
           ('SG', r'Singapore'), ('HK', r'Hong Kong'), ('CN', r'China|Shanghai|Beijing|Shenzhen')]
 EXTRA_EXCLUDE = re.compile(r'2028|\bsenior\b|\bsr\.?\b|\blead\b|AI trainer|software|engineer|SDET|developer|media|sales|operations|compliance|accounting', re.I)
-TITLE_OK = re.compile(r'quant|trader\b|trading|\bstrats?\b|\bstrategist\b|commodit|structur|derivativ', re.I)
+TITLE_OK = re.compile(r'quant|trader\b|trading|\bstrats?\b|commodit|structur|derivativ', re.I)
 FIELDS = ['company', 'title', 'meta', 'location', 'age', 'region', 'url', 'query']
 
 CARD_JS = """els => els.map(a => {

@@ -1,17 +1,17 @@
 {
  "firms_total": 643,
  "firms_resolved": 230,
- "firms_swept": 225,
- "raw_postings": 28294,
- "relevant": 5831,
- "live": 5965,
- "target_live": 1490,
- "detected_this_run": 153,
- "new_this_run": 103,
+ "firms_swept": 220,
+ "raw_postings": 27693,
+ "relevant": 5753,
+ "live": 5915,
+ "target_live": 1481,
+ "detected_this_run": 105,
+ "new_this_run": 102,
  "baselined_this_run": 0,
- "backfilled_this_run": 50,
- "closed_this_run": 207,
+ "backfilled_this_run": 3,
+ "closed_this_run": 155,
  "baseline_run": false,
  "firms_first_read": [],
- "duration_s": 189.1
+ "duration_s": 827.6
 }
