@@ -1,0 +1,5 @@
+company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline
+Morgan Stanley,"Fixed Income Division - Associate, Structured Rates Options Strategist (London)","London, United Kingdom",UK,full-time,JR048227,https://ms.wd5.myworkdayjobs.com/External/job/London-United-Kingdom/Fixed-Income-Division---Associate--Structured-Rates-Options-Strategist--London-_JR048227,official-web-recovery,,
+Aviva Investors,Multi-Asset Solutions Strategist,"London, UK",UK,full-time,R-176674,https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Multi-Asset-Solutions-Strategist_R-176674-1,official-web-recovery,,
+Schonfeld,Strategist,Singapore,SG,full-time,8522188,https://job-boards.greenhouse.io/schonfeld/jobs/8522188,LinkedIn,,
+Schonfeld,Strategist,Hong Kong,HK,full-time,8522186,https://job-boards.greenhouse.io/schonfeld/jobs/8522186,LinkedIn,,

@@ -30,6 +30,15 @@ class BrowserPipelineTests(unittest.TestCase):
         self.assertFalse(M.keep(dict(src='Handshake', title='Administrative Associate 3'))[0])
         self.assertFalse(M.keep(dict(src='LinkedIn', title='Summer Associate Internship (Credit Risk Analyst)'))[0])
         self.assertFalse(M.keep(dict(src='LinkedIn', title='Quantitative Research VP'))[0])
+        for title in ('Strategist', 'Fixed Income Division - Associate, Structured Rates Options Strategist (London)', 'Quantitative Strategist'):
+            self.assertTrue(F.role_ok(title), title)
+            for source in ('LinkedIn', 'Handshake', 'radar'):
+                self.assertTrue(M.keep(dict(src=source, title=title))[0], (source, title))
+        for title in ('Senior Strategist', 'Risk Strategist', 'VP Strategist', 'PhD-only Strategist'):
+            self.assertFalse(F.role_ok(title), title)
+            self.assertFalse(M.keep(dict(src='LinkedIn', title=title))[0], title)
+        self.assertNotEqual(D.identity(dict(company='Schonfeld', title='Strategist', region='HK')),
+                            D.identity(dict(company='Schonfeld', title='Strategist', region='SG')))
 
     def test_unknown_age_and_reposts_fail_closed(self):
         for value in ('Under 10 applicants', '', '3d ago', 'Reposted 2 hours ago'):
@@ -54,6 +63,9 @@ class BrowserPipelineTests(unittest.TestCase):
             root = scripts.parent
             for name in ('jobs.csv','simplify_applied.csv','sent_history.json'):
                 shutil.copy2(Path(F.ROOT) / name, root / name)
+            # The live sent history may already include this old sample. Isolate
+            # the fixture so the synthetic receipt test is deterministic.
+            (root / 'sent_history.json').write_text('[]', encoding='utf-8')
             (root / 'daily').mkdir()
             shutil.copy2(Path(F.ROOT) / f'daily/review_{DAY}.json', root / f'daily/review_{DAY}.json')
             sample = REPO / f'daily/browser_smoke_input_{DAY}.json'
@@ -83,6 +95,11 @@ class BrowserPipelineTests(unittest.TestCase):
             result = json.loads(run('finalize_daily.py', '--date', DAY))
             self.assertEqual(result['listed'], 0)
             self.assertEqual((repo / f'daily/email_{DAY}.txt').read_text(encoding='utf-8'), 'Incomplete scan - do not send')
+            queue = json.loads((root / 'pending_review.json').read_text(encoding='utf-8'))
+            self.assertTrue(queue, 'unreviewed posting must survive')
+            old_ids = {r['id'] for r in queue}
+            run('finalize_daily.py', '--date', '2026-12-30', '--prepare-review')
+            self.assertTrue(old_ids & {r['id'] for r in json.loads((root / 'pending_review.json').read_text(encoding='utf-8'))})
 
 
 if __name__ == '__main__':

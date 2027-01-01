@@ -9,6 +9,15 @@ The former public `mrzero0000boiii/quant-radar` JSON endpoint is retired (404). 
 > **维护规则：流程、脚本、过滤规则、时间、来源有任何改动，必须在同一天更新本文件和仓库里的脚本副本。**
 > 最后更新：2027-01-01
 
+## 2027-01-01 正文审核与覆盖修复（最高优先级）
+
+- `Strategist`、`Strat`、`Strats` 属量化/交易候选词；不能因为标题未出现 Quant/Trading/Markets 就排除。Associate 同样允许。真实职责、年限、学历、地点、日期、猎头、已投/已发仍需审核；交易岗日常管理交易簿风险不等于 Risk 岗。Workday 搜索加入 strategist/strats。
+- scan 退出并完成 add、浏览器导入及合并后，先运行 `python -X utf8 cloud/job-search/scripts/finalize_daily.py --date YYYY-MM-DD --prepare-review`，再运行 `python -X utf8 cloud/job-search/scripts/fetch_review.py --date YYYY-MM-DD`。读取 `pending_review.json` 与 `daily/legacy_recovery_missing_<date>.json`，逐项补搜官网/ATS；对于可读正文可用 `fetch_review.py --date ... --show-url URL` 实际阅读，不得把 HTTP 成功等同审核成功。查不到时在对应原 URL 的 review 写 `decision=pending`、具体 `status`（HTTP/超时/登录/正文不可读/官方链接未找到/未尝试等）、`note`、实际尝试时间与证据 URL；不得编造尝试。只有正文和条件审核后才写 include/exclude。已核实但尚无真实发送凭据、未完成审核的岗位保留在跨日队列，缺链接的旧误排逐日补搜；优先处理旧 Strategist/Associate 误排和最新候选。已投/已发仍去重。
+- `--prepare-review` 不改日报正文和 jobs.csv；完成实际审核后再执行正常 finalize。当日已有真实发送回执时加 `--supplement`，保留原日报和邮件，只生成未发送新增。没有核实新增且仍有待审核/覆盖缺口时不得发空报。最终报告分开统计实际排除与待正文核实，不宣称后者是不合适岗位。
+- `next-batch --n 80` 现在只预览；完全查完并保存逐公司审计才执行同样参数加 `--advance`。未完成则保留游标。
+- 浏览器清点以本次实际实例为准：只接受 type=iab。缺少实例/工具时，两站标注 blocked，成功页数 0，coverage_complete=false；不得启动 Windows Chrome 作为替代。若 iab 存在，分别验证登录、搜索条件与成功页数；超时后重连一次并分站重试。Gmail 48 小时提醒及官网补搜独立记录，不能计为浏览器成功。导入文件每组提供 `successful_pages`、`scanned_at`、`status`/`error`；未提供证据的旧文件不得声称完整覆盖。
+- 大文件上传必须按完整原始字节计算 Git blob SHA 并核对服务返回 SHA；尤其 `filtered_log.csv` 应在上传前后严格 UTF-8 CSV 读取、核对行数和哈希。若不一致不得移动远端分支；从有效副本恢复，保留所有历史行。每次定时运行先检查最新 Git 分支，防止覆盖不同步的 Windows 更新。
+
 ## 2026-12-29 职级与时间更新（优先于所有旧约定）
 
 - LinkedIn/Handshake 改用 ChatGPT 内置浏览器 iab，visibility=false，不依赖 Windows Chrome 或 CDP 9223。每次定时运行先验证实际会话与搜索结果，跨运行登录状态不能假定持久有效。原 Windows 原生 quant-radar 仍可提供已同步结果。

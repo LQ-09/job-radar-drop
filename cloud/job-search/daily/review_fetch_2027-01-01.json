@@ -1,0 +1,295 @@
+[
+  {
+    "company": "Bank of America",
+    "title": "Associate: Global Research, Commodity Analyst",
+    "url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/New-York/Associate--Global-Research--Commodity-Analyst_26032946",
+    "attempted_at": "2027-01-01T03:25:43.435455+00:00",
+    "status": "body_retrieved_needs_review",
+    "note": "已取到正文，尚需核对职责、学历、年限及地点",
+    "attempted_url": "https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/job/New-York/Associate--Global-Research--Commodity-Analyst_26032946",
+    "body_sha256": "a479bdbe56c11a6c67d3a23c4a26df9a5034ce1c842c8285c6e3c031e49e1406",
+    "body_chars": 4458
+  },
+  {
+    "company": "Neuberger Berman",
+    "title": "Private Markets Deal Coordinator, Co-Investments Analyst/Associate",
+    "url": "https://nb.wd1.myworkdayjobs.com/en-US/NBCareers/job/New-York-NY/Private-Markets-Deal-Coordinator--Co-Investments-Analyst-Associate_R0012869",
+    "attempted_at": "2027-01-01T03:25:43.438317+00:00",
+    "status": "body_retrieved_needs_review",
+    "note": "已取到正文，尚需核对职责、学历、年限及地点",
+    "attempted_url": "https://nb.wd1.myworkdayjobs.com/wday/cxs/nb/NBCareers/job/New-York-NY/Private-Markets-Deal-Coordinator--Co-Investments-Analyst-Associate_R0012869",
+    "body_sha256": "e0ea3de197a9c3507c50fb447660dc8a1cdbb86cdb766302e147ba9e6b737ca6",
+    "body_chars": 6239
+  },
+  {
+    "company": "MUFG",
+    "title": "Associate, Systematic Credit Research Quant",
+    "url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/Associate--Systematic-Credit-Research-Quant_10077420-WD-1",
+    "attempted_at": "2027-01-01T03:25:43.439506+00:00",
+    "status": "fetch_failed",
+    "note": "HTTPError: HTTP Error 429: Too Many Requests",
+    "attempted_url": "https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/job/New-York-NY/Associate--Systematic-Credit-Research-Quant_10077420-WD-1"
+  },
+  {
+    "company": "Goldman Sachs",
+    "title": "Quantitative Strategist Associate Intern - The Core Quantitative Strats",
+    "url": "https://higher.gs.com/roles/175427?type=students",
+    "attempted_at": "2027-01-01T03:25:47.347760+00:00",
+    "status": "body_retrieved_needs_review",
+    "note": "已取到正文，尚需核对职责、学历、年限及地点",
+    "attempted_url": "https://higher.gs.com/roles/175427?type=students",
+    "body_sha256": "7fc4a77112ddc436a7b22a3dfef82639b08167fd4002aa00575e4474f6a4c380",
+    "body_chars": 7453
+  },
+  {
+    "company": "Goldman Sachs",
+    "title": "Quantitative Strategist Associate Intern - The Core Quantitative Strats",
+    "url": "https://higher.gs.com/roles/171535?type=students",
+    "attempted_at": "2027-01-01T03:25:47.518423+00:00",
+    "status": "body_retrieved_needs_review",
+    "note": "已取到正文，尚需核对职责、学历、年限及地点",
+    "attempted_url": "https://higher.gs.com/roles/171535?type=students",
+    "body_sha256": "6bb28f379a2f47f737669480b21c3eb3ddcb24d35328055dd8a70a0a73d3da41",
+    "body_chars": 7477
+  },
+  {
+    "company": "InfiniteQuant",
+    "title": "Quantitative Researcher  - 2027 Summer Internship",
+    "url": "https://www.linkedin.com/jobs/view/4507384379/",
+    "attempted_at": "2027-01-01T03:25:47.921539+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "American Sugar Refining, Inc.",
+    "title": "Analyst, Raw Sugar Trading",
+    "url": "https://www.linkedin.com/jobs/view/4507512996/",
+    "attempted_at": "2027-01-01T03:25:47.921581+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Urban Institute",
+    "title": "Research Assistant – Quantitative (Health, Income, and Benefits Policy Division)",
+    "url": "https://www.linkedin.com/jobs/view/4506513628/",
+    "attempted_at": "2027-01-01T03:25:47.921600+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "EY",
+    "title": "Consultant junior en modélisation quantitative H/F",
+    "url": "https://www.linkedin.com/jobs/view/4506514942/",
+    "attempted_at": "2027-01-01T03:25:47.921614+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Remote Hunter",
+    "title": "Quantitative Research Analyst - Remote",
+    "url": "https://www.linkedin.com/jobs/view/4506519876/",
+    "attempted_at": "2027-01-01T03:25:47.921627+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Talentrift",
+    "title": "Trading Associate",
+    "url": "https://www.linkedin.com/jobs/view/4505389973/",
+    "attempted_at": "2027-01-01T03:25:47.921676+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "ACES",
+    "title": "Hourly Trader",
+    "url": "https://www.linkedin.com/jobs/view/4507396124/",
+    "attempted_at": "2027-01-01T03:25:47.921692+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Alfa AI",
+    "title": "Exotic Equity Derivatives Quantitative Analyst",
+    "url": "https://www.linkedin.com/jobs/view/4505355180/",
+    "attempted_at": "2027-01-01T03:25:47.921703+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Schonfeld",
+    "title": "Strategist",
+    "url": "https://www.linkedin.com/jobs/view/4507503092/",
+    "attempted_at": "2027-01-01T03:25:47.921714+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Schonfeld",
+    "title": "Strategist",
+    "url": "https://www.linkedin.com/jobs/view/4507500190/",
+    "attempted_at": "2027-01-01T03:25:47.921724+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "TF International Securities",
+    "title": "Sales Trader",
+    "url": "https://www.linkedin.com/jobs/view/4506589451/",
+    "attempted_at": "2027-01-01T03:25:47.921733+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "路易达孚(中国)贸易有限责任公司",
+    "title": "Trading Assistant ID216131",
+    "url": "https://www.linkedin.com/jobs/view/4505703864/",
+    "attempted_at": "2027-01-01T03:25:47.921743+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Keyrock",
+    "title": "DeFi Quant Research Intern (Digital Assets Market Making)",
+    "url": "https://www.linkedin.com/jobs/view/4505390026/",
+    "attempted_at": "2027-01-01T03:25:47.921754+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Keyrock",
+    "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
+    "url": "https://www.linkedin.com/jobs/view/4505386284/",
+    "attempted_at": "2027-01-01T03:25:47.921774+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Keyrock",
+    "title": "Quantitative Researcher (CeFi Market Making)",
+    "url": "https://www.linkedin.com/jobs/view/4505395020/",
+    "attempted_at": "2027-01-01T03:25:47.921784+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Boerboel Trading",
+    "title": "Quantitative Trader",
+    "url": "https://www.linkedin.com/jobs/view/4505373057/",
+    "attempted_at": "2027-01-01T03:25:47.921794+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Access Analytix",
+    "title": "Trading Analyst",
+    "url": "https://www.linkedin.com/jobs/view/4506238310/",
+    "attempted_at": "2027-01-01T03:25:47.921804+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Nexxen",
+    "title": "Programmatic Trader",
+    "url": "https://www.linkedin.com/jobs/view/4506265182/",
+    "attempted_at": "2027-01-01T03:25:47.921815+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Maverick Currencies",
+    "title": "Currency Trader - Laredo, TX",
+    "url": "https://www.linkedin.com/jobs/view/4505319446/",
+    "attempted_at": "2027-01-01T03:25:47.921828+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Nexsko Web Pvt. Ltd.",
+    "title": "Trading Specialist",
+    "url": "https://www.linkedin.com/jobs/view/4505089626/",
+    "attempted_at": "2027-01-01T03:25:47.921838+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Rural King",
+    "title": "Commodities Coordinator",
+    "url": "https://www.linkedin.com/jobs/view/4506207821/",
+    "attempted_at": "2027-01-01T03:25:47.921847+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Thurn Partners",
+    "title": "Quant Trader - Low-Latency Quantitative Trading (Futures)",
+    "url": "https://www.linkedin.com/jobs/view/4505337590/",
+    "attempted_at": "2027-01-01T03:25:47.921856+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Marex",
+    "title": "Junior Equity Derivatives Trader (VN3359)",
+    "url": "https://www.linkedin.com/jobs/view/4507340327/",
+    "attempted_at": "2027-01-01T03:25:47.921866+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Keyrock",
+    "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels",
+    "url": "https://www.linkedin.com/jobs/view/4505368919/",
+    "attempted_at": "2027-01-01T03:25:47.921875+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Undisclosed",
+    "title": "Quantitative Developer- Equities | Hedge Fund, London",
+    "url": "https://www.linkedin.com/jobs/view/4507366316/",
+    "attempted_at": "2027-01-01T03:25:47.921884+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Flutter UK & Ireland",
+    "title": "Associate Trading Operations Executive - Exchange",
+    "url": "https://www.linkedin.com/jobs/view/4505557166/",
+    "attempted_at": "2027-01-01T03:25:47.921893+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Longshot Systems",
+    "title": "Sports Betting Trading Analyst",
+    "url": "https://www.linkedin.com/jobs/view/4507022297/",
+    "attempted_at": "2027-01-01T03:25:47.921902+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Maverick Trading",
+    "title": "Entry Level Remote Forex and Crypto Trader - Firm Funded",
+    "url": "https://www.linkedin.com/jobs/view/4505075975/",
+    "attempted_at": "2027-01-01T03:25:47.921912+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Maverick Trading",
+    "title": "Entry Level Remote Stock and Options Trader - Firm Funded",
+    "url": "https://www.linkedin.com/jobs/view/4505077824/",
+    "attempted_at": "2027-01-01T03:25:47.921921+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  },
+  {
+    "company": "Thurn Partners",
+    "title": "Quantitative Developer, Options Trading (C++/Python), Chicago",
+    "url": "https://www.linkedin.com/jobs/view/4505346245/",
+    "attempted_at": "2027-01-01T03:25:47.921931+00:00",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）"
+  }
+]

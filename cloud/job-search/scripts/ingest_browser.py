@@ -64,7 +64,9 @@ def ingest(payload, day):
         if source not in ('LinkedIn', 'Handshake'):
             raise ValueError('Unsupported browser source: ' + source)
         health.append(dict(source=source, query=group.get('query', ''),
-                           status=group.get('status', 'ok'), read=len(group['rows'])))
+                           status=group.get('status', 'ok'), read=len(group['rows']),
+                           successful_pages=group.get('successful_pages', 0),
+                           scanned_at=group.get('scanned_at', ''), error=group.get('error', '')))
         for raw in group['rows']:
             why = ''
             try:
@@ -91,7 +93,9 @@ def ingest(payload, day):
     daily = ROOT / 'daily'
     browser_dir.mkdir(exist_ok=True)
     daily.mkdir(exist_ok=True)
-    out = dict(browser='iab', date=day, coverage_complete=payload.get('coverage_complete', False),
+    complete = (payload.get('coverage_complete', False) and {g['source'] for g in health} == {'LinkedIn', 'Handshake'}
+                and all(g['status'] == 'ok' and g['successful_pages'] > 0 and g['scanned_at'] for g in health) and not pending)
+    out = dict(browser='iab', date=day, instance_available=payload.get('instance_available'), coverage_complete=bool(complete and payload.get('instance_available') is not False),
                sources=health, rows=accepted, pending=pending)
     (browser_dir / f'browser_{day}.json').write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding='utf-8')
     (daily / f'browser_audit_{day}.json').write_text(json.dumps(audit, ensure_ascii=False, indent=2), encoding='utf-8')

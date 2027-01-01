@@ -1,0 +1,28 @@
+{
+  "browser": "iab",
+  "date": "2027-01-01",
+  "instance_available": false,
+  "coverage_complete": false,
+  "sources": [
+    {
+      "source": "LinkedIn",
+      "query": "connection inventory only; search not attempted",
+      "status": "blocked/tools_unavailable",
+      "read": 0,
+      "successful_pages": 0,
+      "scanned_at": "2027-01-01T03:30:16.222465+00:00",
+      "error": "No type=iab instance assigned; only type=cdp listed. No Windows browser used."
+    },
+    {
+      "source": "Handshake",
+      "query": "connection inventory only; search not attempted",
+      "status": "blocked/tools_unavailable",
+      "read": 0,
+      "successful_pages": 0,
+      "scanned_at": "2027-01-01T03:30:16.222465+00:00",
+      "error": "No type=iab instance assigned; only type=cdp listed. No Windows browser used."
+    }
+  ],
+  "rows": [],
+  "pending": []
+}

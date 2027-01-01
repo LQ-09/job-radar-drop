@@ -20,5 +20,359 @@
     "decision": "exclude",
     "note": "此前日报已列/已发送去重",
     "official": true
+  },
+  "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/New-York/Associate--Global-Research--Commodity-Analyst_26032946": {
+    "decision": "exclude",
+    "note": "Official Workday JD requires 3–5 years in investment banking/institutional investing/energy trading.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://ghr.wd1.myworkdayjobs.com/en-US/Lateral-US/job/New-York/Associate--Global-Research--Commodity-Analyst_26032946",
+    "job_id": "26032946",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://nb.wd1.myworkdayjobs.com/en-US/NBCareers/job/New-York-NY/Private-Markets-Deal-Coordinator--Co-Investments-Analyst-Associate_R0012869": {
+    "decision": "exclude",
+    "note": "Official Workday JD requires 3–5 years; private-markets deal coordination rather than QR/QT.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://nb.wd1.myworkdayjobs.com/en-US/NBCareers/job/New-York-NY/Private-Markets-Deal-Coordinator--Co-Investments-Analyst-Associate_R0012869",
+    "job_id": "R0012869",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/Associate--Systematic-Credit-Research-Quant_10077420-WD-1": {
+    "decision": "pending",
+    "status": "fetch_failed",
+    "note": "HTTPError: HTTP Error 429: Too Many Requests",
+    "attempted_at": "2027-01-01T03:25:43.439506+00:00",
+    "attempted_url": "https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/job/New-York-NY/Associate--Systematic-Credit-Research-Quant_10077420-WD-1"
+  },
+  "https://higher.gs.com/roles/175427?type=students": {
+    "decision": "pending",
+    "status": "body_retrieved_needs_review",
+    "note": "已取到正文，尚需核对职责、学历、年限及地点",
+    "attempted_at": "2027-01-01T03:25:47.347760+00:00",
+    "attempted_url": "https://higher.gs.com/roles/175427?type=students"
+  },
+  "https://higher.gs.com/roles/171535?type=students": {
+    "decision": "pending",
+    "status": "body_retrieved_needs_review",
+    "note": "已取到正文，尚需核对职责、学历、年限及地点",
+    "attempted_at": "2027-01-01T03:25:47.518423+00:00",
+    "attempted_url": "https://higher.gs.com/roles/171535?type=students"
+  },
+  "https://www.linkedin.com/jobs/view/4507384379/": {
+    "decision": "pending",
+    "note": "Official employer link not located in targeted search. Public Handshake version of Summer 2027 QR lists 2026-12-24 deadline; cannot prove this LinkedIn listing is same requisition or reopened.",
+    "status": "official_search_incomplete",
+    "official": false,
+    "official_apply_url": "",
+    "job_id": "",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4507512996/": {
+    "decision": "pending",
+    "note": "Targeted official ASR site search did not locate matching job detail; independent board result only.",
+    "status": "official_search_incomplete",
+    "official": false,
+    "official_apply_url": "",
+    "job_id": "",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4506513628/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921600+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4506514942/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921614+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4506519876/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921627+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505389973/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921676+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4507396124/": {
+    "decision": "pending",
+    "note": "Employer careers list confirms Maple Grove Hourly Trader, but exact job detail page/required qualifications not yet confirmed.",
+    "status": "official_search_incomplete",
+    "official": false,
+    "official_apply_url": "https://www.acespower.com/careers/",
+    "job_id": "",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4505355180/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921703+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4507503092/": {
+    "decision": "include",
+    "note": "Official Greenhouse API returned Singapore Emerging Markets/Delta-1 Quant Strategist: derivatives modeling, calibration, pricing and backtests; experience requested but no stated 2+ minimum or PhD-only.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8522188",
+    "job_id": "8522188",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4507500190/": {
+    "decision": "include",
+    "note": "Official Greenhouse API returned Hong Kong Emerging Markets/Delta-1 Quant Strategist: derivatives modeling, calibration, pricing and backtests; experience requested but no stated 2+ minimum or PhD-only.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8522186",
+    "job_id": "8522186",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4506589451/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921733+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505703864/": {
+    "decision": "pending",
+    "note": "Targeted search for Louis Dreyfus Trading Assistant ID216131 did not locate matching employer detail.",
+    "status": "official_search_incomplete",
+    "official": false,
+    "official_apply_url": "",
+    "job_id": "",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4505390026/": {
+    "decision": "pending",
+    "note": "Official Ashby listing found; independent matching descriptions show 2026-12-18 deadline, but confirm current official deadline/reopening before exclusion.",
+    "status": "official_search_incomplete",
+    "official": false,
+    "official_apply_url": "https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313",
+    "job_id": "4cae20e0-f315-4ccb-aa8e-df0e87969313",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4505386284/": {
+    "decision": "exclude",
+    "note": "Official Ashby JD includes London as possible, but application deadline 2026-12-18 is past.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://jobs.ashbyhq.com/keyrock/5dc81385-337e-471a-9269-baa9fc08005d",
+    "job_id": "5dc81385-337e-471a-9269-baa9fc08005d",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4505395020/": {
+    "decision": "pending",
+    "note": "Public LinkedIn responsibilities readable; official Keyrock posting URL not established in search. Confirm official page/eligibility.",
+    "status": "official_search_incomplete",
+    "official": false,
+    "official_apply_url": "",
+    "job_id": "",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4505373057/": {
+    "decision": "pending",
+    "note": "Public LinkedIn description located; employer careers URL not confirmed, role appears geared toward experienced systematic trader teams; no exact experience minimum established.",
+    "status": "official_search_incomplete",
+    "official": false,
+    "official_apply_url": "",
+    "job_id": "",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4506238310/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921804+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4506265182/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921815+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505319446/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921828+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505089626/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921838+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4506207821/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921847+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505337590/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921856+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4507340327/": {
+    "decision": "include",
+    "note": "Official Marex careers body: equity derivatives pricing and book trading; 0–3 years including internships. Gmail Sent 2026-12-30 already includes VN3359; do not send again.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://www.marex.com/careers/career-opportunities/afeefdbf93e501-junior-equity-derivatives-trader-vn3359",
+    "job_id": "VN3359",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4505368919/": {
+    "decision": "exclude",
+    "note": "Official Ashby body describes technology due diligence, prototypes and corporate development, not front-office quant research/trading; matching recruitment descriptions give 2026-12-18 deadline.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://jobs.ashbyhq.com/keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7",
+    "job_id": "d2d0a311-b102-4fda-b537-1a8e926b55c7",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4507366316/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921884+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505557166/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921893+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4507022297/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921902+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505075975/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921912+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505077824/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921921+00:00",
+    "attempted_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505346245/": {
+    "decision": "pending",
+    "status": "official_search_required",
+    "note": "未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）",
+    "attempted_at": "2027-01-01T03:25:47.921931+00:00",
+    "attempted_url": ""
+  },
+  "https://ms.wd5.myworkdayjobs.com/External/job/London-United-Kingdom/Fixed-Income-Division---Associate--Structured-Rates-Options-Strategist--London-_JR048227": {
+    "decision": "include",
+    "note": "Official Workday API body verified: desk strat builds and calibrates structured rates pricing models; relevant practical experience and quantitative degree or equivalent, no specified 2+ years or PhD-only.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://ms.wd5.myworkdayjobs.com/External/job/London-United-Kingdom/Fixed-Income-Division---Associate--Structured-Rates-Options-Strategist--London-_JR048227",
+    "job_id": "JR048227",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://invesco.wd1.myworkdayjobs.com/en-GB/IVZ/job/Hong-Kong-Hong-Kong/Fixed-Income-ETF-Strategist--APAC_R-15485": {
+    "decision": "exclude",
+    "note": "Employer Workday job description requires 8+ years and product commercialization.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://invesco.wd1.myworkdayjobs.com/en-GB/IVZ/job/Hong-Kong-Hong-Kong/Fixed-Income-ETF-Strategist--APAC_R-15485",
+    "job_id": "R-15485",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Investment-Engineer---Parametric_PT-JR038167": {
+    "decision": "exclude",
+    "note": "Employer Workday job description requires 5+ years of relevant experience.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/Investment-Engineer---Parametric_PT-JR038167",
+    "job_id": "PT-JR038167",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Associate-Investment-Strategist--Content-Architecture-_2026-9113": {
+    "decision": "exclude",
+    "note": "Employer Workday description requires 5+ years in related role.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Associate-Investment-Strategist--Content-Architecture-_2026-9113",
+    "job_id": "2026-9113",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Associate-Investment-Strategist--Equity-Product-Specialist-_2026-8906": {
+    "decision": "exclude",
+    "note": "Employer Workday description requires 4–7 years in related role.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Associate-Investment-Strategist--Equity-Product-Specialist-_2026-8906",
+    "job_id": "2026-8906",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite/job/Grovetown-GA/Digital-Transformation-Startegist_JR_31401": {
+    "decision": "exclude",
+    "note": "Employer Workday JD concerns industrial internal application support/digital transformation, not financial quantitative research/trading.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://ksb.wd3.myworkdayjobs.com/KSB_ExternalCareerSite/job/Grovetown-GA/Digital-Transformation-Startegist_JR_31401",
+    "job_id": "JR_31401",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://jobs.rbc.com/ca/en/job/R-0000190011/Fixed-Income-Strategist": {
+    "decision": "exclude",
+    "note": "Official RBC JD requires 8–10 years of fixed income or research experience; financial-advisor support.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://jobs.rbc.com/ca/en/job/R-0000190011/Fixed-Income-Strategist",
+    "job_id": "R-0000190011",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://dodgeandcox.wd5.myworkdayjobs.com/Dodgecox/job/San-Francisco-Office/XMLNAME-2027-Trading-Strategy-Associate_R0000661": {
+    "decision": "exclude",
+    "note": "Already applied in Simplify snapshot 2026-10-07; official recruitment posting recovered. 2 years preferred OR internships accepted, so not an experience-rule exclusion.",
+    "status": "body_reviewed",
+    "official": true,
+    "official_apply_url": "https://dodgeandcox.wd5.myworkdayjobs.com/Dodgecox/job/San-Francisco-Office/XMLNAME-2027-Trading-Strategy-Associate_R0000661",
+    "job_id": "R0000661",
+    "attempted_at": "2027-01-01T03:28:47.513365+00:00"
+  },
+  "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Multi-Asset-Solutions-Strategist_R-176674-1": {
+    "decision": "include",
+    "status": "body_reviewed",
+    "note": "Official Workday API: strategic investment research, asset allocation and portfolio construction; explicitly strong quantitative analytical capability, no direct reports, no specified 2+ year minimum. Multi-asset investment strategist, not pure HFT.",
+    "official": true,
+    "official_apply_url": "https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Multi-Asset-Solutions-Strategist_R-176674-1",
+    "job_id": "R-176674",
+    "attempted_at": "2027-01-01T03:29:50.427520+00:00"
   }
 }

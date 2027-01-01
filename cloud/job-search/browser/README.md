@@ -13,12 +13,15 @@ interactive session does not prove that a separate scheduled run shares it.
    and Newest jobs selection. Current cards are buttons/regions, not necessarily
    job links. Stop on login/checkpoint; never report a parser failure as zero jobs.
 2. Export `{"browser":"iab","coverage_complete":false,"sources":[{"source":
-   "LinkedIn","query":"...","rows":[...]}]}`. Each row has company, title,
+   "LinkedIn","query":"...","status":"ok","successful_pages":2,"scanned_at":"ISO timestamp","rows":[...]}]}`. Each row has company, title,
    location and posted/age. LinkedIn rows also include the visible job ID; the
    importer can normalize raw `lines` and remove duplicate Verified job labels.
    Handshake rows need a job URL read from the selected detail page. No guessed IDs.
 3. Only set coverage_complete=true after all configured searches/pages actually
-   finish. A bounded smoke sample is always false. Preserve missing/failed sources.
+   finish. A bounded smoke sample is always false. Preserve missing/failed sources,
+   with real scan timestamps, successful page counts and actual error text.
+   If no iab is assigned, use status blocked and 0 successful pages for both sites;
+   never create or activate Windows Chrome instead.
 4. Run `python -X utf8 cloud/job-search/scripts/ingest_browser.py INPUT.json
    --date YYYY-MM-DD`. The result is `browser/browser_<date>.json`, consumed by
    both merge_external.py and finalize_daily.py. Raw filtering decisions go to
@@ -28,7 +31,9 @@ interactive session does not prove that a separate scheduled run shares it.
    stores the actual official link, preserving identity query parameters such as
    opportunityId. Unreviewed candidates stay withheld. Social-site URLs are never
    emitted as official application links, even if a review sets official=true.
-6. Run merge_external.py and finalize_daily.py with the Beijing date. Check Gmail
+6. Run merge_external.py and finalize_daily.py --prepare-review with the Beijing date;
+   process the persistent pending_review.json and legacy recovery queue using fetch_review.py
+   and official web searches, then finalize_daily.py without --prepare-review. Check Gmail
    Sent and sent_history.json before any authorized send. These scripts do not
    send messages. Do not create a sent receipt for a dry run.
 

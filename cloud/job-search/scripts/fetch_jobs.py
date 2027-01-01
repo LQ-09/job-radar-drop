@@ -89,15 +89,13 @@ S2028 = re.compile(r"\b2028\b|summer\s*'?28\b", re.I)
 def title_reason(title):
     """Why role_ok() rejects a title ("" if it passes)."""
     if re.search(r'\bavp\b|assistant vice president|\bmd\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', title, re.I):
-        return 'Associate以上或资深岗位'
+        return 'AVP及以上或资深岗位'
     if S2028.search(title) and re.search(r'summer|intern|暑期', title, re.I):
         return "2028暑期项目(Ling不要)"
     if phd_only(title):
         return "PhD-only(Ling不考虑)"
     if re.search(r"\brisk\b", title, re.I):
         return "risk类(Ling不考虑)"
-    if re.search(r"strategist", title, re.I) and not re.search(r"quant|trading|markets", title, re.I):
-        return "Strategist但非量化/交易"
     if role_ok(title):
         return ""
     if HARD_EXCLUDE.search(title):
@@ -122,8 +120,6 @@ def role_ok(title):
     if phd_only(title):  # Ling: skip roles that are PhD-only
         return False
     if re.search(r"\brisk\b", title, re.I):  # Ling: no risk roles at all
-        return False
-    if re.search(r"strategist", title, re.I) and not re.search(r"quant|trading|markets", title, re.I):
         return False
     if re.search(r"algorithm\w* developer", title, re.I) and re.search(r"quant|trading", title, re.I):
         return True  # e.g. HRT "Algorithm Developer (Quant Research & Trading)"
@@ -372,7 +368,7 @@ def from_ats(errors):
 
 
 WORKDAY_PATH = os.path.join(PROJECT_ROOT, 'workday_boards.json')
-WD_QUERIES = ["intern", "graduate", "quant", "trader"]  # server-side keyword search; keeps requests few (Workday rate-limits hard)
+WD_QUERIES = ["intern", "graduate", "quant", "trader", "strategist", "strats"]  # include plain strategist titles at discovery
 
 
 def _wd_post(url, body):
@@ -731,7 +727,8 @@ def next_batch(args):
     state_path = os.path.join(ROOT, ".rotation.json")
     pos = json.load(open(state_path))["pos"] if os.path.exists(state_path) else 0
     batch = [items[(pos + i) % len(items)] for i in range(min(args.n, len(items)))]
-    json.dump({"pos": (pos + len(batch)) % len(items)}, open(state_path, "w"))
+    if args.advance:
+        json.dump({"pos": (pos + len(batch)) % len(items)}, open(state_path, "w"))
     for cat, reg, c in batch:
         print(f"{reg}\t{cat}\t{c}")
 
@@ -750,6 +747,7 @@ if __name__ == "__main__":
     rp.add_argument("--date", default=local_day().isoformat())
     nb = sub.add_parser("next-batch")
     nb.add_argument("--n", type=int, default=60)
+    nb.add_argument("--advance", action="store_true", help="advance only after every company in this batch has been checked")
     s = sub.add_parser("status")
     s.add_argument("key"); s.add_argument("status"); s.add_argument("--note")
     args = p.parse_args()

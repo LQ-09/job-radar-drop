@@ -135,7 +135,7 @@ SENIOR = re.compile(r'\bAVP\b|assistant vice president|\bVP\b|vice president|\bd
 def keep(r):
     t = r['title']
     if re.search(r'\bavp\b|assistant vice president|\bmd\b|\bsenior\b|\bsr\b|\bmanager\b|\blead\b|\bhead\b|\bprincipal\b|\bvp\b|vice president|director', t, re.I):
-        return False, 'Associate以上或资深岗位'
+        return False, 'AVP及以上或资深岗位'
     if FJ.S2028.search(t) and not re.search(r'\b2027\b', t):
         return False, '2028暑期项目(Ling不要)'
     if SENIOR.search(t) and not re.search(r'summer|intern|graduate|campus|analyst program', t, re.I):
@@ -148,7 +148,7 @@ def keep(r):
         if re.search(r'supply chain|solution engineer|dmpk|pharmacology|clinical|funded|day trader|\bforex\b|\bcrypto\b.*\b(trader|bot)\b|trading coach|sports', t, re.I):
             return False, '领英：非目标岗位(Funded Trader/外汇/体育等)'
         why = FJ.title_reason(t)  # 排除词 / 标题不属于目标岗位类型 / risk / PhD-only，与脚本扫描同一套标题过滤
-        if why.startswith('标题不属于') and re.search(r'\bquant(?:itative)?\b|\btrad(?:er|ing)\b|\bstrats?\b', t, re.I) and not FJ.HARD_EXCLUDE.search(t):
+        if why.startswith('标题不属于') and re.search(r'\bquant(?:itative)?\b|\btrad(?:er|ing)\b|\bstrats?\b|\bstrategist\b', t, re.I) and not FJ.HARD_EXCLUDE.search(t):
             why = ''  # 带 quant/trader/strats 且无排除词的领英标题（如 Quantitative Intern、Quant Summer Analyst）保留
         if why:
             return False, '领英：' + why

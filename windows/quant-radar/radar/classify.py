@@ -150,7 +150,7 @@ CATEGORY_RULES: list[tuple[str, re.Pattern]] = [
         r"global markets|capital markets|securities division|flow trading|"
         r"delta one|prime (brokerage|services)|corporate treasury)", re.I)),
     ("strats-risk", re.compile(
-        r"\b(strat\b|strats\b|risk (management|analyst|quant|model)|model (validation|risk)|"
+        r"\b(strat\b|strats\b|strategist\b|risk (management|analyst|quant|model)|model (validation|risk)|"
         r"market risk|credit risk|counterparty risk|valuation|xva|pricing quant|"
         r"financial engineer|derivatives (analyst|quant))", re.I)),
     ("data-science", re.compile(
