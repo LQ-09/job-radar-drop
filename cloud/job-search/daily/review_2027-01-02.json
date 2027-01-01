@@ -1,0 +1,455 @@
+{
+  "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Downers-Grove-Illinois/Thematic---Spec-Strategist_R-12993": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "ETF产品与市场研究职责；官网明确要求10年以上投资管理/研究经验。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://invesco.wd1.myworkdayjobs.com/en-GB/IVZ/job/Downers-Grove-Illinois/Thematic---Spec-Strategist_R-12993"
+  },
+  "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Applied-Mathematician---Electronic-Trading---Quantitative-Finance_JR038439": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "固定收益电子交易/模型研究；直接读取ATS正文 Requirements 明确要求Ph.D.（应用数学、统计、运筹或理论物理）。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Applied-Mathematician---Electronic-Trading---Quantitative-Finance_JR038439"
+  },
+  "https://nb.wd1.myworkdayjobs.com/en-US/NBCareers/job/New-York-NY/Investment-Strategist_R0012752-1": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "真实官网同一 requisition：面向财富顾问与客户的多资产组合构建；要求7年以上金融市场/研究/财富管理经验。恢复旧Strategist误排后按正文年限排除。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://nb.wd1.myworkdayjobs.com/en-US/PWM/job/New-York-NY/Investment-Strategist_R0012752",
+    "official": true,
+    "official_apply_url": "https://nb.wd1.myworkdayjobs.com/en-US/PWM/job/New-York-NY/Investment-Strategist_R0012752",
+    "job_id": "R0012752"
+  },
+  "https://careers.point72.com/CSJobDetail?jobCode=IVS-0015517&locale=English&location=Hong+Kong+%7C+Tokyo": {
+    "decision": "include",
+    "status": "verified_body",
+    "note": "2027 12周暑期亚洲交易台（股票及衍生品执行交易）；交易记录、市场与流量研究；在读学位及GPA 3.2，未规定从业年限。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://careers.point72.com/CSJobDetail?jobCode=IVS-0015517&locale=English&location=Hong+Kong+%7C+Tokyo",
+    "official": true,
+    "official_apply_url": "https://careers.point72.com/CSJobDetail?jobCode=IVS-0015517&locale=English&location=Hong+Kong+%7C+Tokyo",
+    "job_id": "IVS-0015517"
+  },
+  "https://akunacapital.com/careers/job/8016687/": {
+    "decision": "include",
+    "status": "verified_body",
+    "note": "期权做市团队：生产交易策略、定价、执行逻辑、市场信号；技术专业本科/硕士/PhD皆可，明确无需金融市场经验。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://akunacapital.com/careers/job/8016687/",
+    "official": true,
+    "official_apply_url": "https://akunacapital.com/careers/job/8016687/",
+    "job_id": "8016687"
+  },
+  "https://www.linkedin.com/jobs/view/4505703963/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "股票交易/执行研究；官方职位要求5年以上全球股票交易或执行研究经验。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://empower.wd12.myworkdayjobs.com/PanAgora/job/MA-Boston---PanAgora/Trader--Equity-Trading_R0062177",
+    "official": true,
+    "official_apply_url": "https://empower.wd12.myworkdayjobs.com/PanAgora/job/MA-Boston---PanAgora/Trader--Equity-Trading_R0062177",
+    "job_id": "R0062177"
+  },
+  "https://www.linkedin.com/jobs/view/4484118018/": {
+    "decision": "include",
+    "status": "verified_body",
+    "note": "QIS股票组合构建：组合优化、系统化交易指令和执行、组合研究；定量本科优先，行业经验1–2年（最低1年）而非最低2年。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://higher.gs.com/roles/186423?gh_src=Innovation+Bay+job+board",
+    "official": true,
+    "official_apply_url": "https://higher.gs.com/roles/186423",
+    "job_id": "186423"
+  },
+  "https://www.linkedin.com/jobs/view/4490853136/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "投资级信用/利率交易，读取匹配职责和资格的公开JD，固定收益/金融服务最低2年。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://builtin.com/job/asset-management-investment-grade-trader-associate/12693816",
+    "official": true,
+    "official_apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794633",
+    "job_id": "210794633"
+  },
+  "https://www.linkedin.com/jobs/view/4421241777/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "ExxonMobil官方正文显示实体能源买卖与供应平衡，未显示完整最低年限/学历资格；另一个Graduate Trader岗位已投，不混为同一岗位。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-System-Trader-TX-77389/1390289200/",
+    "official": true,
+    "official_apply_url": "https://jobs.exxonmobil.com/ExxonMobil/job/Spring-System-Trader-TX-77389/1390289200/",
+    "job_id": "1390289200"
+  },
+  "https://www.linkedin.com/jobs/view/4500673851/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "官方职责是经纪顾问与零售客户呼叫中心订单、交易修正及咨询支持而非目标自营/QT；本科优先、相关经纪资格。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://lplfinancial.wd1.myworkdayjobs.com/en-US/external/job/Tempe/Equity-Options-Trader_R-052953-1",
+    "official": true,
+    "official_apply_url": "https://lplfinancial.wd1.myworkdayjobs.com/en-US/external/job/Tempe/Equity-Options-Trader_R-052953-1",
+    "job_id": "R-052953-1"
+  },
+  "https://www.linkedin.com/jobs/view/4505763052/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "搜索到公开转载描述：组合绩效、风险因子与风险分析，量化学历和程序技能；没有匹配现行官网岗位详情，且是否为独立风险岗位未明确。 本次再次限定官方域名搜索，未返回结果。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://emploive.com/jobs/11662901/portfolio-analyst-two-sigma"
+  },
+  "https://www.linkedin.com/jobs/view/4491387821/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "官网2027年6–8月组合/证券研究，资格要求到2027暑期为rising senior（本科升大四），非当前硕士。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://ci.wd3.myworkdayjobs.com/CORIENT_EXTERNAL_CAREER-SITE/job/US-MA-Boston-1-Post-Office-2400/Individual-Equity-Strategy-Intern--Summer-2027-_JR5861",
+    "official": true,
+    "official_apply_url": "https://ci.wd3.myworkdayjobs.com/CORIENT_EXTERNAL_CAREER-SITE/job/US-MA-Boston-1-Post-Office-2400/Individual-Equity-Strategy-Intern--Summer-2027-_JR5861",
+    "job_id": "JR5861"
+  },
+  "https://www.linkedin.com/jobs/view/4500264552/": {
+    "decision": "include",
+    "status": "verified_body",
+    "note": "官网核实2027 Markets QR研究与策略部署，量化本科/硕士、2027-12至2028-08毕业；该ID已在Simplify投过且12月10日已发。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038",
+    "official": true,
+    "official_apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038",
+    "job_id": "210774038"
+  },
+  "https://www.linkedin.com/jobs/view/4500267502/": {
+    "decision": "exclude",
+    "status": "applied_duplicate",
+    "note": "历史Simplify快照同公司、纽约、完全同名Macro Credit Trading Desk – Analyst，2026-09-28 APPLIED；官方Oracle匹配ID210809158，正文打开不可读。按已投唯一性去除，不因正文缺失排除。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809158",
+    "official": true,
+    "official_apply_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809158",
+    "job_id": "210809158"
+  },
+  "https://www.linkedin.com/jobs/view/4506582801/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "TF同名不同LinkedIn ID历史正文是行业研究，尚未定位本次具体岗位官方详情，不将旧不同ID的要求作为当前证据。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.tfisec.com/contactUs/"
+  },
+  "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/Associate--Systematic-Credit-Research-Quant_10077420-WD-1": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "Workday API HTTP429，但官方搜索索引实际呈现职责和Required Qualifications，系统化信用研究量化岗明确要求PhD。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/New-York-NY/Associate--Systematic-Credit-Research-Quant_10077420-WD-1"
+  },
+  "https://higher.gs.com/roles/175427?type=students": {
+    "decision": "include",
+    "status": "verified_body",
+    "note": "2027暑期Associate，Core Quantitative Strats：利用数学、编程构建量化模型，Core服务多个职能（并非特定Risk-only岗位）；要求advanced degree，列举MBA/PhD/JD/MD/LLM等非穷尽示例，未明确限定博士或最低工作年限。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://higher.gs.com/roles/175427?type=students",
+    "official": true,
+    "official_apply_url": "https://higher.gs.com/roles/175427?type=students",
+    "job_id": "175427"
+  },
+  "https://higher.gs.com/roles/171535?type=students": {
+    "decision": "include",
+    "status": "verified_body",
+    "note": "2027暑期Associate，Core Quantitative Strats：利用数学、编程构建量化模型，Core服务多个职能（并非特定Risk-only岗位）；要求advanced degree，列举MBA/PhD/JD/MD/LLM等非穷尽示例，未明确限定博士或最低工作年限。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://higher.gs.com/roles/171535?type=students",
+    "official": true,
+    "official_apply_url": "https://higher.gs.com/roles/171535?type=students",
+    "job_id": "171535"
+  },
+  "https://www.linkedin.com/jobs/view/4507384379/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "官网同类QR实习SmartRecruiters ID744000147161390已在Simplify投过；公开校招正文实为HFT/市场做市，硕士或博士。Handshake和学校平台截止日期不同，不能确认当前LinkedIn ID为未投新职位。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://careerservices.fas.harvard.edu/jobs/infinitequant-quantitative-researcher-internship-summer-2027/",
+    "official": true,
+    "official_apply_url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000147161390-quantitative-researcher-internship-summer-2027",
+    "job_id": "744000147161390"
+  },
+  "https://www.linkedin.com/jobs/view/4506513628/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "官方职位为健康、收入及福利政策的数据研究，资格包含公共政策/公共卫生/统计等本科，非金融量化/交易。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Research-Assistant---Quantitative--Health--Income--and-Benefits-Policy-Division-_R-801655"
+  },
+  "https://www.linkedin.com/jobs/view/4506514942/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "阅读EY官网原文，实为FAAS风险与金融会计咨询团队，工作含风险建模与验证，且地点法国；非目标金融交易/量化。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://careers.ey.com/ey/job/Consultant-junior-en-mod%C3%A9lisation-quantitative-HF/1469783033/"
+  },
+  "https://www.linkedin.com/jobs/view/4506519876/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "官网自述为岗位发现平台、会把求职者导向真实雇主；转载JD未披露实际雇主，非直聘岗位。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.remotehunter.com/"
+  },
+  "https://www.linkedin.com/jobs/view/4505389973/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "公开转载正文显示交易工具与2026-12至2027-06毕业要求；雇主官网详情无法定位，岗位实际发布者未验证。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://getfirsthire.com/jobs/trading-associate-talentrift-austin-f8da1022185fb3bd72cb7b93965abbd9b6eaad179b6bd20fe007ec4ea341140d"
+  },
+  "https://www.linkedin.com/jobs/view/4507396124/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "搜索ACEs官方招聘主页及公开转载，未找到本次精确岗位官网详情/完整资格。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.acespower.com/careers/"
+  },
+  "https://www.linkedin.com/jobs/view/4505355180/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "搜索到发布方的招聘业务说明：为投行、券商、S&T客户招募候选人；具体职位系第三方招聘者而非实际交易雇主。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://ph.linkedin.com/jobs/view/recruitment-researcher-resourcer-investment-banking-at-alfa-ai-4487815292"
+  },
+  "https://www.linkedin.com/jobs/view/4506589451/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "搜索到TF历史同名销售交易岗位及官网联系页，无法定位当前ID对应官网JD；不能用历史职位的资格替代。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.tfisec.com/contactUs/"
+  },
+  "https://www.linkedin.com/jobs/view/4505703864/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "LDC 官网有两条上海Trading Assistant，分别5–8年与1–3年；尚未确认ID216131对应哪一个，故不据此排除或纳入。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://jobs.smartrecruiters.com/LouisDreyfusCompany/744000145451495-trading-assistant"
+  },
+  "https://www.linkedin.com/jobs/view/4505395020/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "相近LinkedIn ID公开正文接受强MSc毕业生并研究CeFi做市，但本次ID和官网ATS未确认；避免把另一卡片作为本岗位。 本次再次限定官方域名搜索，未返回结果。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://uk.linkedin.com/jobs/view/quantitative-researcher-cefi-market-making-at-keyrock-4505395008"
+  },
+  "https://www.linkedin.com/jobs/view/4505373057/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "精确ID搜索找到公开LinkedIn卡片但仅有公司介绍，无本次职责及学历年限完整正文或官网详情。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://uk.linkedin.com/jobs/view/quantitative-trader-at-boerboel-trading-4505373057"
+  },
+  "https://www.linkedin.com/jobs/view/4506238310/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "相近历史JD有1年工作经验及本科，实际交易对象为secondary markets；当前ID正文及雇主官网详情未找到。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.linkedin.com/jobs/view/trading-analyst-at-access-analytix-4456001421"
+  },
+  "https://www.linkedin.com/jobs/view/4506265182/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "公开JD为DSP数字广告活动投放优化和客户管理，要求广告技术及1年客户管理；非金融交易。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://jobs.evolc.com/job/nexxen-programmatic-trader-ve2t7"
+  },
+  "https://www.linkedin.com/jobs/view/4505319446/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "Maverick Currencies官方说明为资金账户/training模式，非受雇量化交易岗位。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://maverickcurrencies.com/learn-more-application"
+  },
+  "https://www.linkedin.com/jobs/view/4505089626/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "搜到不同地区、不同标题Nexsko Trading Assistant历史广告；没有当前美国Trading Specialist的可读完整正文或雇主官网。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4506207821/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "Rural King官方职位类别Merchandising，采购供应商报价、商品目录和库存，非交易台。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://careers-ruralking.icims.com/jobs/44250/commodity-coordinator/job?in_iframe=1"
+  },
+  "https://www.linkedin.com/jobs/view/4505337590/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "原始JD转载描述为未披露的leading global quantitative trading firm；Thurn官网确认招聘中介，非直聘。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.thurnpartners.com/about"
+  },
+  "https://www.linkedin.com/jobs/view/4507366316/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "公开匿名职位描述含证券主数据管理且匿名招聘，实际雇主及官网未知；不足以确认资格或直接招聘。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://uk.linkedin.com/jobs/view/quantitative-developer-equities-hedge-fund-london-at-undisclosed-4490421684"
+  },
+  "https://www.linkedin.com/jobs/view/4505557166/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "官方正文为Sportsbook/Exchange博彩运营，负责市场创建、客户体验与问题处理，兼职，不属于金融交易。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://careers.flutteruki.com/search-jobs/jr141859/associate-trading-operations-executive-exchange/"
+  },
+  "https://www.linkedin.com/jobs/view/4507022297/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "公开JD为体育博彩建模和盘口分析，非金融投资交易岗位。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.landearly.com/companies/longshot-systems-ltd/jobs/sports-betting-trading-analyst-e35add97"
+  },
+  "https://www.linkedin.com/jobs/view/4505075975/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "官方招聘说明为用机构账户进行独立承包、按绩效分成的funded trader，非正式实习/全职。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://app.careerplug.com/jobs/3750159/apps/new"
+  },
+  "https://www.linkedin.com/jobs/view/4505077824/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "官方招聘说明为用机构账户进行独立承包、按绩效分成的funded trader，非正式实习/全职。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://app.careerplug.com/jobs/3750163/apps/new"
+  },
+  "https://www.linkedin.com/jobs/view/4505346245/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "原始JD转载与Thurn官网招聘公司信息确认是替客户招募非直聘。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.thurnpartners.com/about"
+  },
+  "https://www.linkedin.com/jobs/view/4507340327/": {
+    "decision": "include",
+    "status": "verified_body",
+    "note": "官网正文报价及管理股票衍生品账簿、对冲、定价分析；0–3年含实习，符合，但相同VN3359 12月30日已实际发送。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.marex.com/careers/career-opportunities/afeefdbf93e501-junior-equity-derivatives-trader-vn3359",
+    "official": true,
+    "official_apply_url": "https://www.marex.com/careers/career-opportunities/afeefdbf93e501-junior-equity-derivatives-trader-vn3359",
+    "job_id": "VN3359"
+  },
+  "https://www.linkedin.com/jobs/view/4507872182/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "Akuna官方Quant Strategist 6812905需3年以上量化/编程经历；非因Strategist标题排除。Junior版8016687另行纳入。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://akunacapital.com/careers/job/6812905/quant-strategist/?gh_jid=6812905",
+    "official": true,
+    "official_apply_url": "https://akunacapital.com/careers/job/6812905/quant-strategist/",
+    "job_id": "6812905"
+  },
+  "https://www.linkedin.com/jobs/view/4505753539/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "公开转载正文列本科至博士、项目研究和编程；聚合站资深/初级标签冲突，未找到现行精确官网详情。 本次再次限定官方域名搜索，未返回结果。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.builtinnyc.com/job/quantitative-researcher-experienced-hire/12042049"
+  },
+  "https://www.linkedin.com/jobs/view/4505750684/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "Two Sigma ML角色有转载与不同日期的LinkedIn卡片；部分转载标记closed，未核实当前官网与最低任职要求。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://builtin.com/job/quantitative-researcher-machine-learning/12042048"
+  },
+  "https://www.linkedin.com/jobs/view/4505733196/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "搜索到发布方的招聘业务说明：为投行、券商、S&T客户招募候选人；具体职位系第三方招聘者而非实际交易雇主。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://ph.linkedin.com/jobs/view/recruitment-researcher-resourcer-investment-banking-at-alfa-ai-4487815292"
+  },
+  "https://www.linkedin.com/jobs/view/4505771053/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "BP官方当前Trading Operator详情未定位，仅搜到历史新加坡LinkedIn不同ID；当前任职年限和职责未完整核实。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": ""
+  },
+  "https://www.linkedin.com/jobs/view/4505731254/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "搜索到发布方的招聘业务说明：为投行、券商、S&T客户招募候选人；具体职位系第三方招聘者而非实际交易雇主。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://ph.linkedin.com/jobs/view/recruitment-researcher-resourcer-investment-banking-at-alfa-ai-4487815292"
+  },
+  "https://www.linkedin.com/jobs/view/4507874031/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "Alignerr官网JD显示远程灵活AI训练合同，职责评估金融预测与模型生成内容，而非实际量化交易/投资。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.alignerr.com/jobs/e30d0eb7-e740-40f6-aa4f-4209ae32a4ab"
+  },
+  "https://www.linkedin.com/jobs/view/4506729244/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "发布公司官网资金账户/prop challenge模式，非正式交易岗位。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://www.samuelandcotrading.com/get-funded/"
+  },
+  "https://www.linkedin.com/jobs/view/4507564931/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "精确ID公开JD显示投资组合/交易操作，至少2年金融服务经验，学士优先；按最低年限排除。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://uk.linkedin.com/jobs/view/portfolio-and-trading-analyst-at-maseco-private-wealth-4507564931"
+  },
+  "https://www.linkedin.com/jobs/view/4505383806/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "精确ID公开JD为母婴零售网站电商数字交易、商品管理与线上销售工作，非金融交易。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://uk.linkedin.com/jobs/view/digital-trading-executive-at-mamas-papas-4505383806"
+  },
+  "https://www.linkedin.com/jobs/view/4507847106/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "检索得到DRW Singapore官方Trader 8210375（不同标题）和Crypto Trader同名转载；无法确认是否同一ID，不将相近官方链接冒充当前岗位。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://job-boards.greenhouse.io/drweng/jobs/8210375"
+  },
+  "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201": {
+    "decision": "include",
+    "status": "verified_body",
+    "note": "系统化期货策略组研究预测信号和样本外回测，研究项目直接对接PM；BSc/MSc/PhD 2027-12至2028-12毕业，Python/统计，2027夏季实习。伦敦/新加坡同一ID。",
+    "attempted_at": "2027-01-01T20:03:42.819570+00:00",
+    "evidence_url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
+    "official": true,
+    "official_apply_url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
+    "job_id": "4010070201"
+  },
+  "https://www.linkedin.com/jobs/view/4506731910/": {
+    "decision": "exclude",
+    "status": "verified_body",
+    "note": "Remote Hunter官方FAQ明确为职位发现平台、转介到真实雇主；精确查询未找到真实雇主，非直聘岗位。",
+    "evidence_url": "https://www.remotehunter.com/",
+    "attempted_at": "2027-01-01T20:05:07.746643+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4500480888/": {
+    "decision": "pending",
+    "status": "official_search_unresolved",
+    "note": "精确ID搜索未匹配JD；相同InfiniteQuant 2027 QR实习官方SmartRecruiters ID744000147161390已投，引用该官网ID用于去重，未确认另一个新招聘。",
+    "evidence_url": "https://careerservices.fas.harvard.edu/jobs/infinitequant-quantitative-researcher-internship-summer-2027/",
+    "official": true,
+    "official_apply_url": "https://jobs.smartrecruiters.com/InfiniteQuant/744000147161390-quantitative-researcher-internship-summer-2027",
+    "job_id": "744000147161390",
+    "attempted_at": "2027-01-01T20:05:07.746643+00:00"
+  },
+  "https://www.linkedin.com/jobs/view/4506211771/": {
+    "decision": "exclude",
+    "status": "verified_non_employer",
+    "note": "RemoteHunter官方FAQ：其为求职发现平台，提供雇主外链；同名转载未披露实际雇主，非直聘岗位。",
+    "evidence_url": "https://www.remotehunter.com/",
+    "attempted_at": "2027-01-01T20:07:34.637773+00:00"
+  }
+}

@@ -1,0 +1,7 @@
+company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline
+Point72,2027 Trader Intern (12-week program),Hong Kong; Tokyo,HK,internship,IVS-0015517,https://careers.point72.com/CSJobDetail?jobCode=IVS-0015517&locale=English&location=Hong+Kong+%7C+Tokyo,official website supplementary search,,
+Akuna Capital,Junior Quantitative Developer & Strategist,"Chicago, IL",US,full-time,8016687,https://akunacapital.com/careers/job/8016687,official website supplementary search,,
+Goldman Sachs,"Asset & Wealth Management, QIS, Quantitative Equity Portfolio Construction Analyst - New York","New York, NY",US,full-time,186423,https://higher.gs.com/roles/186423,Gmail LinkedIn alert (not browser),,
+Goldman Sachs,Quantitative Strategist Associate Intern - The Core Quantitative Strats,"London, UK",UK,internship,175427,https://higher.gs.com/roles/175427?type=students,simplify,2026-08-15,
+Goldman Sachs,Quantitative Strategist Associate Intern - The Core Quantitative Strats,NYC,US,internship,171535,https://higher.gs.com/roles/171535?type=students,simplify,2026-08-15,
+Dymon Asia Capital,Quantitative Research Intern - Systematic Futures,"London, UK; Singapore",UK,internship,4010070201,https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201,simplify,2026-11-30,

@@ -1,0 +1,64 @@
+source_start=simplify_intern
+source_start=simplify_newgrad
+source_start=nuft
+source_start=vansh_intern
+source_start=vansh_newgrad
+source_start=speedyapply
+ats_start=AXQ Capital
+ats_start=Caladan
+ats_start=Maverick Derivatives
+ats_start=MerQube
+ats_start=Metabit Technology
+ats_start=Readystate
+ats_start=SESCO
+ats_start=Tanius Technology
+ats_start=Boerboel Trading
+ats_start=Capstone Investment Advisors
+ats_start=Clearwater Analytics
+ats_start=Eclipse Trading
+ats_start=Elwood Technologies
+ats_start=Engelhart
+ats_start=Engineers Gate
+ats_start=Episteme Capital
+ats_start=Mako Group
+ats_start=Quantbot Technologies
+ats_start=Seven Research
+ats_start=Eqvilent
+ats_start=Quantbox
+ats_start=Y-Intercept
+ats_start=Ansatz Capital
+ats_start=Kpler
+ats_start=OptionMetrics
+ats_start=Deeter Analytics
+ats_start=Ramiel Capital
+ats_start=Scientech Research
+ats_start=Arini
+ats_start=Ellipsis Labs
+ats_start=Onyx Capital Group
+ats_start=Wincent
+ats_start=Javelin Global Commodities
+ats_start=QCP / Primrose
+ats_start=Tios Capital
+workday_start=Jain Global site=ExternalSite
+workday_start=Glencore site=External
+workday_start=MUFG site=MUFG-EarlyCareers
+workday_start=Bank of America site=Lateral-US
+workday_start=Wells Fargo site=WellsFargoJobs
+workday_start=Invesco site=IVZ
+workday_start=Jain Global site=LinkedInCareerSite
+workday_start=MUFG site=MUFG-Careers
+workday_start=Morgan Stanley site=External
+workday_start=Gunvor / Centalion site=Gunvor_Careers
+workday_start=Barclays site=External_Career_Site_Barclays
+workday_start=Jain Global site=externalsite
+workday_start=American Century Investments site=AmericanCenturyInvestments
+workday_start=OCBC site=External
+workday_start=Huatai International site=Huatai_Careers
+workday_start=ConocoPhillips site=External
+workday_start=Dodge & Cox site=Dodgecox
+workday_start=RBC Capital Markets site=RBCGLOBAL1
+workday_start=Neuberger Berman site=NBCareers
+workday_start=Dimensional Fund Advisors site=DFA_Careers
+workday_start=Aviva Investors site=Aviva_Investors_External
+workday_start=Fidelity Investments site=targeted
+new=4 total=902 errors=[] warnings=[]

@@ -40,6 +40,14 @@ def external_candidate(r, day):
                 id=hashlib.sha256(r['url'].encode()).hexdigest()[:12], date_posted='', first_seen=day)
 
 
+def source_label(row, day):
+    stamp = row.get('first_seen', '')
+    source = row['source']
+    if stamp and stamp < day and (source in ('LinkedIn', 'Handshake', 'radar') or source.startswith('Boards[')):
+        return f'{source} historical {stamp}'
+    return source
+
+
 def recover_legacy(store, day):
     """Recover candidates explicitly held or incorrectly rejected by old rules.
 
@@ -139,8 +147,15 @@ def main():
     live_browser, browser_health = M.browser_rows(day)
     if browser_health:
         handshake = '内置浏览器: ' + json.dumps(browser_health['sources'], ensure_ascii=False) + '; coverage_complete=' + str(browser_health['coverage_complete'])
-    external = live_browser + (M.parse_linkedin(li) if li else []) + (M.parse_radar(rd) if rd else [])
-    candidates.extend(external_candidate(r, day) for r in external)
+    # Current iab is a separately timestamped source. Preserve actual on-disk input
+    # dates on Windows historical cards instead of pretending their first_seen is today.
+    candidates.extend(external_candidate(r, day) for r in live_browser)
+    for path, parser in ((li, M.parse_linkedin), (rd, M.parse_radar)):
+        if path:
+            stamp = Path(path).name.split('_')[1][:10]
+            if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', stamp):
+                raise ValueError(f'Cannot parse dated Windows input: {path}')
+            candidates.extend(external_candidate(r, stamp) for r in parser(path))
     agencies = set()
     for p in (ROOT.parent / 'agencies.txt', REPO / 'windows/job-search/windows/agencies.txt'):
         if p.exists():
@@ -215,7 +230,7 @@ def main():
         if not existing:
             w.writerow(['date','source','company','title','location','reason'])
         for r, why in drops + [(r, '待正文核对: ' + r['review_status'] + ': ' + r['review_reason']) for r in pending]:
-            row = (day,r['source'],r['company'],r['title'],r['locations'],why)
+            row = (day,source_label(r, day),r['company'],r['title'],r['locations'],why)
             if row not in seen_log:
                 w.writerow(row)
                 seen_log.add(row)
@@ -253,7 +268,7 @@ def main():
             w.writerow(dict(company=r['company'],title=r['title'],location=r['locations'],region=r['region'].split('/')[0],
                 type='internship' if re.search(r'intern|实习',r['type']+' '+r['title'],re.I) else 'full-time',
                 job_id=r['review'].get('job_id',''),official_apply_url=official(r['review'].get('official_apply_url',r['url']),r['review'].get('official',False)),
-                source=r['source'],posted_date=r['review'].get('posted_date',r.get('date_posted','')),deadline=r['review'].get('deadline','')))
+                source=source_label(r, day),posted_date=r['review'].get('posted_date',r.get('date_posted','')),deadline=r['review'].get('deadline','')))
         text=buf.getvalue()
     (outdir / f'email_{day}{suffix}.txt').write_text(text, encoding='utf-8')
     (outdir / f'candidates_{day}{suffix}.json').write_text(json.dumps(listed,ensure_ascii=False,indent=2),encoding='utf-8')

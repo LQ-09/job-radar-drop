@@ -1,0 +1,54 @@
+{
+  "sources": {
+    "quantradar": {
+      "status": "delegated",
+      "detail": "retired public endpoint; use local Windows/custom radar"
+    },
+    "simplify_intern": {
+      "status": "ok",
+      "candidates": 118
+    },
+    "simplify_newgrad": {
+      "status": "ok",
+      "candidates": 57
+    },
+    "nuft": {
+      "status": "ok",
+      "candidates": 39
+    },
+    "vansh_intern": {
+      "status": "ok",
+      "candidates": 16
+    },
+    "vansh_newgrad": {
+      "status": "ok",
+      "candidates": 14
+    },
+    "speedyapply": {
+      "status": "ok",
+      "candidates": 0
+    }
+  },
+  "ats_errors": [],
+  "workday_errors": [],
+  "warnings": [],
+  "errors": [],
+  "started_at": "2027-01-01T19:47:47Z",
+  "finished_at": "2027-01-01T19:53:58Z",
+  "exit_code": 0,
+  "ats_tenant_starts": 35,
+  "workday_tenant_starts": 22,
+  "coverage_complete": false,
+  "manual_query_count": 136,
+  "manual_retry_count": 32,
+  "manual_coverage_complete": false,
+  "windows_latest_input_date": "2027-01-01",
+  "windows_last_run": "2027-01-01 13:45 (as recorded by Windows; timezone unspecified)",
+  "windows_raw_merge_rows": 55,
+  "windows_prelm_listed": 14,
+  "windows_prelm_dropped": 41,
+  "gmail_alert_messages": 2,
+  "gmail_alert_cards": 15,
+  "pending_review_count": 16,
+  "sent_message_id": "1a2d2dbab0f7848f"
+}

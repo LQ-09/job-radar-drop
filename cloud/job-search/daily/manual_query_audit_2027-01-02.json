@@ -1,0 +1,2262 @@
+{
+  "date": "2027-01-02",
+  "query_count": 136,
+  "rotation_preview": 80,
+  "manual_watch_queries": 51,
+  "priority_queries": 5,
+  "retry_count": 32,
+  "rotation_advanced": false,
+  "coverage_complete": false,
+  "reason": "All submitted queries returned or were individually retried, but broad search results include unrelated companies and official pages without readable descriptions; not a verified complete 80-company scan.",
+  "queries": [
+    {
+      "company": "Millennium",
+      "region": "global",
+      "group": "priority",
+      "query": "Millennium  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:55.549Z",
+      "result_count": 8,
+      "results": [
+        "Millennium Management | Student Opportunities at Millennium (https://www.mlp.com/careers/students/)",
+        "2027 Quantitative Researcher Intern, Paris | Careers at Millennium (https://campusjobs.mlp.com/careers/job/755957778850)",
+        "Careers at Millennium (https://campusjobs.mlp.com/careers?domain=mlp.com&microsite=campus-site&pid=755957778828&sort_by=relevance)",
+        "Careers at Millennium (https://campusjobs.mlp.com/careers?domain=mlp.com&query=intern)",
+        "2027 Quantitative Researcher Intern, Hong Kong | Careers at Millennium (https://campusjobs.mlp.com/careers/job/755957778835?domain=mlp.com&microsite=campus-site)",
+        "Careers at Millennium (https://campusjobs.mlp.com/careers?domain=mlp.com&pid=755957778828&sort_by=relevance)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Citadel",
+      "region": "global",
+      "group": "priority",
+      "query": "Citadel  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:55.549Z",
+      "result_count": 13,
+      "results": [
+        "Quantitative Research Analyst - University Graduate (Europe) - Citadel (https://www.citadel.com/careers/details/quantitative-research-analyst-university-graduate-europe/)",
+        "Quantitative Research Analyst Intern - BS/MS (Europe) - Citadel Securities (https://www.citadelsecurities.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/)",
+        "Quantitative Research Analyst Intern - BS/MS (Europe) - Citadel (https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/)",
+        "Quantitative Research Analyst - University Graduate (US) - Citadel (https://www.citadel.com/careers/details/quantitative-research-analyst-university-graduate-us/)",
+        "Quantitative Trader: Equity Quantitative Research - Intern (US) - Citadel (https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us/)",
+        "Open Internships | Citadel (https://www.citadel.com/careers/open-opportunities/internships/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Two Sigma",
+      "region": "global",
+      "group": "priority",
+      "query": "Two Sigma  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:55.549Z",
+      "result_count": 3,
+      "results": [
+        "Quant Research & Software Engineering Internships - Two Sigma (https://www.twosigma.com/careers/internships/)",
+        "Quantitative Trading + Strategy Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-trading-strategy/jobs)",
+        "Quantitative Research Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-research/jobs)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "D. E. Shaw",
+      "region": "global",
+      "group": "priority",
+      "query": "D. E. Shaw  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:55.549Z",
+      "result_count": 4,
+      "results": [
+        "Quantitative Researcher Intern (New York) – Summer 2027 | The D. E. Shaw Group (https://www.deshaw.com/careers/quantitative-researcher-intern-new-york-summer-2027-5890?source=campus)",
+        "Quantitative Researcher | The D. E. Shaw Group (https://www.deshaw.com/careers/quantitative-researcher-2636)",
+        "Quantitative Researcher | The D. E. Shaw Group (https://www.deshaw.com/careers/quantitative-researcher-2636?gh_src=AnitaB.org+job+board)",
+        "Careers - The D. E. Shaw Group (https://www.deshaw.com/careers)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Balyasny",
+      "region": "global",
+      "group": "priority",
+      "query": "Balyasny  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:55.549Z",
+      "result_count": 2,
+      "results": [
+        "Quantitative Researcher (Off-cycle Internship) | Hong Kong HK (https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Quantitative_Researcher_Off-cycle_Internship.id25022249)",
+        "Early Career | Balyasny Asset Management (https://www.bamfunds.com/careers/early-career)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Eisler Singapore",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Eisler Singapore SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:55.549Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:37.433Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Quantitative Trading Internship (Singapore) - 2027 (https://www.optiver.com/join-us/jobs/trading/singapore/quantitative-trading-internship-singapore-2027)",
+        "# What qualifications do you need for a job in electronic trading? (https://www.york.ac.uk/media/studenthome/workandvolunteering/otherpdfsanddocs/eFinancial%20Student%20Careers%20Guide%202026-27.pdf#page=160)",
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)",
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=159)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Hudson Bay Singapore",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Hudson Bay Singapore SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:55.549Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:37.428Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Singapore - JPMC Candidate Experience page Careers (https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784366/?source=jdpreferred.com)",
+        "Careers | Hudson River Trading (https://www.hudsonrivertrading.com/careers/?gh_src=7elumpv91us%3Futm_medium%3Dpaid&job-type=full-time-new-grad%2C&search=software+engineer)",
+        "Careers | Hudson River Trading (https://www.hudsonrivertrading.com/careers/)",
+        "Careers | Hudson River Trading (https://www.hudsonrivertrading.com/careers/?gh_src=sbfv23bl1us&job-type=full-time-new-grad%2C&search=algorithm+developer)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Verition Singapore",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Verition Singapore SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:55.549Z",
+      "result_count": 2,
+      "results": [
+        "Job Application for 2027 Platform, Non-Investment Internship (APAC) at Verition Group LLC Internships (https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5335196007)",
+        "Job Application for 2027 Investment Internship (APAC) at Verition Group LLC Internships (https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5264435007)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Jain Global Singapore",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Jain Global Singapore SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.032Z",
+      "result_count": 8,
+      "results": [
+        "Execution Trader (https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/Singapore-Singapore/Execution-Trader_JR100646)",
+        "AI Research Intern, Singapore (https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/Singapore-Office/AI-Research-Intern--Singapore_JR100475)",
+        "Systematic Trading | Jain Global (https://www.jainglobal.com/systematic-trading)",
+        "Quant Research Intern, Systematic Trading – Harvard FAS | Mignone Center for Career Success (https://careerservices.fas.harvard.edu/jobs/jain-global-quant-research-intern-systematic-trading/)",
+        "Asia-Pacific | Jain Global (https://www.jainglobal.com/asia-pacific)",
+        "Careers at Jain Global | Investment Management Opportunities (https://www.jainglobal.com/careers)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Walleye Singapore",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Walleye Singapore SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.032Z",
+      "result_count": 2,
+      "results": [
+        "Walleye Capital (https://www.walleyecapital.com/campus-faq)",
+        "Walleye Capital (https://walleyecapital.com/campus-faq)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Man Group Singapore",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Man Group Singapore SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.032Z",
+      "result_count": 4,
+      "results": [
+        "Careers | Man Group (https://www.man.com/careers)",
+        "Graduate Programmes at Man Group | Man Group (https://www.man.com/graduate-programmes)",
+        "Jobs at Man Group (https://job-boards.eu.greenhouse.io/mangroup?keyword=%22internship%22&offices%5B%5D=4015726101)",
+        "Job Application for 2027 Systematic Quant Researcher Internship (6-Month Off-Cycle) at Man Group (https://job-boards.greenhouse.io/mangroup/jobs/5082551101)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Two Sigma (Asia)",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Two Sigma (Asia) SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.032Z",
+      "result_count": 12,
+      "results": [
+        "Quant Research & Software Engineering Internships - Two Sigma (https://www.twosigma.com/careers/internships/)",
+        "Quantitative Research Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-research/jobs)",
+        "Quantitative Trading + Strategy Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-trading-strategy/jobs)",
+        "Equity Research Jobs | Susquehanna Careers (https://careers.sig.com/equity-research/jobs)",
+        "Quant Systematic Trading + Quant Research Internships | Susquehanna Careers (https://careers.sig.com/quantitative-systematic-trading-quantitative-research-internships/jobs)",
+        "Quantitative Research & Data Science - Two Sigma (https://www.twosigma.com/careers/quantitative-research-data-science/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Alphalex",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Alphalex SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.032Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:37.440Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)",
+        "2027 | APEJ | Singapore | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Analyst<!-- --> | Goldman Sachs (https://higher.gs.com/roles/170600)",
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=159)",
+        "INDUSTRY INSIGHTS (https://www.careertracks.edu.sg/wp-content/uploads/2026/01/CareerTracks2026_WebVer.pdf#page=29)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "APS Asset Management",
+      "region": "SG",
+      "group": "rotation",
+      "query": "APS Asset Management SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.032Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:37.513Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "APS Asset Management | LinkedIn (https://sg.linkedin.com/company/aps-asset-management)",
+        "직업 Graduate Analyst 17-09-2026 Downtown Core Negotiate (https://jobsingapore247.com/ko/graduate-analyst-job248298)",
+        "2027 | APEJ | Singapore | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Analyst<!-- --> | Goldman Sachs (https://higher.gs.com/roles/170600)",
+        "Asset management hirers seek personality and skills (https://www.ft.com/content/c5a56603-be96-41bc-a00f-562f0407bedd)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Kepos Asia",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Kepos Asia SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.032Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:37.469Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "INDUSTRY INSIGHTS (https://www.careertracks.edu.sg/wp-content/uploads/2026/01/CareerTracks2026_WebVer.pdf#page=29)",
+        "47 quantitative trading internship jobs in Singapore, December 2026 | Glassdoor (https://www.glassdoor.sg/Job/singapore-quantitative-trading-internship-jobs-SRCH_IL.0%2C9_IN217_KO10%2C41.htm)",
+        "CAREER SKILLS AND ADVICE (https://www.careertracks.edu.sg/wp-content/uploads/2026/01/CareerTracks2026_WebVer.pdf#page=9)",
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=140)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Bright Point Capital",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Bright Point Capital SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.032Z",
+      "result_count": 14,
+      "results": [
+        "Junior Analyst (Trading & Research) — BRIGHT POINT CAPITAL PTE. LTD. — Singapore · On-site · Full time · $4,000 – $6,500 — Finder.work (https://sg.finder.work/vacancy/372218277)",
+        "Junior Analyst; Trading & Research Job Singapore area,Singapore,Finance & Banking (https://www.learn4good.com/jobs/singapore/singapore/finance/5550070231/e/)",
+        "Hedge Fund Junior Analyst Full Time Jobs in Marina South Central Region - Oct 2026 | Jobstreet (https://sg.jobstreet.com/hedge-fund-junior-analyst-jobs/in-Marina-South%2C-Central-Region/full-time)",
+        "Bright Point Trading Pte. Ltd. Jobs in Singapore - Nov 2026 | Jobstreet (https://sg.jobstreet.com/bright-point-trading-pte.-ltd.-jobs/in-Singapore)",
+        "Bright Point Trading Pte. Ltd. Jobs in Singapore (with Salaries) - Nov 2026 | Jobstreet (https://sg.jobstreet.com/bright-point-trading-pte.-ltd.-jobs)",
+        "Trading Control Analyst Jobs in Anson Central Region - Oct 2026 | Jobstreet (https://sg.jobstreet.com/trading-control-analyst-jobs/in-Anson%2C-Central-Region)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Fenix One",
+      "region": "SG",
+      "group": "rotation",
+      "query": "Fenix One SG careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.812Z",
+      "result_count": 1,
+      "results": [
+        "Careers — Fenix One (https://www.fenix-one.com/careers)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Millennium Hong Kong",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Millennium Hong Kong HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.812Z",
+      "result_count": 7,
+      "results": [
+        "2027 Quantitative Researcher Intern, Hong Kong | Careers at Millennium (https://campusjobs.mlp.com/careers/job/755957778835?domain=mlp.com&microsite=campus-site)",
+        "Careers at Millennium (https://campusjobs.mlp.com/careers?domain=mlp.com&location=Hong+Kong%2C+Hong+Kong&triggerGoButton=false)",
+        "Off-Cycle Quant Research Trading Intern, Volatility Arbitrage, 2027, Hong Kong | Careers at Millennium (https://campusjobs.mlp.com/careers/job/755960235042?domain=mlp.com&microsite=campus-site)",
+        "Quantitative Researcher, Quantitative Strategies | Careers at Millennium (https://career.mlp.com/careers/job/755957362218?domain=mlp.com)",
+        "Quantitative Researcher | Careers at Millennium (https://career.mlp.com/careers/job/755956478721-quantitative-researcher-hong-kong-hong-kong?domain=mlp.com)",
+        "Quantitative Trader | Careers at Millennium (https://career.mlp.com/careers/job/755954333809?domain=mlp.com)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Citadel Hong Kong",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Citadel Hong Kong HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.812Z",
+      "result_count": 4,
+      "results": [
+        "Quantitative Research Analyst - University Graduate (Asia) - Citadel Securities (https://www.citadelsecurities.com/careers/details/quantitative-research-analyst-university-graduate-asia/)",
+        "Quantitative Research Analyst Intern - BS/MS (Asia) - Citadel (https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-asia/)",
+        "Quantitative Trading - Intern (Asia) - Citadel Securities (https://www.citadelsecurities.com/careers/details/quantitative-trading-intern-asia/)",
+        "Open Internships | Citadel (https://www.citadel.com/careers/open-opportunities/internships/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Point72 Hong Kong",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Point72 Hong Kong HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.812Z",
+      "result_count": 15,
+      "results": [
+        "Entry-Level Quantitative Researcher - Roles at Point72 (https://careers.point72.com/CSJobDetail?jobCode=CSS-0012600&locale=Mandarin&location=London+%7C+Hong+Kong+%7C+Tokyo+%7C+Paris+%7C+Sydney+%7C+Dubai%2C+UAE+%7C+Toronto)",
+        "2027 Trader Intern (12-week program) - Roles at Point72 (https://careers.point72.com/CSJobDetail?jobCode=IVS-0015517&locale=English&location=Hong+Kong+%7C+Tokyo)",
+        "Quantitative Researcher - Roles at Point72 (https://careers.point72.com/CSJobDetail?jobCode=CSS-0012688&locale=English&location=Hong+Kong)",
+        "(https://careers.point72.com/?location=hong+kong)",
+        "Quantitative Researcher Intern - Roles at Point72 (https://careers.point72.com/CSJobDetail?jobCode=CSS-0015701&jobName=quantitative-researcher-intern&locale=English&location=London+%7C+Hong+Kong+%7C+Paris&retURL=%2FCSCareerSearch)",
+        "Job Application for Quantitative Researcher - Intern at Point72 (https://job-boards.greenhouse.io/point72/jobs/7297657002?gh_src=bef1db0b2us&jobCode=CSS-0012598&location=London+%7C+Hong+Kong+%7C+Tokyo+%7C+Paris)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Balyasny Hong Kong",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Balyasny Hong Kong HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.812Z",
+      "result_count": 1,
+      "results": [
+        "Quantitative Researcher (Off-cycle Internship) | Hong Kong HK (https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Quantitative_Researcher_Off-cycle_Internship.id25022249)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Segantii Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Segantii Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.812Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:38.217Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Quant Internship at Segantii Capital Management — Hong Kong, Hong Kong SAR | LinkedIn Jobs (https://hk.linkedin.com/jobs/view/quant-internship-at-segantii-capital-management-3900524504)",
+        "Quantitative Research Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-research/jobs)",
+        "Quantitative Trading + Strategy Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-trading-strategy/jobs)",
+        "Quant Systematic Trading + Quant Research Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-systematic-trading-quantitative-research/jobs)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Polymer Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Polymer Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.812Z",
+      "result_count": 3,
+      "results": [
+        "Junior Quantitative Analyst, Risk & Quant Analytics - Polymer Capital Hong Kong (https://apply.workable.com/polymer-capital/j/E20283AA5F/)",
+        "Analyst, Quant Developer Trade Support - Polymer Capital Hong Kong (https://apply.workable.com/polymer-capital/j/FC61EFC3A3/)",
+        "Analyst, Quant Developer Trade Support at Polymer Capital — Hong Kong, Hong Kong SAR | LinkedIn Jobs (https://hk.linkedin.com/jobs/view/analyst-quant-developer-trade-support-at-polymer-capital-4446191285)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Hel Ved Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Hel Ved Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:57.812Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:38.228Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)",
+        "# Education & qualifications for hedge fund roles (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=108)",
+        "# What qualifications do you need for a job in electronic trading? (https://www.york.ac.uk/media/studenthome/workandvolunteering/otherpdfsanddocs/eFinancial%20Student%20Careers%20Guide%202026-27.pdf#page=160)",
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=159)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Jain Global Hong Kong",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Jain Global Hong Kong HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:58.541Z",
+      "result_count": 2,
+      "results": [
+        "APAC Research Intern (https://jainglobal.wd5.myworkdayjobs.com/LinkedInCareerSite/job/APAC-Quant-Research-Intern_JR100553-2)",
+        "Risk Quant Modeller - Intern (https://jainglobal.wd5.myworkdayjobs.com/en-US/LinkedInCareerSite/job/Risk-Quant-Modeller---Intern_JR100472)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "ExodusPoint HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "ExodusPoint HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:58.541Z",
+      "result_count": 1,
+      "results": [
+        "Job Application for Rates Internship – Hong Kong at ExodusPoint (https://job-boards.greenhouse.io/exoduspoint/jobs/8938482002)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Schonfeld HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Schonfeld HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:58.541Z",
+      "result_count": 14,
+      "results": [
+        "Job Application for Strategist at Schonfeld (https://job-boards.greenhouse.io/schonfeld/jobs/8119484?gh_src=rolewire.app)",
+        "Careers - Schonfeld Strategic Advisors (https://www.schonfeld.com/careers/)",
+        "Job Application for 2027 Equity Middle Office Intern at Schonfeld (https://job-boards.greenhouse.io/schonfeld/jobs/8346895?gh_src=e73f47fb1us%2F%3Futm_source%3DOnMyGrad)",
+        "Job Application for 2027 Quantitative C++ Developer Intern at Schonfeld (https://job-boards.greenhouse.io/schonfeld/jobs/8238451?gh_src=e73f47fb1us)",
+        "Students and Early Career - Schonfeld Strategic Advisors (https://www.schonfeld.com/careers/students-and-early-career/)",
+        "Job Application for Quantitative Researcher - Hong Kong at Schonfeld (https://job-boards.greenhouse.io/schonfeld/jobs/5460823)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Marshall Wace HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Marshall Wace HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:58.541Z",
+      "result_count": 8,
+      "results": [
+        "Jobs at Marshall Wace Internship Programmes (https://job-boards.greenhouse.io/mwinternshipprogram?error=true)",
+        "Job Application for Investment and Trading Intern at Marshall Wace Internship Programmes (https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8950313002?gh_src=103h8wnc2us)",
+        "Job Application for Quant Developer Intern - Hong Kong 2027 at Marshall Wace Internship Programmes (https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8857614002?gh_src=6df8b42e2us)",
+        "Jobs at Marshall Wace Internship Programmes (https://job-boards.greenhouse.io/mwinternshipprogram?gh_src=6df8b42e2us)",
+        "Job Application for Quant Developer Intern - Hong Kong 2027 at Marshall Wace Internship Programmes (https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8857614002?gh_src=careerspanorama)",
+        "Job Application for Quant Research - Quant Associate Programme - 2027 at Marshall Wace - Graduate & Associate roles (https://job-boards.greenhouse.io/mw-tech-grad/jobs/8636830002?gh_src=itqryce22us)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Squarepoint HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Squarepoint HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:58.541Z",
+      "result_count": 1,
+      "results": [
+        "Early Careers Opportunities :: Squarepoint (https://www.squarepoint-capital.com/early-careers)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "QRT Hong Kong",
+      "region": "HK",
+      "group": "rotation",
+      "query": "QRT Hong Kong HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:58.541Z",
+      "result_count": 2,
+      "results": [
+        "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Hong Kong - Chase- Candidate Experience page Careers (https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210784371)",
+        "Quantitative Researcher/Trader - Hong Kong - Indeed.com (https://hk.indeed.com/m/viewjob?jk=a3c788b5c05ee861)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Man Group HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Man Group HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:58.541Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:38.250Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Graduate Programmes at Man Group | Man Group (https://www.man.com/graduate-programmes)",
+        "Careers | Man Group (https://www.man.com/careers)",
+        "Quant Research Analyst, Intern — Man Group (https://jobs.michaelkan.com/jobs/33e02cf70fa34f1a)",
+        "Students and Graduates | Man Group (https://www.man.com/students-and-graduates)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Capula HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Capula HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:58.541Z",
+      "result_count": 7,
+      "results": [
+        "2027 Trading and Research Summer Internship - Capula (https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/)",
+        "Working at Capula - Capula Investment Management (https://www.capulaglobal.com/working-at-capula/)",
+        "2027 Trading and Research Summer Internship - Capula - Application (https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/apply)",
+        "Capula - Current Openings (https://apply.workable.com/capula-investment-management-ltd/?not_found=true)",
+        "Applications are now open for Capula Investment Management LLP’s 2027 Trading and Research Summer Internship.   Over 10 weeks from June to August, interns will have the opportunity to work closely… | Capula Investment Management LLP (https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7457428927943364609/)",
+        "Capula Investment Management LLP | LinkedIn (https://hk.linkedin.com/company/capula_2)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Brevan Howard HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Brevan Howard HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:59.237Z",
+      "result_count": 10,
+      "results": [
+        "Trading Summer Intern – Harvard FAS | Mignone Center for Career Success (https://careerservices.fas.harvard.edu/jobs/brevan-howard-hong-kong-limited-trading-summer-intern/)",
+        "Brevan Howard (Hong Kong) Limited – Jobs – Harvard FAS | Mignone Center for Career Success (https://careerservices.fas.harvard.edu/companies/brevan-howard-hong-kong-limited/jobs/)",
+        "3-6 Month Off Cycle Internship – Harvard FAS | Mignone Center for Career Success (https://careerservices.fas.harvard.edu/jobs/brevan-howard-hong-kong-limited-3-6-month-off-cycle-internship/)",
+        "2027 Summer Internship Program – QIS, London in London, United Kingdom | Graduate Group at Brevan Howard (https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101633EXTERNALENGB)",
+        "2027 Summer Internship Program – Trading, London in London, United Kingdom | Graduate Group at Brevan Howard (https://careers.brevanhoward.com/gb/en/job/JR101584/)",
+        "Early Careers | Brevan Howard (https://careers.brevanhoward.com/gb/en/early-careers)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "LMR HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "LMR HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:59.237Z",
+      "result_count": 4,
+      "results": [
+        "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Hong Kong - Chase- Candidate Experience page Careers (https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210784371)",
+        "2027 Quantitative Researcher Intern, Hong Kong | Careers at Millennium (https://campusjobs.mlp.com/careers/job/755957778835?domain=mlp.com&microsite=campus-site)",
+        "LMR Partners internships & graduate roles 2027 | Quant Roles (https://quantroles.com/firms/lmr-partners/)",
+        "Quantitative Research Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-research/jobs)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Verition HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Verition HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:59.237Z",
+      "result_count": 6,
+      "results": [
+        "Job Application for 2027 Platform, Non-Investment Internship (APAC) at Verition Group LLC Internships (https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5335196007)",
+        "Job Application for 2027 Investment Internship (APAC) at Verition Group LLC Internships (https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5264435007)",
+        "Verition Fund Management || Careers (https://www.verition.com/careers)",
+        "Job Application for 2027 Investment Internship (APAC) at Verition Group LLC Internships (https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5264435007?gh_src=Trackr)",
+        "2027 Investment Internship (APAC) at Verition — Central & Western District, Hong Kong SAR | LinkedIn Jobs (https://hk.linkedin.com/jobs/view/2027-investment-internship-apac-at-verition-4493903762)",
+        "2026 Summer Internship - Quantitative Strategies (APAC) at Verition — Hong Kong, Hong Kong SAR | LinkedIn Jobs (https://hk.linkedin.com/jobs/view/2026-summer-internship-quantitative-strategies-apac-at-verition-4342724663)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Dymon Asia HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Dymon Asia HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:59.237Z",
+      "result_count": 9,
+      "results": [
+        "Job Application for Research & Strategy Intern at Dymon Asia (https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4009744201?gh_src=Trackr)",
+        "Job Application for Quantitative Research Internship — Systematic Futures at Dymon Asia (https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201?gh_src=Trackr)",
+        "Join Us - DYMON ASIA CAPITAL (https://www.dymonasia.com/join-us/)",
+        "Job Application for 2027 AI Equity Long/Short (ELS) Fellowship at Dymon Asia (https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4006743201?gh_src=Trackr)",
+        "Dymon Asia Capital Research & Strategy Intern · Summer internship (https://simplytk.com/openings/dymon-asia-research-and-strategy-intern-86d2de80-160a-4954-a8c7-7b7d4af478d6)",
+        "Job Application for Equity Research Management Intern at Dymon Asia (https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4007696201)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Tudor HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Tudor HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:59.237Z",
+      "result_count": 2,
+      "results": [
+        "Careers | The Tudor Group (https://www.tudor.com/careers/)",
+        "Job Application for Summer Internship 2027 at Tudor Group (https://job-boards.greenhouse.io/tudorgroup/jobs/8103095)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Pinpoint Asset Management",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Pinpoint Asset Management HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:59.237Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:38.263Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Pinpoint Asset Management的Hong Kong | 2027 Summer Analyst Internship (Pathway to 2028 Graduate Program | Analyst, Fundamental Research) — 香港特别行政区, 中国 | 领英职位 (https://cn.linkedin.com/jobs/view/hong-kong-2027-summer-analyst-internship-pathway-to-2028-graduate-program-analyst-fundamental-research-at-pinpoint-asset-management-4507340942)",
+        "Pinpoint Full Time Jobs in Hong Kong SAR - Dec 2026 | Jobsdb (https://hk.jobsdb.com/pinpoint-jobs/in-Hong-Kong-SAR/full-time)",
+        "Pinpoint Asset Management — 4 open jobs · freehire (https://freehire.me/companies/pinpoint-asset-management)",
+        "Quantitative Intern Jobs in Sheung Wan Central and Western District - Nov 2026 | Jobsdb (https://hk.jobsdb.com/quantitative-intern-jobs/in-Sheung-Wan-Central-and-Western-District)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Oasis Management",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Oasis Management HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:59.237Z",
+      "result_count": 1,
+      "results": [
+        "Oasis Management | Global Investment Manager (https://oasiscm.com/careers)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Myriad Asset Management",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Myriad Asset Management HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:48:59.237Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:38.242Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=139)",
+        "## Hedge Funds and Asset Managers (https://assets.ctfassets.net/xrhc6s36njjr/7MX635LQesEKwg54FGZR5v/80d561bb3709dd6165b24a71f1196f66/Quant_Recruiting_Guide.pdf#page=5)",
+        "Talent Strategy - Eng 19-8-2021 final (https://www.fsdc.org.hk/media/kdrbqtp1/20210816-talent-strategy-report-eng-2.pdf#page=16)",
+        "Asset management hirers seek personality and skills (https://www.ft.com/content/c5a56603-be96-41bc-a00f-562f0407bedd)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Teza HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Teza HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.121Z",
+      "result_count": 10,
+      "results": [
+        "Teza 2027 \"Quantitative Research\" Internship @ Teza Technologies (https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/)",
+        "Careers Archive - Teza Technologies LLC (https://www.teza.com/careers/)",
+        "Teza 2027 \"Quantitative Research\" Internship - Teza Technologies LLC (https://www.teza.com/careers/teza-2027-quantitative-research-internship/)",
+        "Teza 2027 \"Quantitative Research\" Internship at Teza Technologies — London Area, United Kingdom | LinkedIn Jobs (https://uk.linkedin.com/jobs/view/teza-2027-quantitative-research-internship-at-teza-technologies-4498597189)",
+        "Teza 2027 \"Quantitative Research\" Internship — Teza Technologies · ITA Jobs (https://jobs.ita.am/jobs/4053b7e2-ddcc-5a28-a44b-2519e20f3b8c)",
+        "Teza 2027 \"Quantitative Research\" Internship — Teza Technologies · ITA Jobs (https://jobs.ita.am/internships/teza-2027-quantitative-research-internship-4053b7e2)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Walleye HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Walleye HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.121Z",
+      "result_count": 2,
+      "results": [
+        "Walleye Capital (https://www.walleyecapital.com/campus-faq)",
+        "Walleye Capital (https://walleyecapital.com/campus-faq)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Hudson Bay HK",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Hudson Bay HK HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.121Z",
+      "result_count": 4,
+      "results": [
+        "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Hong Kong - Chase- Candidate Experience page Careers (https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210784371)",
+        "Quantitative Systematic Trading Internship - Master's: Summer 2027 in Hong Kong, Hong Kong | Susquehanna International Group, LLP (https://careers.sig.com/global-susquehanna/jobs/11122?lang=en-us)",
+        "2027 Off-Cycle Internship - Investment Bank Quants - UBS Job Board for Graduates - Job Details (https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&jobid=350660&partnerid=25008&siteid=5131)",
+        "Quantitative Research Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-research/jobs)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Avalok Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Avalok Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.121Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:38.992Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Avalok Capital 宏观资本 hiring Junior Investment Analyst (AI & Data Driven) in Sha Tin District, Hong Kong SAR | LinkedIn (https://hk.linkedin.com/jobs/view/junior-investment-analyst-ai-data-driven-at-avalok-capital-%E5%AE%8F%E8%A7%82%E8%B5%84%E6%9C%AC-4397231128)",
+        "FinTech Analyst | Hong Kong | JobLeads.com (https://www.jobleads.com/hk/job/fintech-analyst--hong-kong--e3639fbb00685ebf71d23c8585f50cc1a)",
+        "Quant Trader Internship Jobs in Hong Kong - Oct 2026 | Jobsdb (https://hk.jobsdb.com/quant-trader-internship-jobs)",
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "China Renaissance",
+      "region": "HK",
+      "group": "rotation",
+      "query": "China Renaissance HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.121Z",
+      "result_count": 14,
+      "results": [
+        "CHINA RENAISSANCE - LEADING FINANCIAL INSTITUTION EMPOWERING CHINA'S NEW ECONOMY (https://www.chinarenaissance.com/join)",
+        "Equities Research Intern - Hong Kong - Indeed.com (https://hk.indeed.com/m/viewjob?jk=3c030e70b31ab6c4)",
+        "Research Job in Discovery Bay, New Territories (with Salaries) | Indeed United Kingdom (https://hk.indeed.com/q-research-l-discovery-bay%2C-new-territories-jobs.html)",
+        "Junior Quantitative Researcher Jobs in Hong Kong - Jan 2027 | Jobsdb (https://hk.jobsdb.com/junior-quantitative-researcher-jobs)",
+        "Part Time Student Research Assistant Jobs (with Salaries) | Indeed United Kingdom (https://hk.indeed.com/q-part-time-student-research-assistant-jobs.html?q=part+time+student+research+assistant&sort=date)",
+        "China Renaissance 华兴资本 hiring OTC Option Trader - Analyst/Associate in Hong Kong, Hong Kong SAR | LinkedIn (https://hk.linkedin.com/jobs/view/otc-option-trader-analyst-associate-at-china-renaissance-%E5%8D%8E%E5%85%B4%E8%B5%84%E6%9C%AC-4458580382)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Coordinates Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Coordinates Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.121Z",
+      "result_count": 5,
+      "results": [
+        "Hedge Fund Macroeconomic Strategist at Coordinates Capital Management Ltd — Hong Kong, Hong Kong SAR | LinkedIn Jobs (https://hk.linkedin.com/jobs/view/hedge-fund-macroeconomic-strategist-at-coordinates-capital-management-ltd-4256710035)",
+        "200+ Mathematics Jobs, Employment in Hong Kong Island October 27, 2026| Indeed (https://hk.indeed.com/q-mathematics-l-hong-kong-island-jobs.html?l=hong+kong+island&q=mathematics)",
+        "Junior Trader — Global Macro Hedge Fund (Hong Kong) at Coordinates… (https://selfmadequant.com/jobs/coordinates-capital-management-limited-junior-trader-global-macro-hedge-fund-hong-kong-hon)",
+        "Coordinates Capital Management Ltd hiring Hedge Fund Strategist in Hong Kong, Hong Kong SAR | LinkedIn (https://hk.linkedin.com/jobs/view/hedge-fund-strategist-at-coordinates-capital-management-ltd-4020615230)",
+        "2027 Summer internship Quant Research and Trading Hong Kong : XYCapital (https://www.xycapitalgroup.com/careers/2027-summer-internship-quant-research-and-trading-hong-kong/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Green Harmony",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Green Harmony HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.121Z",
+      "result_count": 1,
+      "results": [
+        "Quantitative Researcher at Green Harmony 景和资本 — Hong Kong SAR | LinkedIn Jobs (https://hk.linkedin.com/jobs/view/quantitative-researcher-at-green-harmony-%E6%99%AF%E5%92%8C%E8%B5%84%E6%9C%AC-4436996655)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "ICBC International",
+      "region": "HK",
+      "group": "rotation",
+      "query": "ICBC International HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.121Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:39.088Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Graduate Quant Jobs in Central and Western District - Dec 2026 | Jobsdb (https://hk.jobsdb.com/graduate-quant-jobs/in-Central-and-Western-District)",
+        "ICBC International: Jobs | LinkedIn (https://hk.linkedin.com/company/icbc-international/jobs)",
+        "Quantitative Trading Internship Full Time Jobs in Tsim Sha Tsui Yau Tsim Mong District - Nov 2026 | Jobsdb (https://hk.jobsdb.com/quantitative-trading-internship-jobs/in-Tsim-Sha-Tsui-Yau-Tsim-Mong-District/full-time)",
+        "中西區 中環 的 Graduate Quant Full Time 職位 - 12 月 2026 | Jobsdb (https://hk.jobsdb.com/zh/graduate-quant-jobs/in-%E4%B8%AD%E8%A5%BF%E5%8D%80-%E4%B8%AD%E7%92%B0/full-time)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "JCAP / Jebsen Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "JCAP / Jebsen Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.859Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:38.963Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Markets Intern（Job Posting Ended） - Jebsen & Co. Ltd. | Vacancy - Post Job Ads | HKESE (https://hkese.net/job/1662262?lang=en)",
+        "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Hong Kong - Chase- Candidate Experience page Careers (https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210784371)",
+        "AI-Powered Investment Risk & Performance Analyst Intern - Jebsen Group | Vacancy - Post Job Ads | HKESE (https://hkese.net/job/1804590?lang=en)",
+        "JCAP hiring Intern in Hong Kong, Hong Kong SAR | LinkedIn (https://hk.linkedin.com/jobs/view/intern-at-jebsen-capital-4131547518)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "MY Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "MY Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.859Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:39.031Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Inbox — Job Search (https://jobs.michaelkan.com/jobs?notified=1&page=2)",
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)",
+        "Quantitative Trading + Strategy Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-trading-strategy/jobs)",
+        "Equity Research Jobs | Susquehanna Careers (https://careers.sig.com/equity-research/jobs)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Pan Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Pan Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.859Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:39.286Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)",
+        "Key skills and career opportunities (https://www.cfainstitute.org/sites/default/files/docs/discover/cfa-institute-career-guide.pdf#page=6)",
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=159)",
+        "Sales & Trading (https://www.cfainstitute.org/sites/default/files/docs/discover/cfa-institute-career-guide.pdf#page=13)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "SilverArc Capital",
+      "region": "HK",
+      "group": "rotation",
+      "query": "SilverArc Capital HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.859Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:39.923Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)",
+        "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Hong Kong - Chase- Candidate Experience page Careers (https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210784371)",
+        "efinancialcareers (https://www.york.ac.uk/media/studenthome/workandvolunteering/otherpdfsanddocs/eFinancial%20Student%20Careers%20Guide%202026-27.pdf#page=107)",
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=159)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Trasteel Trading Holding SA",
+      "region": "HK",
+      "group": "rotation",
+      "query": "Trasteel Trading Holding SA HK careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:00.859Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:39.851Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)",
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=159)",
+        "Sales & Trading (https://www.cfainstitute.org/sites/default/files/docs/discover/cfa-institute-career-guide.pdf#page=13)",
+        "# What qualifications do you need for a job in electronic trading? (https://www.york.ac.uk/media/studenthome/workandvolunteering/otherpdfsanddocs/eFinancial%20Student%20Careers%20Guide%202026-27.pdf#page=160)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "幻方量化 High-Flyer",
+      "region": "CN",
+      "group": "rotation",
+      "query": "幻方量化 High-Flyer CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:00.859Z",
+      "result_count": 2,
+      "results": [
+        "广发基金招聘 (https://gffunds.jobs.feishu.cn/833056/)",
+        "广发证券招聘官网 (https://wecruit.hotjob.cn/SU625527c30dcad4021443cdda/pb/posDetail.html?postId=6aac866415a82a89c3f8a7da&postType=campus)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "九坤投资 Ubiquant",
+      "region": "CN",
+      "group": "rotation",
+      "query": "九坤投资 Ubiquant CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:00.859Z",
+      "result_count": 9,
+      "results": [
+        "中国地质大学就业信息网 (https://cug.91wllm.cn/campus/view/id/1016633)",
+        "华中师范大学就业信息网 (https://ccnu.91wllm.cn/campus/view/id/1016634)",
+        "量化实现工程师（交易开发校招/实习方向） · 九坤投资 | OfferSeek.ai（offer求索） (https://offerseek.ai/jobs/15914)",
+        "九坤投资 实习生招聘：量化实现实习生（交易开发方向）（实习）- 校招宝 (https://xiaozhaobao.com.cn/job/22561094)",
+        "九坤投资（北京）有限公司-招贤纳士 (https://ubiquant.com/website/career)",
+        "Quant Developer实习生 · 九坤投资 | OfferSeek.ai（offer求索） (https://offerseek.ai/jobs/25953)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "明汯投资 Minghong",
+      "region": "CN",
+      "group": "rotation",
+      "query": "明汯投资 Minghong CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:00.859Z",
+      "result_count": 11,
+      "results": [
+        "量化研究员（2027校招） - 明汯投资期待你的加入 (https://join.mhfunds.com/index/position/7684212743960004927/detail)",
+        "加入明汯，开启量化天赋发现之旅！ | 明汯投资 Minghong Investment (https://cn.linkedin.com/posts/shanghaiminghonginvestmentmanagementco.ltd._%E5%8A%A0%E5%85%A5%E6%98%8E%E6%B1%AF%E5%BC%80%E5%90%AF%E9%87%8F%E5%8C%96%E5%A4%A9%E8%B5%8B%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85-activity-7365976076537221121-uj4i)",
+        "#招聘岗位 #面向人群 #工作地点 #投递方式 #明汯投资 #量化 #hedgefund #quant | 明汯投资 Minghong Investment (https://cn.linkedin.com/posts/minghong-investment_%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D-%E9%9D%A2%E5%90%91%E4%BA%BA%E7%BE%A4-%E5%B7%A5%E4%BD%9C%E5%9C%B0%E7%82%B9-activity-7363505054068191236-mfnN)",
+        "加入明汯，开启量化天赋发现之旅！ | 明汯投资 Minghong Investment (https://cn.linkedin.com/posts/minghong-investment_%E5%8A%A0%E5%85%A5%E6%98%8E%E6%B1%AF%E5%BC%80%E5%90%AF%E9%87%8F%E5%8C%96%E5%A4%A9%E8%B5%8B%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85-activity-7365976076537221121-40gh)",
+        "量化开发工程师（2027校招） - 明汯投资期待你的加入 (https://join.mhfunds.com/index/position/7684212989662644506/detail)",
+        "量化开发实习生（2027实习） - 明汯投资期待你的加入 (https://join.mhfunds.com/index/m/position/7684214012293024006/detail)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "灵均投资 Lingjun",
+      "region": "CN",
+      "group": "rotation",
+      "query": "灵均投资 Lingjun CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:01.567Z",
+      "result_count": 4,
+      "results": [
+        "灵均投资亮相BigAlpha 2026AI Quant人才周 (https://www.lingjuninvest.com/news/5160)",
+        "加入我们 (https://www.lingjuninvest.com/jiaruwomen)",
+        "内推丨内推|灵均投资|量化研究员实习 - 讨论 - 力扣（LeetCode） (https://leetcode.cn/discuss/post/3900813/nei-tui-ling-jun-tou-zi-liang-hua-yan-ji-icw8/)",
+        "灵均投资招聘27届实习2027校园招聘,招聘城市有:北京,上海,企业公众号灵均投资招聘,internship (https://campus.niuqizp.com/job-vly5aL5C5.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "衍复投资 Yanfu",
+      "region": "CN",
+      "group": "rotation",
+      "query": "衍复投资 Yanfu CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:01.567Z",
+      "result_count": 8,
+      "results": [
+        "衍复投资 (https://yanfuinvestments.com/join)",
+        "衍复投资 (https://yanfuinvestments.com/about)",
+        "Quantitative Researcher at Shanghai Yanfu Investments Co., Ltd. — Hong Kong, Hong Kong SAR | LinkedIn Jobs (https://hk.linkedin.com/jobs/view/quantitative-researcher-at-shanghai-yanfu-investments-co-ltd-4450214419)",
+        "Shanghai Yanfu Investments Co., Ltd. hiring 量化研究员 in Shanghai, China | LinkedIn (https://www.linkedin.com/jobs/view/4338927628/)",
+        "衍复投资 (https://yanfuinvestments.com/consult)",
+        "C++开发实习生 - 加入衍复投资管理有限公司 (https://yanfu.jobs.feishu.cn/index/m/position/7629282285263866150/detail)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "宽德投资 Kuande",
+      "region": "CN",
+      "group": "rotation",
+      "query": "宽德投资 Kuande CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:01.567Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:39.858Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "#招聘岗位 #工作地点 #投递方式 #wizardquant #量化 #宽德投资 | 宽德投资 (https://cn.linkedin.com/posts/wizardquant_%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D-%E5%B7%A5%E4%BD%9C%E5%9C%B0%E7%82%B9-%E6%8A%95%E9%80%92%E6%96%B9%E5%BC%8F-activity-7495781783305629696-9ySo)",
+        "加入我们 - 探索计算奥义 (https://www.wizardquant.com/career)",
+        "#招聘岗位 #工作地点 #投递方式 #wizardquant #量化 #宽德投资 | 宽德投资 (https://cn.linkedin.com/posts/wizardquant_%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D-%E5%B7%A5%E4%BD%9C%E5%9C%B0%E7%82%B9-%E6%8A%95%E9%80%92%E6%96%B9%E5%BC%8F-activity-7372194332659003392-kC3g)",
+        "WizardQuant | LinkedIn (https://www.linkedin.com/company/wizardquant)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "白鹭资管",
+      "region": "CN",
+      "group": "rotation",
+      "query": "白鹭资管 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:01.567Z",
+      "result_count": 1,
+      "results": [
+        "白鹭资管 | 领英 (https://cn.linkedin.com/company/egretquant)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "锐天投资 Ruitian",
+      "region": "CN",
+      "group": "rotation",
+      "query": "锐天投资 Ruitian CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:01.567Z",
+      "result_count": 1,
+      "results": [
+        "锐天投资 (https://www.ruitiancapital.com/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "因诺资产 Inno",
+      "region": "CN",
+      "group": "rotation",
+      "query": "因诺资产 Inno CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:01.567Z",
+      "result_count": 4,
+      "results": [
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/en/job/view/id/469708)",
+        "四川大学就业指导中心 (https://jy.scu.edu.cn/index/index/employjobdetail.html?data=MDAwMDAwMDAwMJG6n3_Ed6imi4qQtLh4Y96Kz7a2yobddricp9CWi5qikaeWacSdqLqGfaK2w4iil5C4zNbGiL-E)",
+        "量化投资实习生实习招聘-因诺资产实习生招聘-实习僧 (https://www.shixiseng.com/intern/inn_jsszawwoylnh)",
+        "C++实习生 - 因诺(上海)资产管理有限公司 | BeBee (https://bebee.com/cn/jobs/c-xicheng-qu-beijing--t7xk-776455819)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "鸣石投资 Mingshi",
+      "region": "CN",
+      "group": "rotation",
+      "query": "鸣石投资 Mingshi CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:01.567Z",
+      "result_count": 2,
+      "results": [
+        "鸣石私募基金招聘 (https://mingshiim.zhiye.com/campus/detail?jobAdId=f8df7cef-1f18-4da2-8742-40d32765120c)",
+        "Mingshi Investment Management | 领英 (https://cn.linkedin.com/company/mingshiim)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "天演资本 Tianyan",
+      "region": "CN",
+      "group": "rotation",
+      "query": "天演资本 Tianyan CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:01.567Z",
+      "result_count": 5,
+      "results": [
+        "天演资本丨加入我们 (https://www.tianyancapital.com/zh/join-us/jobs/index.html)",
+        "天演资本丨加入天演 (https://www.tianyancapital.com/zh/join-us/index.html)",
+        "天演资本丨加入我们 (https://www.tianyancapital.com/en/join-us/jobs/index.html)",
+        "股票量化研究员（校招） - Tianyan Capital校招 | 锦鲤求职 (https://jinliqiuzhi.com/jobs/579768.html)",
+        "港股量化研究员（校招） - Tianyan Capital校招 | 锦鲤求职 (https://jinliqiuzhi.com/jobs/579776)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "启林投资 Qilin",
+      "region": "CN",
+      "group": "rotation",
+      "query": "启林投资 Qilin CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:02.514Z",
+      "result_count": 6,
+      "results": [
+        "华中科技大学就业信息网 (https://job.hust.edu.cn/zpinfo1/2454463.htm)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=57B799B8543FD1B3E0653A68DD0E9B18)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5E543516CDF25383E0653A68DD0E9B18)",
+        "华中科技大学就业信息网 (https://job.hust.edu.cn/zpinfo1/2395478.htm)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=518272550B029B40E0653A68DD0E9B18)",
+        "北京大学就业信息网 (https://scc.pku.edu.cn/frontpage/pku/html/recruitmentinfoForm.html?positionDetailId=fa1dca1b8c1f4f0198f8d57871de97da)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "黑翼资产 Black Wing",
+      "region": "CN",
+      "group": "rotation",
+      "query": "黑翼资产 Black Wing CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:02.514Z",
+      "result_count": 4,
+      "results": [
+        "黑翼资产招聘日常实习2027校园招聘,招聘城市有:北京,上海,成都,黑翼小站,internship - 牛企直聘 (https://campus.niuqizp.com/job-vsl5ztNNa.html)",
+        "联系我们 - 黑翼资产 (https://www.blackwingasset.com/index.php?a=lists&c=index&catid=12&m=content)",
+        "职位招聘 - 黑翼资产 (https://www.blackwingasset.com/index.php?a=lists&c=index&catid=23&m=content)",
+        "得早学就创 (https://www.deizao.cn/m/index/gonggaoxq/nwid/32927)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "世纪前沿 Century Frontier",
+      "region": "CN",
+      "group": "rotation",
+      "query": "世纪前沿 Century Frontier CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:02.514Z",
+      "result_count": 4,
+      "results": [
+        "#面向人群 #招聘岗位 #投递方式 #世纪前沿 #百亿量化 #2026年实习 #quant | 世纪前沿资产 Century Frontier Asset Management (https://cn.linkedin.com/posts/%E4%B8%96%E7%BA%AA%E5%89%8D%E6%B2%BF%E8%B5%84%E4%BA%A7-century-frontier-asset-management_%E9%9D%A2%E5%90%91%E4%BA%BA%E7%BE%A4-%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D-%E6%8A%95%E9%80%92%E6%96%B9%E5%BC%8F-activity-7431938921992957952-GyJa)",
+        "世纪前沿资产 Century Frontier Asset Management | LinkedIn (https://www.linkedin.com/company/%E4%B8%96%E7%BA%AA%E5%89%8D%E6%B2%BF%E8%B5%84%E4%BA%A7-century-frontier-asset-management)",
+        "世纪前沿资产 Century Frontier Asset Management的交易研发实习生（期权方向） — 徐汇区 | 领英职位 (https://cn.linkedin.com/jobs/view/%E4%BA%A4%E6%98%93%E7%A0%94%E5%8F%91%E5%AE%9E%E4%B9%A0%E7%94%9F%EF%BC%88%E6%9C%9F%E6%9D%83%E6%96%B9%E5%90%91%EF%BC%89-at-%E4%B8%96%E7%BA%AA%E5%89%8D%E6%B2%BF%E8%B5%84%E4%BA%A7-century-frontier-asset-management-4447272655)",
+        "得早学就创 (https://www.deizao.net/m/index/shixixq/jobid/220719)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "金锝资产 Jinde",
+      "region": "CN",
+      "group": "rotation",
+      "query": "金锝资产 Jinde CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:02.514Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:39.858Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "中金财富 实习生招聘：项目实习生-量化研究(J19411)（校招）- 校招宝 (https://xiaozhaobao.com.cn/job/37831845)",
+        "因诺资产校园招聘岗位｜春招网 (https://chunzhaowang.com/company/%E5%9B%A0%E8%AF%BA%E8%B5%84%E4%BA%A7)",
+        "因诺资产校园招聘2027届｜在招岗位与历年校招时间｜岗来 (https://www.hnlshs.com/company/%E5%9B%A0%E8%AF%BA%E8%B5%84%E4%BA%A7)",
+        "中金财富 校园招聘：招聘计划与在招岗位 - 校招宝 (https://xiaozhaobao.com.cn/company/zhong-jin-cai-fu/page/3)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "诚奇资产 Chengqi",
+      "region": "CN",
+      "group": "rotation",
+      "query": "诚奇资产 Chengqi CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:02.514Z",
+      "result_count": 1,
+      "results": [
+        "量化研究实习 - 实习生 - 诚奇基金 (https://www.cqfunds.com/trainee/96.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "茂源资本 Maoyuan",
+      "region": "CN",
+      "group": "rotation",
+      "query": "茂源资本 Maoyuan CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:02.514Z",
+      "result_count": 1,
+      "results": [
+        "茂源量化官网 | MY CAPITAL (https://www.mycapital.net/cn/careers)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "思勰投资 Sixie",
+      "region": "CN",
+      "group": "rotation",
+      "query": "思勰投资 Sixie CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:02.514Z",
+      "result_count": 10,
+      "results": [
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/job/view/id/470188)",
+        "Quantitative Research (FTE/Intern) – Career Development | NAU College of Engineering (https://scecareer.nau.edu/jobs/shanghai-sixie-capital-management-co-ltd-quantitative-research-fte-intern/)",
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/en/job/view/id/470188)",
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/en/job/view/id/468812)",
+        "Quant Researcher Intern/Full Time – Harvard FAS | Mignone Center for Career Success (https://careerservices.fas.harvard.edu/jobs/shanghai-sixie-capital-management-co-ltd-quant-researcher-intern-full-time/)",
+        "Quantitative Trader Intern/Full-Time – SmithCareers (https://careers.rhsmith.umd.edu/jobs/shanghai-sixie-capital-management-co-ltd-quantitative-trader-intern-full-time/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "半鞅私募 Banyang",
+      "region": "CN",
+      "group": "rotation",
+      "query": "半鞅私募 Banyang CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:02.514Z",
+      "result_count": 1,
+      "results": [
+        "量化研究员实习生（伴Young计划：转正实习） at 半鞅私募基金 — Shanghai, Shanghai, CN (https://hiringcafe.com/job/young-shanghai-shanghai-rnl2kzwr3pj5rnos)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "蒙玺投资 Mengxi",
+      "region": "CN",
+      "group": "rotation",
+      "query": "蒙玺投资 Mengxi CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:03.463Z",
+      "result_count": 2,
+      "results": [
+        "中国科学技术大学就业信息网 (https://www.job.ustc.edu.cn/airtalk/info.aspx?itemid=9821)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5B6E6E5E86C218EBE0653A68DD0E9B18)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "千衍私募 Qianyan",
+      "region": "CN",
+      "group": "rotation",
+      "query": "千衍私募 Qianyan CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:03.463Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:39.996Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=4A8713A7CAFFF07CE0653A68DD0E9B18)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwList.zf?dwxxid=JG1500027)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=4A8713A7CAFCF07CE0653A68DD0E9B18)",
+        "全部岗位 - 南京大学就业门户 (https://job.nju.edu.cn/career/jobs-v2?keywords=%E5%8D%83%E8%A1%8D%E7%A7%81%E5%8B%9F%E5%9F%BA%E9%87%91%E7%AE%A1%E7%90%86%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E6%8B%9B%E8%81%98&recruitmentId=638783514300387329)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "稳博投资 Wenbo",
+      "region": "CN",
+      "group": "rotation",
+      "query": "稳博投资 Wenbo CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:03.463Z",
+      "result_count": 5,
+      "results": [
+        "量化研究实习生实习招聘-稳博投资实习生招聘-实习僧 (https://www.shixiseng.com/intern/inn_hk9jhnqjgm7g?pcm=pc_SearchList)",
+        "量化研究员（实习|校招） · 上海稳博投资管理有限公司 | OfferSeek.ai（offer求索） (https://offerseek.ai/jobs/234138)",
+        "量化研究实习生 稳博投资实习岗位详情_得早学就创（大学生一站式成长服务平台） (https://www.deizao.cn/index/index/shixixq/jobid/209225)",
+        "得早学就创 (https://www.deizao.net/m/index/shixixq/jobid/241937)",
+        "上海稳博投资管理有限公司的量化研究实习生 — 浦东新区 | 领英职位 (https://cn.linkedin.com/jobs/view/%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%AE%9E%E4%B9%A0%E7%94%9F-at-%E4%B8%8A%E6%B5%B7%E7%A8%B3%E5%8D%9A%E6%8A%95%E8%B5%84%E7%AE%A1%E7%90%86%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4459143413)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "赫富投资 Hefu",
+      "region": "CN",
+      "group": "rotation",
+      "query": "赫富投资 Hefu CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:03.463Z",
+      "result_count": 1,
+      "results": [
+        "广发基金招聘 (https://gffunds.jobs.feishu.cn/833056/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "黑翼",
+      "region": "CN",
+      "group": "rotation",
+      "query": "黑翼 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:03.463Z",
+      "result_count": 1,
+      "results": [
+        "黑翼资产招聘日常实习2027校园招聘,招聘城市有:北京,上海,成都,黑翼小站,internship - 牛企直聘 (https://campus.niuqizp.com/job-vsl5ztNNa.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "量派投资",
+      "region": "CN",
+      "group": "rotation",
+      "query": "量派投资 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:03.463Z",
+      "result_count": 3,
+      "results": [
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/en/job/view/id/470328)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5BAC1AC99AF93C53E0653A68DD0E9B18)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5BAB6511E0DF18DDE0653A68DD0E9B18)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "佳期投资 Jiaqi",
+      "region": "CN",
+      "group": "rotation",
+      "query": "佳期投资 Jiaqi CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:03.463Z",
+      "result_count": 6,
+      "results": [
+        "中国科学技术大学就业信息网 (https://job.ustc.edu.cn/Recruitment/info.aspx?itemid=19991)",
+        "佳期投资 (https://www.jqinvestments.com/positions)",
+        "华中科技大学就业信息网 (https://job.hust.edu.cn/zpinfo1/2433230.htm)",
+        "职位详情-国家大学生就业服务平台 (https://www.ncss.cn/student/jobs/JHHxQ8pdYQnyvRnDyJBZRz/detail.html)",
+        "佳期投资2027校园招聘 - 吉林大学就业网 (https://jdjyw.jlu.edu.cn/mportal/recruit/details?id=46b84e80b0214dfda5b913647bf7ea23)",
+        "佳期投资2026秋招校招 - 校招信息 - UP求职官网（原UP简历） (https://www.upcv.tech/xiaozhao/cmtbcsxio000gm9mv9t0t7xkf.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "进化论资产",
+      "region": "CN",
+      "group": "rotation",
+      "query": "进化论资产 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:03.463Z",
+      "result_count": 5,
+      "results": [
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/en/job/view/id/469034)",
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/job/view/id/470050)",
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/en/job/view/id/470050)",
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/job/view/id/467895)",
+        "(https://offers.51mee.com/offer-detail/9NRKWB7G.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "海宽私募 Haikuan",
+      "region": "CN",
+      "group": "rotation",
+      "query": "海宽私募 Haikuan CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:04.371Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:40.595Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "海宽私募日常实习 - 超级简历WonderCV (https://www.wondercv.com/xiaozhao/haikuan-quant-winter-intern-chengdu-2027-18546-35ea42/)",
+        "海宽基金2027届实习生招聘 - 超级简历WonderCV (https://www.chaojijianli.com/xiaozhao/haikuan-fund-2027-winter-quant-intern-chengdu-21926-d664cc/)",
+        "海宽私募 海宽私募2027,2028,届实习 | 校招网申 (https://www.jdjianli.com/campus/79490)",
+        "海宽基金2027届实习生招聘 深圳海宽私募证券基金管理有限公司校招公告详情_得早学就创（大学生一站式成长服务平台） (https://deizao.cn/index/index/gonggaoxq/nwid/32095)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "绛霄信息科技",
+      "region": "CN",
+      "group": "rotation",
+      "query": "绛霄信息科技 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:04.371Z",
+      "result_count": 3,
+      "results": [
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=54E87D67FD1A3664E0653A68DD0E9B18)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=4C963776726F8D9CE0653A68DD0E9B18)",
+        "四川大学就业指导中心 (https://jy.scu.edu.cn/index/index/employjobdetail.html?data=MDAwMDAwMDAwMJG6n3_Ed6imi4qQtLh4Y9yKu9TSynbddricp9CWi5qikaeWacSdqLqGfaK2w4iil5C4zNbGiL-E)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "WorldQuant China",
+      "region": "CN",
+      "group": "rotation",
+      "query": "WorldQuant China CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:04.371Z",
+      "result_count": 2,
+      "results": [
+        "Job Application for Quantitative Research Intern at WorldQuant (https://job-boards.greenhouse.io/worldquant/jobs/4084570006)",
+        "Job Application for Quantitative Researcher at WorldQuant (https://job-boards.greenhouse.io/worldquant/jobs/4069466006)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Millennium Shanghai",
+      "region": "CN",
+      "group": "rotation",
+      "query": "Millennium Shanghai CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:04.371Z",
+      "result_count": 1,
+      "results": [
+        "Millennium Management | Off-Cycle Trading Intern, 2027, Shanghai - Nabla Careers (https://www.nablacareers.com/finance-jobs/millennium/asia/quantitative-analytics/off-cycle-trading-intern-2027-shanghai/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Two Sigma China",
+      "region": "CN",
+      "group": "rotation",
+      "query": "Two Sigma China CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:04.371Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:40.565Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "职位列表 (https://tcs.surrienta.com/portal/surrienta)",
+        "Two Sigma | Two Sigma 腾胜 (https://www.twosigma.cn/announcement/)",
+        "(https://offers.51mee.com/offer-detail/SX6X0CDK.html)",
+        "职位列表 (https://tcs.surrienta.com/portal/zwang)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Citadel",
+      "region": "global",
+      "group": "manual",
+      "query": "Citadel  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:04.371Z",
+      "result_count": 9,
+      "results": [
+        "Quantitative Research Analyst - University Graduate (Europe) - Citadel (https://www.citadel.com/careers/details/quantitative-research-analyst-university-graduate-europe/)",
+        "Quantitative Research Analyst Intern - BS/MS (Europe) - Citadel Securities (https://www.citadelsecurities.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/)",
+        "Quantitative Research Analyst - University Graduate (US) - Citadel (https://www.citadel.com/careers/details/quantitative-research-analyst-university-graduate-us/)",
+        "The Citadel Associate Program | Citadel (https://www.citadel.com/careers/investing/citadel-associate-program/)",
+        "Internships - Make Your Mark in Finance | Citadel (https://www.citadel.com/careers/internships/)",
+        "Equities – Citadel Associate Program – Full Time Program 2027 (US) - Citadel (https://www.citadel.com/careers/details/equities-citadel-associate-program-full-time-program-2027-us/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Citadel Securities",
+      "region": "global",
+      "group": "manual",
+      "query": "Citadel Securities  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:04.371Z",
+      "result_count": 14,
+      "results": [
+        "Quantitative Trader - University Graduate (US - New York) - Citadel Securities (https://www.citadelsecurities.com/careers/details/quantitative-trader-university-graduate-us-new-york/)",
+        "Quantitative Research Analyst Intern - BS/MS (Europe) - Citadel (https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe/)",
+        "Quantitative Research Analyst Intern - BS/MS (Europe) - Citadel Securities (https://www.citadelsecurities.com/careers/details/quantitative-research-analyst-intern-bs-ms-europe-2/)",
+        "Internships - Make an Impact | Citadel Securities (https://www.citadelsecurities.com/careers/internships/)",
+        "Quantitative Trader: Equity Quantitative Research - Intern (US) - Citadel (https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us/)",
+        "Open Internships | Citadel (https://www.citadel.com/careers/open-opportunities/internships/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Two Sigma",
+      "region": "global",
+      "group": "manual",
+      "query": "Two Sigma  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:04.371Z",
+      "result_count": 5,
+      "results": [
+        "Quant Research & Software Engineering Internships - Two Sigma (https://www.twosigma.com/careers/internships/)",
+        "Quantitative Trading + Strategy Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-trading-strategy/jobs)",
+        "Quantitative Research Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-research/jobs)",
+        "Quantitative Research & Engineering Careers - Two Sigma (https://www.twosigma.com/Careers/)",
+        "Quantitative Research & Data Science - Two Sigma (https://www.twosigma.com/careers/quantitative-research-data-science/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "G-Research",
+      "region": "global",
+      "group": "manual",
+      "query": "G-Research  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.107Z",
+      "result_count": 3,
+      "results": [
+        "Quant Research & Engineering Internships | G-Research London (https://www.gresearch.com/students-graduates/graduates/)",
+        "Summer Research Programme | Quant Internship | G-Research (https://www.gresearch.com/students-graduates/summer-research-programme/)",
+        "Quant Research Internship (https://gresearch.wd103.myworkdayjobs.com/g-research/job/London-UK/Quant-Research-Internship_R3691)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Goldman Sachs",
+      "region": "global",
+      "group": "manual",
+      "query": "Goldman Sachs  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.107Z",
+      "result_count": 2,
+      "results": [
+        "2027 | EMEA | London | The Core Quantitative Strats | Summer Analyst<!-- --> | Goldman Sachs (https://higher.gs.com/roles/175426)",
+        "2027 | EMEA | London | FICC and Equities (Sales and Trading) Quantitative Strats | Internship<!-- --> | Goldman Sachs (https://higher.gs.com/roles/175424?type=students)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Morgan Stanley",
+      "region": "global",
+      "group": "manual",
+      "query": "Morgan Stanley  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.107Z",
+      "result_count": 2,
+      "results": [
+        "Careers Opportunity Details | Morgan Stanley (https://www.morganstanley.com/careers/students-graduates/opportunities/22415)",
+        "Careers Opportunity Details | Morgan Stanley (https://www.morganstanley.com/careers/students-graduates/opportunities/21636)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "UBS",
+      "region": "global",
+      "group": "manual",
+      "query": "UBS  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.107Z",
+      "result_count": 1,
+      "results": [
+        "2027 Graduate Talent Program - Global Markets - Fr - UBS Job Board for Graduates - Job Details (https://jobs.ubs.com/TGNewUI/Search/Home/HomeWithPreLoad?PageType=JobDetails&jobid=350709&partnerid=25008&siteid=5176)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "BNP Paribas",
+      "region": "global",
+      "group": "manual",
+      "query": "BNP Paribas  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.107Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:40.513Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "Job offer Strategy and Strategic Investments Trainee - BNP Paribas (https://group.bnpparibas/en/careers/job-offer/strategy-and-strategic-investments-trainee)",
+        "Stage - Quantitative Research - Quant Trading Team - H/F chez BNP (https://cap-digital-job-board.welcomekit.co/companies/bnp-paribas/jobs/stage-quantitative-research-quant-trading-team-h-f_paris)",
+        "2027 APAC Long Internship Programme – Global Markets, Singapore - APAC (https://apac.bnpparibas/en/jobs/2027-apac-long-internship-programme-global-markets-singapore/)",
+        "Job offer Risk Rotational Analyst - Graduate - BNP Paribas (https://group.bnpparibas/en/careers/job-offer/risk-rotational-analyst-graduate)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "SIG (Susquehanna)",
+      "region": "global",
+      "group": "manual",
+      "query": "SIG (Susquehanna)  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.107Z",
+      "result_count": 30,
+      "results": [
+        "Quantitative Researcher - Graduate: 2027 in London, United Kingdom | Susquehanna International Group, LLP (https://careers.sig.com/jobs/11033)",
+        "Quantitative Trading + Strategy Jobs | Susquehanna Careers (https://careers.sig.com/quantitative-trading-strategy/jobs)",
+        "Quantitative Systematic Trading Internship – Master's: Summer 2027 in Bala Cynwyd (Greater Philadelphia), Pennsylvania | Susquehanna International Group, LLP (https://careers.sig.com/jobs/10823?iis=LinkedIn&lang=en-us&mode=apply)",
+        "Quantitative Systematic Trader - Graduate: 2027 in London, United Kingdom | Susquehanna International Group, LLP (https://careers.sig.com/jobs/11032?lang=en-us)",
+        "Quantitative Trading Internship: Summer 2027 in London, United Kingdom | Susquehanna International Group, LLP (https://careers.sig.com/jobs/11005?iis=LinkedIn&lang=en-us&mode=apply)",
+        "Quantitative Researcher - Graduate: 2027 in London, United Kingdom | Susquehanna International Group, LLP (https://careers.sig.com/global-susquehanna/jobs/11033?lang=en-us)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Jane Street(确认)",
+      "region": "CN",
+      "group": "manual",
+      "query": "Jane Street(确认) CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:05.107Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:40.532Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "# Jane Street (https://cdn.vis.ethz.ch/fairguide26.pdf#page=22)",
+        "A Jane Street Trading Mock Interview with Graham and Andrea - YouTube (https://www.youtube.com/watch?v=NT_I1MjckaU)",
+        "An Overview of the Jane Street Trading Interview Process - YouTube (https://www.youtube.com/watch?v=qqILuggyfkA)",
+        "Jane Street (https://physicsworld.com/wp-content/uploads/2026/02/pwcareers2026-e-magazine-v2.pdf#page=41)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Moore Capital",
+      "region": "global",
+      "group": "manual",
+      "query": "Moore Capital  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.107Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:40.583Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "# What qualifications do you need for a job in electronic trading? (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=160)",
+        "2027 | EMEA | London | The Core Quantitative Strats | Summer Associate - Candidate Experience Site - Campus Careers (https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/175427)",
+        "Math, Markets, and Money: Inside the Quantitative Finance Career Opportunity (https://www.cmu.edu/sites/default/files/cmu-mscf-files/docs/quantitative-finance-careers-salaries-opportunities-cmu-mscf-2026-final.pdf#page=9)",
+        "efinancialcareers (https://www.careers.cam.ac.uk/sites/default/files/Careers_in_Banking_and_Financial_Markets-2026-27.pdf#page=159)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Radix",
+      "region": "global",
+      "group": "manual",
+      "query": "Radix  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.860Z",
+      "result_count": 2,
+      "results": [
+        "Jobs at Radix Trading Experienced Job Board (https://job-boards.greenhouse.io/radixexperienced)",
+        "Radix Trading, LLC (https://radixtrading.com/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "Maven Securities",
+      "region": "global",
+      "group": "manual",
+      "query": "Maven Securities  careers 2027 quantitative research trading strategist strats internship graduate jobs",
+      "checked_at": "2027-01-01T19:49:05.860Z",
+      "result_count": 13,
+      "results": [
+        "Emerging Talent - Maven Securities (https://www.mavensecurities.com/emerging-talent/)",
+        "Job Application for Graduate Floor Trader 2027 at Maven (https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8352763?gh_src=6eee0a171us)",
+        "Jobs at Maven (https://job-boards.greenhouse.io/mavensecuritiesholdingltd)",
+        "Jobs at Maven (https://job-boards.greenhouse.io/mavensecuritiesholdingltd?error=true)",
+        "Job Application for Graduate Floor Trader 2027 at Maven (https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8352763?gh_src=technojobs)",
+        "page_title (https://job-boards.greenhouse.io/mavensecuritiesholdingltd?t=e71245721us)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "九坤",
+      "region": "CN",
+      "group": "manual",
+      "query": "九坤 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:05.860Z",
+      "result_count": 2,
+      "results": [
+        "九坤投资 实习生招聘：量化实现实习生（交易开发方向）（实习）- 校招宝 (https://xiaozhaobao.com.cn/job/22561094)",
+        "量化实现工程师（交易开发校招/实习方向） · 九坤投资 | OfferSeek.ai（offer求索） (https://offerseek.ai/jobs/15914)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "幻方",
+      "region": "CN",
+      "group": "manual",
+      "query": "幻方 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:05.860Z",
+      "result_count": 1,
+      "results": [
+        "幻方AI的量化策略研究员（校招） — 上海市 | 领英职位 (https://cn.linkedin.com/jobs/view/%E9%87%8F%E5%8C%96%E7%AD%96%E7%95%A5%E7%A0%94%E7%A9%B6%E5%91%98%EF%BC%88%E6%A0%A1%E6%8B%9B%EF%BC%89-at-%E5%B9%BB%E6%96%B9ai-4479517026)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "明汯",
+      "region": "CN",
+      "group": "manual",
+      "query": "明汯 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:05.860Z",
+      "result_count": 6,
+      "results": [
+        "量化研究员（2027校招） - 明汯投资期待你的加入 (https://join.mhfunds.com/index/position/7684212743960004927/detail)",
+        "量化开发实习生（2027实习） - 明汯投资期待你的加入 (https://join.mhfunds.com/index/m/position/7684214012293024006/detail)",
+        "量化开发工程师（2027校招） - 明汯投资期待你的加入 (https://join.mhfunds.com/index/position/7684212989662644506/detail)",
+        "明汯投资27秋招 - 超级简历WonderCV (https://www.chaojijianli.com/xiaozhao/mhfunds-2027-campus-quant-shanghai-beijing-hongkong-15244-4a116d/)",
+        "加入明汯，开启量化天赋发现之旅！ | 明汯投资 Minghong Investment (https://cn.linkedin.com/posts/shanghaiminghonginvestmentmanagementco.ltd._%E5%8A%A0%E5%85%A5%E6%98%8E%E6%B1%AF%E5%BC%80%E5%90%AF%E9%87%8F%E5%8C%96%E5%A4%A9%E8%B5%8B%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85-activity-7365976076537221121-uj4i)",
+        "加入明汯，开启量化天赋发现之旅！ | 明汯投资 Minghong Investment (https://cn.linkedin.com/posts/minghong-investment_%E5%8A%A0%E5%85%A5%E6%98%8E%E6%B1%AF%E5%BC%80%E5%90%AF%E9%87%8F%E5%8C%96%E5%A4%A9%E8%B5%8B%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85-activity-7365976076537221121-40gh)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "灵均",
+      "region": "CN",
+      "group": "manual",
+      "query": "灵均 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:05.860Z",
+      "result_count": 1,
+      "results": [
+        "灵均投资亮相BigAlpha 2026AI Quant人才周 (https://www.lingjuninvest.com/news/5160)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "衍复",
+      "region": "CN",
+      "group": "manual",
+      "query": "衍复 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:05.860Z",
+      "result_count": 3,
+      "results": [
+        "衍复投资 (https://yanfuinvestments.com/about)",
+        "Quantitative Researcher at Shanghai Yanfu Investments Co., Ltd. — Hong Kong, Hong Kong SAR | LinkedIn Jobs (https://hk.linkedin.com/jobs/view/quantitative-researcher-at-shanghai-yanfu-investments-co-ltd-4450214419)",
+        "衍复投资 (https://yanfuinvestments.com/join)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "锐天",
+      "region": "CN",
+      "group": "manual",
+      "query": "锐天 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:05.860Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:41.353Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "2027锐天投资校园招聘|量化研究员、C++开发实习生、市场运营助理校招（北京/上海）_HI简历 (https://hicv.cn/xiaozhao/ruitian-investment-2027-campus-recruitment-shanghai-21138-201438)",
+        "上海锐天投资管理有限公司27届校招,提供岗位:量化研究员,C++开发实习生,市场运营助理,招聘地点:上海,北京 (https://www.jobsco.de/schedule-7UkYtLNaZ.html)",
+        "2027锐天投资校园招聘火热进行中！ - 超级简历WonderCV (https://www.wondercv.com/xiaozhao/ruitian-investment-2027-campus-recruitment-shanghai-21138-201438/)",
+        "上海锐天投资管理有限公司 2027届校招 · 网申入口与截止日期 | 校招星 (https://job.0voice.com/c/7624)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "宽德",
+      "region": "CN",
+      "group": "manual",
+      "query": "宽德 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:06.663Z",
+      "result_count": 3,
+      "results": [
+        "#招聘岗位 #工作地点 #投递方式 #wizardquant #量化 #宽德投资 | 宽德投资 (https://cn.linkedin.com/posts/wizardquant_%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D-%E5%B7%A5%E4%BD%9C%E5%9C%B0%E7%82%B9-%E6%8A%95%E9%80%92%E6%96%B9%E5%BC%8F-activity-7495781783305629696-9ySo)",
+        "管培生计划 - 加入我们 - 探索计算奥义 (https://www.wizardquant.com/career/%E7%AE%A1%E5%9F%B9%E7%94%9F%E8%AE%A1%E5%88%92)",
+        "加入我们 - 探索计算奥义 (https://www.wizardquant.com/career)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "黑翼",
+      "region": "CN",
+      "group": "manual",
+      "query": "黑翼 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:06.663Z",
+      "result_count": 1,
+      "results": [
+        "黑翼资产招聘日常实习2027校园招聘,招聘城市有:北京,上海,成都,黑翼小站,internship - 牛企直聘 (https://campus.niuqizp.com/job-vsl5ztNNa.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "鸣石",
+      "region": "CN",
+      "group": "manual",
+      "query": "鸣石 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:06.663Z",
+      "result_count": 1,
+      "results": [
+        "鸣石私募基金招聘 (https://mingshiim.zhiye.com/campus/detail?jobAdId=f8df7cef-1f18-4da2-8742-40d32765120c)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "佳期",
+      "region": "CN",
+      "group": "manual",
+      "query": "佳期 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:06.663Z",
+      "result_count": 4,
+      "results": [
+        "中国科学技术大学就业信息网 (https://job.ustc.edu.cn/Recruitment/info.aspx?itemid=19991)",
+        "佳期投资 (https://www.jqinvestments.com/positions)",
+        "华中科技大学就业信息网 (https://job.hust.edu.cn/zpinfo1/2433230.htm)",
+        "职位详情-国家大学生就业服务平台 (https://www.ncss.cn/student/jobs/JHHxQ8pdYQnyvRnDyJBZRz/detail.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "诚奇",
+      "region": "CN",
+      "group": "manual",
+      "query": "诚奇 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:06.663Z",
+      "result_count": 1,
+      "results": [
+        "量化研究实习 - 实习生 - 诚奇基金 (https://www.cqfunds.com/trainee/96.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "因诺",
+      "region": "CN",
+      "group": "manual",
+      "query": "因诺 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:06.663Z",
+      "result_count": 5,
+      "results": [
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/job/view/id/469708)",
+        "四川大学就业指导中心 (https://jy.scu.edu.cn/index/index/employjobdetail.html?data=MDAwMDAwMDAwMJG6n3_Ed6imi4qQtLh4Y96Kz7a2yobddricp9CWi5qikaeWacSdqLqGfaK2w4iil5C4zNbGiL-E)",
+        "〖校招〗量化交易员_因诺(上海)资产管理有限公司2027校园招聘简章职位要求与网申 - 鼠鼠求职 (https://www.shushuqiuzhi.com/position/409389)",
+        "职位详情-国家大学生就业服务平台 (https://www.ncss.cn/student/jobs/KMk8AxeqDPhG3kFeuktjj/detail.html)",
+        "C++实习生 - 因诺(上海)资产管理有限公司 | BeBee (https://bebee.com/cn/jobs/c-xicheng-qu-beijing--t7xk-776455819)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "天演",
+      "region": "CN",
+      "group": "manual",
+      "query": "天演 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:06.663Z",
+      "result_count": 6,
+      "results": [
+        "港股量化研究员（校招） · 上海天演私募基金管理有限公司 | OfferSeek（offer求索） (https://offerseek.ai/jobs/270312)",
+        "海外量化交易员（校招） · 上海天演私募基金管理有限公司 | OfferSeek（offer求索） (https://offerseek.ai/jobs/85671)",
+        "天演资本丨加入我们 (https://www.tianyancapital.com/zh/join-us/jobs/index.html)",
+        "天演资本丨加入天演 (https://www.tianyancapital.com/zh/join-us)",
+        "天演资本丨加入我们 (https://tianyanziben.com/zh/join-us/jobs/index.html?jid=10001)",
+        "上海天演私募基金管理有限公司2027校园招聘量化研究员_上海校园招聘 (https://m.yingjiesheng.com/job-008-038-489.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "启林",
+      "region": "CN",
+      "group": "manual",
+      "query": "启林 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:06.663Z",
+      "result_count": 1,
+      "results": [
+        "北京大学就业信息网 (https://scc.pku.edu.cn/frontpage/pku/html/recruitmentinfoForm.html?positionDetailId=d2a56bddb0444079a6fddaf213d63d3c)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "世纪前沿",
+      "region": "CN",
+      "group": "manual",
+      "query": "世纪前沿 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:07.605Z",
+      "result_count": 6,
+      "results": [
+        "#面向人群 #招聘岗位 #投递方式 #世纪前沿 #百亿量化 #2026年实习 #quant | 世纪前沿资产 Century Frontier Asset Management (https://cn.linkedin.com/posts/%E4%B8%96%E7%BA%AA%E5%89%8D%E6%B2%BF%E8%B5%84%E4%BA%A7-century-frontier-asset-management_%E9%9D%A2%E5%90%91%E4%BA%BA%E7%BE%A4-%E6%8B%9B%E8%81%98%E5%B2%97%E4%BD%8D-%E6%8A%95%E9%80%92%E6%96%B9%E5%BC%8F-activity-7431938921992957952-GyJa)",
+        "得早学就创 (https://www.deizao.net/m/index/shixixq/jobid/220719)",
+        "世纪前沿资产 Century Frontier Asset Management | LinkedIn (https://www.linkedin.com/company/%E4%B8%96%E7%BA%AA%E5%89%8D%E6%B2%BF%E8%B5%84%E4%BA%A7-century-frontier-asset-management)",
+        "世纪前沿 实习生招聘：交易研发实习生（期权方向）（实习）- 校招宝 (https://xiaozhaobao.com.cn/job/37867913)",
+        "得早学就创 (https://www.deizao.cn/m/index/shixixq/jobid/310346)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=b90985e022794dc4b9d10e877fcc5379)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "中金",
+      "region": "CN",
+      "group": "manual",
+      "query": "中金 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:07.605Z",
+      "result_count": 8,
+      "results": [
+        "中金公司 实习生招聘：项目实习生-量化研究(J19411)（校招）- 校招宝 (https://xiaozhaobao.com.cn/job/37831849)",
+        "项目实习生-量化研究(J19411) · 中金公司 | OfferSeek.ai（offer求索） (https://offerseek.ai/jobs/384345)",
+        "得早学就创 (https://www.deizao.cn/m/index/shixixq/jobid/266176)",
+        "中金公司 实习生招聘：项目实习生-量化研究岗(J19341)（校招）- 校招宝 (https://xiaozhaobao.com.cn/job/12871862)",
+        "中金财富 实习生招聘：项目实习生-量化研究(J19411)（校招）- 校招宝 (https://xiaozhaobao.com.cn/job/37831845)",
+        "项目实习生-量化研究(J19411) 中金公司实习岗位详情_得早学就创（大学生一站式成长服务平台） (https://deizao.cn/index/index/shixixq/jobid/266176)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "中信",
+      "region": "CN",
+      "group": "manual",
+      "query": "中信 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:07.605Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:41.604Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "职位详情-国家大学生就业服务平台 (https://www.ncss.cn/student/jobs/GwCBrBKC3kL1TFjKMPidWE/detail.html)",
+        "[上海]2027届中信银行信银理财暑期实习生招聘公告_银行招聘网 (https://rz.yinhangzhaopin.com/zxyh/2026-05-18/218905.htm)",
+        "香港中文大学（深圳）-职业规划与发展处 Career Planning and Development Office (https://career.cuhk.edu.cn/job/view/id/469418)",
+        "华中科技大学就业信息网 (https://job.hust.edu.cn/zpinfo1/2407463.htm)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "华泰",
+      "region": "CN",
+      "group": "manual",
+      "query": "华泰 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:07.605Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:41.280Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "华泰证券校园招聘 (https://wecruit.hotjob.cn/SU6419745cbef57c635fe10142/pb/school.html?workPlaceCode=0%2F4%2F135%2F138)",
+        "华泰长城资本管理有限公司 2027届校招 · 网申入口与截止日期 | 校招星 (https://job.0voice.com/c/7768)",
+        "华泰证券招聘 (https://www.hotjob.cn/wt/HTSC/mobweb/v8/position/list?brandCode=1&channelId=&openid=oBYqQw_KKJtQb5m1IFu4mccitQuQ&recruitType=12)",
+        "华泰证券招聘 (https://wecruit.hotjob.cn/SU6013d14e5d83dc11e4a8ae4d/pb/interns.html?currentPage=1)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "上海邦戴数字科技有限公司",
+      "region": "CN",
+      "group": "manual",
+      "query": "上海邦戴数字科技有限公司 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:07.605Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:41.320Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "邦戴数科校园招聘2027届｜在招岗位与历年校招时间｜岗来 (https://www.hnlshs.com/company/%E9%82%A6%E6%88%B4%E6%95%B0%E7%A7%91)",
+        "邦戴数科招聘：2027届校园招聘（秋招）｜AMA活动 -等多个岗位｜岗来 (https://www.hnlshs.com/jobs/9fc0bd46-cac5-40fe-b45e-35b28964a0a4)",
+        "邦戴数科 实习 - 超级简历WonderCV (https://www.wondercv.com/xiaozhao/bondi-trading-day-2027-internship-13423-2dd1e5/)",
+        "QIA合作丨邦戴数科2026实习复旦专场校园活动2027校园招聘,招聘城市有:上海,量化投资QIA,internship (https://campus.niuqizp.com/job-vym5ZaMan.html)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "乐水",
+      "region": "CN",
+      "group": "manual",
+      "query": "乐水 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:07.605Z",
+      "result_count": 2,
+      "results": [
+        "乐水量化-校园招聘 (https://www.lassoquant.com/xyzp)",
+        "广发基金招聘 (https://gffunds.jobs.feishu.cn/833056/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "乾象",
+      "region": "CN",
+      "group": "manual",
+      "query": "乾象 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:07.605Z",
+      "result_count": 3,
+      "results": [
+        "加入乾象 (https://www.qianxiang.cn/join-us)",
+        "量化研究实习生（MetaSummer 2026）_乾象投资实习_牛客网 (https://www.nowcoder.com/jobs/detail/434314?channel=npJobTab&deliverSource=1&pageSource=5001)",
+        "量化研究员（27 校招） - 乾象投资校招 | 锦鲤求职 (https://jinliqiuzhi.com/jobs/842194.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "倍漾",
+      "region": "CN",
+      "group": "manual",
+      "query": "倍漾 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:07.605Z",
+      "result_count": 4,
+      "results": [
+        "北京大学就业信息网 (https://scc.pku.edu.cn/frontpage/pku/html/recruitmentFairForm.html?id=c7426179f4e449feb9dc16e17f1f8646)",
+        "北京大学就业信息网 (https://scc.pku.edu.cn/frontpage/pku/html/recruitmentinfoForm.html?positionDetailId=b4a2675cc8614e85bf5bb9c5bc8c4331)",
+        "倍漾量化 (https://baiont.ai/careers.html)",
+        "倍漾量化 (https://www.baiont.ai/careers.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "千衍私募基金管理（上海）有限公司",
+      "region": "CN",
+      "group": "manual",
+      "query": "千衍私募基金管理（上海）有限公司 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:08.404Z",
+      "result_count": 10,
+      "results": [
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=4A8713A7CAFFF07CE0653A68DD0E9B18)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwList.zf?dwxxid=JG1500027)",
+        "招聘千衍基金招聘计划2027校园招聘,微信公众号北大就业 - 牛企直聘 - 哞~~~ (https://campus.niuqizp.com/job-vsy5tNCML.html)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=4A8713A7CAFCF07CE0653A68DD0E9B18)",
+        "(https://offers.51mee.com/offer-detail/IIP93BHT.html)",
+        "(https://offers.51mee.com/offer-detail/1XFFRY5W.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "华钧广汇",
+      "region": "CN",
+      "group": "manual",
+      "query": "华钧广汇 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:08.404Z",
+      "result_count": 5,
+      "results": [
+        "职位详情-国家大学生就业服务平台 (https://www.ncss.cn/student/jobs/21AcHUfDDNuuBvTYTG1Egw/detail.html)",
+        "量化私募实习：不做数据搬运，用 tick 级数据验证想法 (https://www.sina.cn/news/detail/5372455926628462.html)",
+        "华钧广汇招聘27届秋招2027校园招聘,招聘城市有:北京,上海,华钧广汇GenWealthCapital - 牛企直聘 (https://campus.niuqizp.com/job-vyl5aLnNC.html)",
+        "量化研究员〖实习〗 华钧广汇实习岗位详情_得早学就创（大学生一站式成长服务平台） (https://www.deizao.cn/index/index/shixixq/jobid/226942)",
+        "招聘活动 (https://career.cic.tsinghua.edu.cn/xsglxt/f/jyxt/anony/showZwxxForWx?type=SXXX&zpxxid=587765768)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "卓识",
+      "region": "CN",
+      "group": "manual",
+      "query": "卓识 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:08.404Z",
+      "result_count": 2,
+      "results": [
+        "北京卓识私募基金管理有限公司 | 领英 (https://cn.linkedin.com/company/www.zsquant.com)",
+        "卓识基金2027实习生招聘正式启动！ 面向对象：毕业时间在2027年及之后的在校生 开放岗位👇 策略类：策略研究员、期权交易员 开发类：C++系统开发工程师、开发工程师 (Java/Python/Go)、数据开发工程师（Python）、DevOps/SRE工程师 💡… | 北京卓识私募基金管理有限公司 (https://cn.linkedin.com/posts/www.zsquant.com_%E5%8D%93%E8%AF%86%E5%9F%BA%E9%87%912027%E5%AE%9E%E4%B9%A0%E7%94%9F%E6%8B%9B%E8%81%98%E6%AD%A3%E5%BC%8F%E5%90%AF%E5%8A%A8-%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E6%AF%95%E4%B8%9A%E6%97%B6%E9%97%B4%E5%9C%A82027%E5%B9%B4%E5%8F%8A%E4%B9%8B%E5%90%8E%E7%9A%84%E5%9C%A8%E6%A0%A1%E7%94%9F-activity-7535550855186427904-g2Qd)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "图灵私募基金管理（海南）有限公司",
+      "region": "CN",
+      "group": "manual",
+      "query": "图灵私募基金管理（海南）有限公司 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:08.404Z",
+      "result_count": 3,
+      "results": [
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5B691BA7B1930CD9E0653A68DD0E9B18)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=4B9E76511BF1015CE0653A68DD0E9B18)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwList.zf?dwxxid=JG0000498)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "姚泾河",
+      "region": "CN",
+      "group": "manual",
+      "query": "姚泾河 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:08.404Z",
+      "result_count": 1,
+      "results": [
+        "得早学就创 (https://www.deizao.cn/m/index/shixixq/jobid/289055)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "微观博易",
+      "region": "CN",
+      "group": "manual",
+      "query": "微观博易 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:08.404Z",
+      "result_count": 1,
+      "results": [
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=4BB0D89F08034A6EE0653A68DD0E9B18)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "成均",
+      "region": "CN",
+      "group": "manual",
+      "query": "成均 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:08.404Z",
+      "result_count": 1,
+      "results": [
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5BA3DFF06391983EE0653A68DD0E9B18)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "无涯",
+      "region": "CN",
+      "group": "manual",
+      "query": "无涯 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:08.404Z",
+      "result_count": 1,
+      "results": [
+        "无涯投资 (https://www.wuyacapital.com/join.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "洛书",
+      "region": "CN",
+      "group": "manual",
+      "query": "洛书 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:09.313Z",
+      "result_count": 2,
+      "results": [
+        "〖秋招〗量化交易实习生 · 上海洛书投资管理有限公司 | OfferSeek.ai（offer求索） (https://offerseek.ai/jobs/238292)",
+        "〖秋招〗量化交易实习生 - 洛书投资实习 | 锦鲤求职 (https://jinliqiuzhi.com/jobs/853635.html)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "演量",
+      "region": "CN",
+      "group": "manual",
+      "query": "演量 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:09.313Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:41.305Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "公司介绍：",
+        "职位列表 (https://tcs.surrienta.com/portal/surrienta)",
+        "公司介绍：",
+        "「量化交易测试招聘信息」-BOSS直聘 (https://www.zhipin.com/zhaopin/603e6f4e9ef818ef1nx_3Ni_FA~~/)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "玄信",
+      "region": "CN",
+      "group": "manual",
+      "query": "玄信 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:09.313Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:42.176Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "机器学习研究员（实习）_玄信资产实习_牛客网 (https://www.nowcoder.com/jobs/detail/423678)",
+        "量化研究员（实习）-牛客网 (https://mnowpick.nowcoder.com/m/detail/index?jobId=111957)",
+        "机器学习（实习）_玄信资产实习_牛客网 (https://www.nowcoder.com/jobs/detail/423681)",
+        "浙江大学就业服务平台 (https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=59887346B3F93E7BE0653A68DD0E9B18)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "磐通",
+      "region": "CN",
+      "group": "manual",
+      "query": "磐通 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:09.313Z",
+      "result_count": 1,
+      "results": [
+        "磐通量化研究 (https://pandtong.com/brightStudent/)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "聚宽",
+      "region": "CN",
+      "group": "manual",
+      "query": "聚宽 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:09.313Z",
+      "result_count": 9,
+      "results": [
+        "量化策略实习生-国家大学生就业服务平台 (https://www.ncss.cn/student/jobs/9rhd7k3XCefnTp1LL5aqkh/detail.html)",
+        "量化策略实习生-国家大学生就业服务平台 (https://pku.ncss.cn/student/jobs/DnVXNoAngpjUcUpQkGRRvB/detail.html)",
+        "聚宽投资2028届实习生招聘 (https://career.cup.edu.cn/news/view/aid/96651/tag/xwzp)",
+        "北京大学就业信息网 (https://scc.pku.edu.cn/frontpage/pku/html/recruitmentinfoForm.html?positionDetailId=41191fa2a8ec43c5afce20507391872c)",
+        "中国科学技术大学就业信息网 (https://job.ustc.edu.cn/Internship/info.aspx?itemid=51721)",
+        "中国科学技术大学就业信息网 (https://job.ustc.edu.cn/Internship/list.aspx?itemid=333747)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "铭珈资本",
+      "region": "CN",
+      "group": "manual",
+      "query": "铭珈资本 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:09.313Z",
+      "result_count": 0,
+      "results": [],
+      "status": "retried_results_observed",
+      "retry_at": "2027-01-01T19:53:42.238Z",
+      "retry_ok": true,
+      "retry_result_count": 4,
+      "retry_results": [
+        "铭珈资本管理_高层次人才招聘|高校教师招聘|硕博招聘-高层次人才网 (https://zhaopin.gccrcw.com/mjzbgl/)",
+        "(https://offers.51mee.com/offer-detail/SX6X0CDK.html)",
+        "职位列表 (https://tcs.surrienta.com/portal/zwang)",
+        "职位列表 (https://tcs.surrienta.com/portal/ishao)"
+      ],
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "顽岩资产",
+      "region": "CN",
+      "group": "manual",
+      "query": "顽岩资产 CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:09.313Z",
+      "result_count": 7,
+      "results": [
+        "量化研究员-2027届秋招 - 顽岩资产 | 校园招聘 (https://recruit.wanyantech.com/campus/m/position/detail/7678231494871697727)",
+        "量化分析师-2027届秋招 - 顽岩资产 | 校园招聘 (https://recruit.wanyantech.com/campus/position/7678636490793273642/detail)",
+        "顽岩资产 | 校园招聘 (https://recruit.wanyantech.com/campus/position/list)",
+        "全部岗位 - 南京大学就业服务平台 (https://job.nju.edu.cn/career/jobs-v2?jobId=627519924121636866&keywords=%E9%87%8F%E5%8C%96%E5%88%86%E6%9E%90%E5%B8%88-2027%E5%B1%8A%E7%A7%8B%E6%8B%9B)",
+        "量化开发工程师-2027届秋招 - 顽岩资产 | 校园招聘 (https://recruit.wanyantech.com/campus/position/7678251487521442091/detail)",
+        "单位首页 - 南京大学就业门户 (https://job.nju.edu.cn/career/companies/recruit_company_data_5b5bf32c888b96490188ae56e1b1022c)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    },
+    {
+      "company": "鸣石私募基金 (Mingshi)",
+      "region": "CN",
+      "group": "manual",
+      "query": "鸣石私募基金 (Mingshi) CN careers 2027 量化研究 交易 校招 实习 招聘",
+      "checked_at": "2027-01-01T19:49:09.313Z",
+      "result_count": 1,
+      "results": [
+        "鸣石私募基金招聘 (https://mingshiim.zhiye.com/campus/detail?jobAdId=f8df7cef-1f18-4da2-8742-40d32765120c)"
+      ],
+      "status": "results_observed",
+      "coverage_conclusion": "query performed; no claim of complete company coverage; official postings require separate verification"
+    }
+  ]
+}

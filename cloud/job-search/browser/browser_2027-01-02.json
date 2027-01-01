@@ -1,0 +1,28 @@
+{
+  "browser": "iab",
+  "date": "2027-01-02",
+  "instance_available": false,
+  "coverage_complete": false,
+  "sources": [
+    {
+      "source": "LinkedIn",
+      "query": "instance inventory; no search opened",
+      "status": "blocked/tools_unavailable",
+      "read": 0,
+      "successful_pages": 0,
+      "scanned_at": "2027-01-01T19:48:27.712920+00:00",
+      "error": "Current independent run inventory lists only type=cdp; no type=iab assigned. No Windows browser used."
+    },
+    {
+      "source": "Handshake",
+      "query": "instance inventory; no search opened",
+      "status": "blocked/tools_unavailable",
+      "read": 0,
+      "successful_pages": 0,
+      "scanned_at": "2027-01-01T19:48:27.712920+00:00",
+      "error": "Current independent run inventory lists only type=cdp; no type=iab assigned. No Windows browser used."
+    }
+  ],
+  "rows": [],
+  "pending": []
+}

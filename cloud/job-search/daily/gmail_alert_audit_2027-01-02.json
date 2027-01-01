@@ -1,0 +1,114 @@
+{
+  "date": "2027-01-02",
+  "source": "Gmail alert fallback, NOT browser",
+  "message_count": 2,
+  "handshake_alerts": 0,
+  "card_count": 15,
+  "cards": [
+    {
+      "title": "Trader, Equity Trading",
+      "company": "PanAgora Asset Management",
+      "loc": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4505703963/",
+      "message_id": "1a2d2718a71d08d8"
+    },
+    {
+      "title": "Asset & Wealth Management, QIS, Quantitative Equity Portfolio Construction Analyst - New York",
+      "company": "Goldman Sachs",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4484118018/",
+      "message_id": "1a2d203ae449cb27"
+    },
+    {
+      "title": "Asset Management - Investment Grade Trader - Associate",
+      "company": "JPMorganChase",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4490853136/",
+      "message_id": "1a2d2718a71d08d8"
+    },
+    {
+      "title": "USD Vanilla Options Trader",
+      "company": "MUFG",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4507302351/",
+      "message_id": "1a2d2718a71d08d8"
+    },
+    {
+      "title": "System Trader",
+      "company": "ExxonMobil",
+      "loc": "Spring, TX",
+      "url": "https://www.linkedin.com/jobs/view/4421241777/",
+      "message_id": "1a2d2718a71d08d8"
+    },
+    {
+      "title": "Equity Options Trader",
+      "company": "LPL Financial",
+      "loc": "Tempe, AZ",
+      "url": "https://www.linkedin.com/jobs/view/4500673851/",
+      "message_id": "1a2d2718a71d08d8"
+    },
+    {
+      "title": "Portfolio Analyst",
+      "company": "Two Sigma",
+      "loc": "New York, United States",
+      "url": "https://www.linkedin.com/jobs/view/4505763052/",
+      "message_id": "1a2d203ae449cb27"
+    },
+    {
+      "title": "Individual Equity Strategy Intern (Summer 2027)",
+      "company": "Corient",
+      "loc": "New York, United States",
+      "url": "https://www.linkedin.com/jobs/view/4491387821/",
+      "message_id": "1a2d2718a71d08d8"
+    },
+    {
+      "title": "2027 Quantitative Research - Markets - Summer Internship - Analyst - United States",
+      "company": "JPMorganChase",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4500264552/",
+      "message_id": "1a2d2718a71d08d8"
+    },
+    {
+      "title": "Macro Credit Trading Desk - Analyst",
+      "company": "JPMorganChase",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4500267502/",
+      "message_id": "1a2d203ae449cb27"
+    },
+    {
+      "title": "Investment Banking - Capital Markets - Junior Analyst",
+      "company": "JPMorganChase",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4507564385/",
+      "message_id": "1a2d203ae449cb27"
+    },
+    {
+      "title": "Fixed Income Division - Analyst or Associate, Municipal Markets (New York)",
+      "company": "Morgan Stanley",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491452232/",
+      "message_id": "1a2d203ae449cb27"
+    },
+    {
+      "title": "Quantitative Risk & Portfolio Analytics - Associate",
+      "company": "Morgan Stanley",
+      "loc": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491194847/",
+      "message_id": "1a2d203ae449cb27"
+    },
+    {
+      "title": "Research Analyst Intern",
+      "company": "TF International Securities",
+      "loc": "Hong Kong",
+      "url": "https://www.linkedin.com/jobs/view/4506582801/",
+      "message_id": "1a2d203ae449cb27"
+    },
+    {
+      "title": "Finance - Campus Intern",
+      "company": "Huatai International Financial Holdings Company Limited",
+      "loc": "Hong Kong SAR",
+      "url": "https://www.linkedin.com/jobs/view/4507576152/",
+      "message_id": "1a2d203ae449cb27"
+    }
+  ]
+}

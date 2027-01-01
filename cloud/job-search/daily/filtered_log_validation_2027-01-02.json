@@ -1,0 +1,10 @@
+{
+  "date": "2027-01-02",
+  "data_rows": 57356,
+  "bytes": 7184431,
+  "git_blob_sha": "806a4e44bb1743ac756f95676da421e1d297475c",
+  "encoding": "UTF-8 strict",
+  "all_rows_width": 6,
+  "today_rows": 14599,
+  "validation": "local pre-push"
+}
