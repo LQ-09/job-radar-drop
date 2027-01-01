@@ -1528,3 +1528,7 @@
 - Maverick Trading | Entry Level Remote Stock and Options Trader - Firm Funded | Salt Lake City, UT (Remote) | official_search_required: 未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）
 - Thurn Partners | Quantitative Developer, Options Trading (C++/Python), Chicago | Chicago, IL (On-site) | official_search_required: 未发现已确认的官网详情链接；需按公司、标题、地区补搜（尚未进行网络抓取）
 - Keyrock | DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels | England, United Kingdom (On-site) | not_attempted: 尚未尝试读取正文（非抓取失败）
+
+## 实际发送回执
+
+Gmail SENT: `1a2cf4f223b5c8a1`，已回读正文核实 4 条。

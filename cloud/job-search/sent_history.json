@@ -188,5 +188,10 @@
     "message_id": "1a2c59ee35254573",
     "date": "2026-12-30",
     "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\r\nEngineers Gate,Quantitative Researcher Intern,\"New York, NY\",US,internship,8521152,https://www.google.com/url?q=https://job-boards.greenhouse.io/engineersgate/jobs/8521152,Greenhouse,&source=gmail&ust=1798698253758000&sa=E,\r\nMarex,Junior Equity Derivatives Trader,Singapore,SG,full-time,VN3359,,LinkedIn,,"
+  },
+  {
+    "message_id": "1a2cf4f223b5c8a1",
+    "date": "2027-01-01",
+    "csv": "company,title,location,region,type,job_id,official_apply_url,source,posted_date,deadline\nMorgan Stanley,\"Fixed Income Division - Associate, Structured Rates Options Strategist (London)\",\"London, United Kingdom\",UK,full-time,JR048227,https://ms.wd5.myworkdayjobs.com/External/job/London-United-Kingdom/Fixed-Income-Division---Associate--Structured-Rates-Options-Strategist--London-_JR048227,official-web-recovery,,\nAviva Investors,Multi-Asset Solutions Strategist,\"London, UK\",UK,full-time,R-176674,https://aviva.wd1.myworkdayjobs.com/External/job/London-UK/Multi-Asset-Solutions-Strategist_R-176674-1,official-web-recovery,,\nSchonfeld,Strategist,Singapore,SG,full-time,8522188,https://job-boards.greenhouse.io/schonfeld/jobs/8522188,LinkedIn,,\nSchonfeld,Strategist,Hong Kong,HK,full-time,8522186,https://job-boards.greenhouse.io/schonfeld/jobs/8522186,LinkedIn,,\n"
   }
 ]
